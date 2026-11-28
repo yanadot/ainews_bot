@@ -1,30 +1,30 @@
 {
-  "run_at": "2026-11-28T16:03:40Z",
-  "candidates": 11,
+  "run_at": "2026-11-28T22:27:31Z",
+  "candidates": 6,
   "offered": [
     {
       "n": 1,
-      "title": "Embo выходит из режима секретности с $110М инвестиций на мир-модели",
-      "score": 5,
-      "source_url": "https://www.techmeme.com/261128/p1#a261128p1"
+      "title": "OpenAI подал встречный иск против Apple за давление на поставщиков",
+      "score": 4,
+      "source_url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
     },
     {
       "n": 2,
-      "title": "Энергосети нашли способ выжать ёмкость под растущий спрос AI",
+      "title": "Google обязует AI-агентов использовать MCP для Workspace",
       "score": 4,
-      "source_url": "https://www.techmeme.com/261128/p5#a261128p5"
+      "source_url": "https://www.techmeme.com/261128/p9#a261128p9"
     },
     {
       "n": 3,
-      "title": "Sakana AI: Япония строит модели не только ради безопасности",
-      "score": 3,
-      "source_url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
+      "title": "Оборонный сектор США конкурирует с AI-центрами за ресурсы",
+      "score": 4,
+      "source_url": "https://www.techmeme.com/261128/p7#a261128p7"
     },
     {
       "n": 4,
-      "title": "MATCH Act может навредить сам себе и подтолкнуть Китай в ревертаж",
+      "title": "Anthropic опровергает обвинения в сабботаже Claude",
       "score": 3,
-      "source_url": "https://www.techmeme.com/261127/p16#a261127p16"
+      "source_url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
     }
   ]
 }

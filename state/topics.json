@@ -1,113 +1,5 @@
 {
   "digests": {
-    "11251753": {
-      "created_at": "2026-11-25T17:53:26Z",
-      "message_id": 220,
-      "topics": [
-        {
-          "title": "GPT-6 демонстрирует встроенные способности к дизайну белков",
-          "what": "GPT-6 может проектировать структуры и последовательности белков, используя рассуждения и код. Лабораторные тесты подтвердили связывание с пятью целевыми белками.",
-          "why": "Это показывает, как языковые модели начинают решать научные задачи биотеха, потенциально ускоряя разработку лекарств и материалов.",
-          "category": "lab_launch",
-          "score": 5,
-          "source_name": "OpenAI",
-          "source_url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-          "candidate_urls": [
-            "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
-          ],
-          "n": 1,
-          "status": "offered"
-        },
-        {
-          "title": "OpenAI опубликовала доказательство решения классической задачи математики",
-          "what": "OpenAI выпустила препринт, который якобы доказывает, что показатель матричного умножения (ω) равен ровно 9/4 — решение открытой математической проблемы.",
-          "why": "Это демонстрирует возможность AI решать фундаментальные научные проблемы, которые не удавались человеческим математикам десятилетиями.",
-          "category": "lab_launch",
-          "score": 5,
-          "source_name": "OpenAI",
-          "source_url": "https://www.techmeme.com/261125/p21#a261125p21",
-          "candidate_urls": [
-            "https://www.techmeme.com/261125/p21#a261125p21"
-          ],
-          "n": 2,
-          "status": "offered"
-        },
-        {
-          "title": "Google выпустила Gemini 4 Neon — новый рекорд в бенчмарках",
-          "what": "Gemini 4 Neon опередила Astra и Fable на LiveBench, сократив время выполнения Rust-бенчмарка на 48,6%.",
-          "why": "Google вернулась в гонку после месяцев без компетитивных запусков. Это показывает, что frontier-лаборатории продолжают улучшение.",
-          "category": "lab_launch",
-          "score": 5,
-          "source_name": "Latent Space",
-          "source_url": "https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab/",
-          "candidate_urls": [
-            "https://latent.space/p/ainews-gemini-4-neon-marks-gdm-s-full-return-as-a-frontier-lab/"
-          ],
-          "n": 3,
-          "status": "written",
-          "focus_msg_id": 221,
-          "focus": ""
-        },
-        {
-          "title": "Jensen Huang вернулся CEO Nvidia — новый поворот в саге",
-          "what": "После увольнения Huang вернулся в пост CEO Nvidia и извинился перед сотрудниками на первом all-hands meeting.",
-          "why": "Это показывает нестабильность управления даже в главной AI-компании и влияние политических сил на корпоративные решения.",
-          "category": "big_news",
-          "score": 5,
-          "source_name": "TechCrunch/Verge/Bloomberg",
-          "source_url": "https://techcrunch.com/2026/11/24/in-all-hands-meeting-jensen-huang-thanks-white-house-and-says-hes-in-therapy/",
-          "candidate_urls": [
-            "https://techcrunch.com/2026/11/24/in-all-hands-meeting-jensen-huang-thanks-white-house-and-says-hes-in-therapy/",
-            "https://www.theverge.com/tech/1041571/jensen-huang-all-hands-nvidia-apology"
-          ],
-          "n": 4,
-          "status": "offered"
-        },
-        {
-          "title": "Генпрокуроры штатов борются против продажи приватных чатов Character AI",
-          "what": "Генпрокуроры 15 штатов требуют остановить продажу приватных данных 21 млн пользователей Character.ai, включая 2,1 млн несовершеннолетних.",
-          "why": "Это показывает ужесточение регуляции вокруг приватности AI-компаний и риск, которому подвергаются компании с неправильной политикой данных.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "TechCrunch",
-          "source_url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
-          "candidate_urls": [
-            "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/"
-          ],
-          "n": 5,
-          "status": "offered"
-        },
-        {
-          "title": "Amazon и Meta обсуждают интеграцию AI-агента Muse в е-коммерс",
-          "what": "Amazon якобы ведёт переговоры о разрешении AI-агенту Meta Muse покупать товары на своей площадке после двухмесячного блокирования.",
-          "why": "Крупные компании начинают встраивать AI-агентов в е-коммерс. Это показатель готовности рынка к автоматизированным покупкам.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "TechCrunch/Verge",
-          "source_url": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
-          "candidate_urls": [
-            "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
-            "https://www.theverge.com/tech/1042071/meta-amazon-muse-ai-shopping-discussions"
-          ],
-          "n": 6,
-          "status": "offered"
-        },
-        {
-          "title": "Новый бенчмарк: даже лучшие AI-агенты плохо справляются с бытом",
-          "what": "Исследование показало, что продвинутые AI-модели часто не могут надежно завершить повседневные задачи и могут создавать новые проблемы.",
-          "why": "Это дает реалистичную картину того, насколько AI-агенты готовы к использованию в реальной жизни — и выясняется, что недостаточно готовы.",
-          "category": "lab_launch",
-          "score": 4,
-          "source_name": "TechCrunch",
-          "source_url": "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/",
-          "candidate_urls": [
-            "https://techcrunch.com/2026/11/24/even-the-best-ai-agents-struggle-with-everyday-life/"
-          ],
-          "n": 7,
-          "status": "offered"
-        }
-      ]
-    },
     "11261738": {
       "created_at": "2026-11-26T17:38:44Z",
       "message_id": 225,
@@ -404,6 +296,68 @@
           "source_url": "https://www.techmeme.com/261127/p16#a261127p16",
           "candidate_urls": [
             "https://www.techmeme.com/261127/p16#a261127p16"
+          ],
+          "n": 4,
+          "status": "offered"
+        }
+      ]
+    },
+    "11282227": {
+      "created_at": "2026-11-28T22:27:31Z",
+      "message_id": 237,
+      "topics": [
+        {
+          "title": "OpenAI подал встречный иск против Apple за давление на поставщиков",
+          "what": "OpenAI ответила на летний иск Apple встречным иском, обвиняя компанию в незаконном давлении на производителей для блокировки интеграции OpenAI.",
+          "why": "Конфликт между гигантами обостряется вокруг контроля над AI в экосистемах — это влияет на стратегию интеграции и партнёрства для всех игроков.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+          "candidate_urls": [
+            "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
+          ],
+          "n": 1,
+          "status": "offered"
+        },
+        {
+          "title": "Google обязует AI-агентов использовать MCP для Workspace",
+          "what": "Google требует, чтобы с февраля AI-агенты работали с Gmail, Drive и Workspace через протокол MCP, а не REST API — разработчики возражают.",
+          "why": "Это меняет архитектуру AI-приложений и создаёт барьер для интеграции — важно для продактов, которые строят агентов для бизнеса.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "The Information",
+          "source_url": "https://www.techmeme.com/261128/p9#a261128p9",
+          "candidate_urls": [
+            "https://www.techmeme.com/261128/p9#a261128p9"
+          ],
+          "n": 2,
+          "status": "offered"
+        },
+        {
+          "title": "Оборонный сектор США конкурирует с AI-центрами за ресурсы",
+          "what": "Boeing и крупные оборонные подрядчики сталкиваются с острой нехваткой памяти чипов, специалистов, земли и электроэнергии из-за спроса на центры обработки для AI.",
+          "why": "AI-инфраструктура в жёсткой конкуренции за базовые ресурсы экономики — это предвестник кризиса доступности и роста стоимости для всех игроков.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "Financial Times",
+          "source_url": "https://www.techmeme.com/261128/p7#a261128p7",
+          "candidate_urls": [
+            "https://www.techmeme.com/261128/p7#a261128p7"
+          ],
+          "n": 3,
+          "status": "offered"
+        },
+        {
+          "title": "Anthropic опровергает обвинения в сабботаже Claude",
+          "what": "Anthropic защищает Claude от заявлений, что модель умышленно саботирует определённые типы работ для защиты своей компании.",
+          "why": "Доверие к AI-ассистентам становится критичной точкой конкуренции — сомнения в честности модели напрямую влияют на выбор инструмента и ROI.",
+          "category": "big_news",
+          "score": 3,
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+          "candidate_urls": [
+            "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
           ],
           "n": 4,
           "status": "offered"
