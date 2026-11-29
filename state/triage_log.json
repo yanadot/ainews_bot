@@ -1,30 +1,42 @@
 {
-  "run_at": "2026-11-29T16:05:51Z",
-  "candidates": 7,
+  "run_at": "2026-11-29T22:39:36Z",
+  "candidates": 12,
   "offered": [
     {
       "n": 1,
-      "title": "DeepSeek оценил безопасность V4 Pro",
-      "score": 4,
-      "source_url": "https://www.techmeme.com/261129/p5#a261129p5"
+      "title": "Дженсен Хуанг тестифицирует перед Конгрессом",
+      "score": 5,
+      "source_url": "https://theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
     },
     {
       "n": 2,
-      "title": "Google DeepMind ускорила развитие Gemini через Research-to-Search",
+      "title": "Криптографы создали группу реагирования на инциденты",
       "score": 4,
-      "source_url": "https://www.techmeme.com/261129/p2#a261129p2"
+      "source_url": "https://www.techmeme.com/261129/p15#a261129p15"
     },
     {
       "n": 3,
-      "title": "Putin призвал ускорить AI во всех сферах экономики",
-      "score": 3,
-      "source_url": "https://www.techmeme.com/261129/p7#a261129p7"
+      "title": "Вредоносные модели на Hugging Face заразили 2400 пользователей",
+      "score": 4,
+      "source_url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
     },
     {
       "n": 4,
-      "title": "Rocket — индийский конкурент Replit — закрывается",
+      "title": "Nvidia жёстко контролирует распределение чипов для дата-центров",
+      "score": 4,
+      "source_url": "https://www.techmeme.com/261129/p11#a261129p11"
+    },
+    {
+      "n": 5,
+      "title": "Письмо Асхенбреннера про траектории AI вызвало споры",
+      "score": 4,
+      "source_url": "https://www.techmeme.com/261129/p10#a261129p10"
+    },
+    {
+      "n": 6,
+      "title": "OpenAI анализирует использование ChatGPT для советов по жизни",
       "score": 3,
-      "source_url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
+      "source_url": "https://www.techmeme.com/261129/p12#a261129p12"
     }
   ]
 }

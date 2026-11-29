@@ -1,65 +1,6 @@
 {
   "topics": [
     {
-      "topic": "42 генпрокуроры блокируют продажу приватных чатов Character.AI",
-      "url": "https://theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
-      "ts": "2026-11-26T17:38:44Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Jensen Huang нарушил внутренний кодекс Nvidia",
-      "url": "https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it",
-      "ts": "2026-11-26T17:38:44Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "S&P рассматривает снижение кредитного рейтинга Nvidia",
-      "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks",
-      "ts": "2026-11-26T17:38:44Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "SAP сокращает 10 тысяч сотрудников на трансформацию в AI-era",
-      "url": "https://www.techmeme.com/261126/p22#a261126p22",
-      "ts": "2026-11-26T17:38:44Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Avicena привлекла $100M+ на микроLED-коннекторы для AI-чипов",
-      "url": "https://www.techmeme.com/261126/p20#a261126p20",
-      "ts": "2026-11-26T17:38:44Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Британский регулятор требует от Meta поделиться Muse для тестирования",
-      "url": "https://wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains",
-      "ts": "2026-11-26T17:38:44Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Крупные AI-лабы хранят секретные алгоритмы, которые могут взломать криптографию",
-      "url": "https://www.techmeme.com/261126/p8#a261126p8",
-      "ts": "2026-11-26T17:38:44Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Нью-Йорк запретил AI-игрушки на 5 лет",
-      "url": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york",
-      "ts": "2026-11-26T17:38:44Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Инвесторы бросают старые VC-фонды 2021 года и кидаются в новые AI-фонды",
-      "url": "https://www.techmeme.com/261126/p14#a261126p14",
-      "ts": "2026-11-26T17:38:44Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "SAP сокращает 10 тысяч сотрудников на трансформацию в AI-era",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-26/sap-weighs-cutting-at-least-10-000-positions-in-ai-restructuring",
-      "ts": "2026-11-26T17:46:51Z"
-    },
-    {
       "topic": "Q.ANT создала чипы на основе света для AI вычислений",
       "url": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/",
       "ts": "2026-11-27T17:20:32Z",
@@ -176,6 +117,42 @@
       "topic": "Rocket — индийский конкурент Replit — закрывается",
       "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
       "ts": "2026-11-29T16:05:51Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Дженсен Хуанг тестифицирует перед Конгрессом",
+      "url": "https://theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "ts": "2026-11-29T22:39:36Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Криптографы создали группу реагирования на инциденты",
+      "url": "https://www.techmeme.com/261129/p15#a261129p15",
+      "ts": "2026-11-29T22:39:36Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Вредоносные модели на Hugging Face заразили 2400 пользователей",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+      "ts": "2026-11-29T22:39:36Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Nvidia жёстко контролирует распределение чипов для дата-центров",
+      "url": "https://www.techmeme.com/261129/p11#a261129p11",
+      "ts": "2026-11-29T22:39:36Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Письмо Асхенбреннера про траектории AI вызвало споры",
+      "url": "https://www.techmeme.com/261129/p10#a261129p10",
+      "ts": "2026-11-29T22:39:36Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "OpenAI анализирует использование ChatGPT для советов по жизни",
+      "url": "https://www.techmeme.com/261129/p12#a261129p12",
+      "ts": "2026-11-29T22:39:36Z",
       "kind": "offered"
     }
   ]
