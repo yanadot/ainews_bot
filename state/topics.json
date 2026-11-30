@@ -1,111 +1,5 @@
 {
   "digests": {
-    "11271720": {
-      "created_at": "2026-11-27T17:20:32Z",
-      "message_id": 231,
-      "topics": [
-        {
-          "title": "Q.ANT создала чипы на основе света для AI вычислений",
-          "what": "Немецкая Q.ANT представила процессор на фотонике, использующий световые волны для AI-вычислений вместо электричества, снижая энергопотребление.",
-          "why": "Решает центральную проблему энергопотребления при масштабировании AI-инфраструктуры — будет критична для экономики больших моделей.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "Wired",
-          "source_url": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/",
-          "candidate_urls": [
-            "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/"
-          ],
-          "n": 1,
-          "status": "written",
-          "focus_msg_id": 232,
-          "focus": ""
-        },
-        {
-          "title": "Nvidia остановила поставки чипов в Юго-Восточную Азию",
-          "what": "Компания приказала производителям приостановить отправки серверов в Малайзию, Сингапур, Таиланд и Индонезию в рамках ужесточения санкций против Китая.",
-          "why": "Показывает масштаб торговых ограничений и затрудняет доступ конкурентов к чипам в регионе — сжимает рынок вне США и Европы.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "TechCrunch",
-          "source_url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-          "candidate_urls": [
-            "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
-          ],
-          "n": 2,
-          "status": "offered"
-        },
-        {
-          "title": "Запреты Трампа сделали Huawei центром AI-амбиций Китая",
-          "what": "CEO Huawei Жэнь Чжэнфэй рассказал, как американские санкции вынудили компанию к независимости и сделали её ключевой для AI-планов Китая.",
-          "why": "Показывает стратегический поворот в геополитике AI — Huawei теперь центр альтернативной экосистемы независимо от Nvidia.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "New York Times",
-          "source_url": "https://www.techmeme.com/261127/p7#a261127p7",
-          "candidate_urls": [
-            "https://www.techmeme.com/261127/p7#a261127p7"
-          ],
-          "n": 3,
-          "status": "offered"
-        },
-        {
-          "title": "Restricted Blackwell чипы Nvidia найдены в центре обработки Шанхая",
-          "what": "По данным Bloomberg, серийные номера подтвердили установку ограниченных чипов Blackwell в центре обработки данных, связанном с китайскими компаниями.",
-          "why": "Демонстрирует проблемы с обеспечением санкций и способность обходить ограничения — актуально для понимания реального влияния торговых правил.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "Bloomberg",
-          "source_url": "https://www.techmeme.com/261127/p6#a261127p6",
-          "candidate_urls": [
-            "https://www.techmeme.com/261127/p6#a261127p6"
-          ],
-          "n": 4,
-          "status": "offered"
-        },
-        {
-          "title": "Dante Security привлекла $10М на мониторинг AI-агентов",
-          "what": "Платформа Dante Security, дающая видимость в действия автономных AI-агентов в организациях, привлекла $10М seed от NFX и других инвесторов.",
-          "why": "Новая категория продуктов — контроль и безопасность AI-агентов становятся критичными по мере их развертывания в компаниях.",
-          "category": "startup_launch",
-          "score": 3,
-          "source_name": "CTech",
-          "source_url": "https://www.techmeme.com/261126/p27#a261126p27",
-          "candidate_urls": [
-            "https://www.techmeme.com/261126/p27#a261126p27"
-          ],
-          "n": 5,
-          "status": "offered"
-        },
-        {
-          "title": "Инвесторы на рекорде выходят из акций Тайваня из-за опасений AI-валюации",
-          "what": "В ноябре иностранные инвесторы вывели рекордные $33,1 млрд из тайваньских акций, превысив октябрьский отток на фоне беспокойства по AI-оценкам.",
-          "why": "Сигнализирует о переоценке в AI-секторе и корректировке рынка — показатель риска для инвесторов и фаундеров, работающих в регионе.",
-          "category": "big_news",
-          "score": 3,
-          "source_name": "Bloomberg",
-          "source_url": "https://www.techmeme.com/261127/p2#a261127p2",
-          "candidate_urls": [
-            "https://www.techmeme.com/261127/p2#a261127p2"
-          ],
-          "n": 6,
-          "status": "offered"
-        },
-        {
-          "title": "Конгресс ускоряет работу над регулированием AI, но законы идут медленно",
-          "what": "Двухпартийные усилия в Конгрессе по регулированию AI набирают обороты, но процесс затруднен разногласиями и медленным темпом работы.",
-          "why": "Регуляторная неопределенность замедляет развитие продуктов — компаниям нужно следить за процессом, чтобы подготовиться к новым правилам.",
-          "category": "big_news",
-          "score": 3,
-          "source_name": "New York Times",
-          "source_url": "https://www.techmeme.com/261126/p26#a261126p26",
-          "candidate_urls": [
-            "https://www.techmeme.com/261126/p26#a261126p26"
-          ],
-          "n": 7,
-          "status": "offered"
-        }
-      ]
-    },
     "11281603": {
       "created_at": "2026-11-28T16:03:40Z",
       "message_id": 236,
@@ -378,6 +272,141 @@
             "https://www.techmeme.com/261129/p12#a261129p12"
           ],
           "n": 6,
+          "status": "offered"
+        }
+      ]
+    },
+    "11302004": {
+      "created_at": "2026-11-30T20:04:24Z",
+      "message_id": 240,
+      "topics": [
+        {
+          "title": "Mistral выпустила многомодальную модель Clipstral (1.2B)",
+          "what": "Mistral представила открытую 1.2B модель для обработки картинок, видео и текста с нулевой предварительной настройкой.",
+          "why": "Компания вызывает закрытых лидеров открытыми решениями. Для продактов важна доступная альтернатива облачным API.",
+          "category": "lab_launch",
+          "score": 5,
+          "source_name": "Mistral",
+          "source_url": "https://mistral.ai/news/mistral-multimodal-embed/",
+          "candidate_urls": [
+            "https://mistral.ai/news/mistral-multimodal-embed/"
+          ],
+          "n": 1,
+          "status": "offered"
+        },
+        {
+          "title": "Google разрешила отключить обучение AI, сохраняя историю",
+          "what": "Google отменила политику автоматического использования поиска для обучения AI. Теперь пользователи могут отключить это отдельно.",
+          "why": "Первый откат крупного лидера под юридическим давлением. Сигнал: регуляция по использованию данных ужесточается.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "Google",
+          "source_url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+          "candidate_urls": [
+            "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+            "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
+          ],
+          "n": 2,
+          "status": "offered"
+        },
+        {
+          "title": "AI помогла математикам решить одну из сложнейших проблем",
+          "what": "Учёные на конференции в британском парламенте показали, как AI помогла взломать ключевую проблему теории чисел.",
+          "why": "AI меняет правила в фундаментальной науке. Это конкурентное преимущество для R&D команп; учёные работают быстрее с партнёром-AI.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "MIT Technology Review",
+          "source_url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+          "candidate_urls": [
+            "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"
+          ],
+          "n": 3,
+          "status": "offered"
+        },
+        {
+          "title": "Google и Molecule.one открыли химическую реакцию с AI",
+          "what": "Google и стартап использовали AI для открытия коммерчески значимой химической реакции, доказав потенциал автолабораторий.",
+          "why": "Первый крупный практический результат. Угроза для традиционного research; возможность для новых компаний войти в R&D фармы.",
+          "category": "lab_launch",
+          "score": 4,
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+          "candidate_urls": [
+            "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/"
+          ],
+          "n": 4,
+          "status": "offered"
+        },
+        {
+          "title": "OpenAI предложила стандарты контроля над фронтирным AI",
+          "what": "OpenAI опубликовала рамку для регуляции с 'speed limit' на обучение и гарантиями контроля человека над сверхмощным AI.",
+          "why": "Лидер сам пишет правила. Может стать стандартом регуляции; важно, будут ли конкуренты его принимать или игнорировать.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "OpenAI",
+          "source_url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+          "candidate_urls": [
+            "https://openai.com/index/people-must-remain-in-control-of-the-future",
+            "https://www.techmeme.com/261130/p40#a261130p40"
+          ],
+          "n": 5,
+          "status": "offered"
+        },
+        {
+          "title": "Enact собрала $30M на роботов с тактильным чувством",
+          "what": "Zurich-стартап закрыл $30M на роботов, которые 'чувствуют' текстуру. Инвесторы: Yann LeCun, Arthur Mensch, Thomas Wolf.",
+          "why": "Смещение внимания с языка на физику и роботизацию. Крупные имена инвестят в новую категорию embedded AI.",
+          "category": "startup_launch",
+          "score": 4,
+          "source_name": "MIT Technology Review",
+          "source_url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+          "candidate_urls": [
+            "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/"
+          ],
+          "n": 6,
+          "status": "offered"
+        },
+        {
+          "title": "Apple подписала контракты с издателями для обучения Siri",
+          "what": "Apple заключила лицензионные сделки с AP, CNN, BBC для обучения Siri AI на лицензированном контенте. Платит по доле использования.",
+          "why": "Юридический ход в войне за данные обучения. OpenAI и Anthropic давили на то же; Apple первая платит издателям.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "The Verge",
+          "source_url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+          "candidate_urls": [
+            "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+            "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/"
+          ],
+          "n": 7,
+          "status": "offered"
+        },
+        {
+          "title": "Amazon запустила офисные приложения с AI для конкуренции",
+          "what": "AWS представила Quick Docs, Sheets и Slides — набор офисных инструментов с AI для конкуренции с Microsoft 365 и Google Workspace.",
+          "why": "Microsoft 365 + OpenAI пока лидируют. Amazon пытается отхватить долю через облако AWS; угроза синергии Microsoft-OpenAI.",
+          "category": "lab_launch",
+          "score": 3,
+          "source_name": "The Verge",
+          "source_url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+          "candidate_urls": [
+            "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides"
+          ],
+          "n": 8,
+          "status": "offered"
+        },
+        {
+          "title": "Anthropic отложила модель и призвала к законам о замедлении",
+          "what": "Anthropic сдвинула pretraining следующей модели на 6 недель. CEO Dario Amodei предложил законы для 'speed limit' на фронтирные AI.",
+          "why": "Даже лидеры говорят о пакте замедления. Вопрос: кто первый нарушит? Это капитуляция перед регуляцией или гипноз конкурентов.",
+          "category": "big_news",
+          "score": 3,
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+          "candidate_urls": [
+            "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+          ],
+          "n": 9,
           "status": "offered"
         }
       ]

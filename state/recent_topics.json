@@ -1,53 +1,6 @@
 {
   "topics": [
     {
-      "topic": "Q.ANT создала чипы на основе света для AI вычислений",
-      "url": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/",
-      "ts": "2026-11-27T17:20:32Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Nvidia остановила поставки чипов в Юго-Восточную Азию",
-      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-      "ts": "2026-11-27T17:20:32Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Запреты Трампа сделали Huawei центром AI-амбиций Китая",
-      "url": "https://www.techmeme.com/261127/p7#a261127p7",
-      "ts": "2026-11-27T17:20:32Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Restricted Blackwell чипы Nvidia найдены в центре обработки Шанхая",
-      "url": "https://www.techmeme.com/261127/p6#a261127p6",
-      "ts": "2026-11-27T17:20:32Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Dante Security привлекла $10М на мониторинг AI-агентов",
-      "url": "https://www.techmeme.com/261126/p27#a261126p27",
-      "ts": "2026-11-27T17:20:32Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Инвесторы на рекорде выходят из акций Тайваня из-за опасений AI-валюации",
-      "url": "https://www.techmeme.com/261127/p2#a261127p2",
-      "ts": "2026-11-27T17:20:32Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Конгресс ускоряет работу над регулированием AI, но законы идут медленно",
-      "url": "https://www.techmeme.com/261126/p26#a261126p26",
-      "ts": "2026-11-27T17:20:32Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Q.ANT создала чипы на основе света для AI вычислений",
-      "url": "https://www.wired.com/story/a-new-breed-of-chip-runs-ai-models-using-waves-of-light/",
-      "ts": "2026-11-27T18:59:16Z"
-    },
-    {
       "topic": "Embo выходит из режима секретности с $110М инвестиций на мир-модели",
       "url": "https://www.techmeme.com/261128/p1#a261128p1",
       "ts": "2026-11-28T16:03:40Z",
@@ -153,6 +106,60 @@
       "topic": "OpenAI анализирует использование ChatGPT для советов по жизни",
       "url": "https://www.techmeme.com/261129/p12#a261129p12",
       "ts": "2026-11-29T22:39:36Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Mistral выпустила многомодальную модель Clipstral (1.2B)",
+      "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "ts": "2026-11-30T20:04:24Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Google разрешила отключить обучение AI, сохраняя историю",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "ts": "2026-11-30T20:04:24Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "AI помогла математикам решить одну из сложнейших проблем",
+      "url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
+      "ts": "2026-11-30T20:04:24Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Google и Molecule.one открыли химическую реакцию с AI",
+      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
+      "ts": "2026-11-30T20:04:24Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "OpenAI предложила стандарты контроля над фронтирным AI",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "ts": "2026-11-30T20:04:24Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Enact собрала $30M на роботов с тактильным чувством",
+      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+      "ts": "2026-11-30T20:04:24Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Apple подписала контракты с издателями для обучения Siri",
+      "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+      "ts": "2026-11-30T20:04:24Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Amazon запустила офисные приложения с AI для конкуренции",
+      "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+      "ts": "2026-11-30T20:04:24Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Anthropic отложила модель и призвала к законам о замедлении",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "ts": "2026-11-30T20:04:24Z",
       "kind": "offered"
     }
   ]
