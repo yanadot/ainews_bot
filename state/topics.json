@@ -410,6 +410,138 @@
           "status": "offered"
         }
       ]
+    },
+    "12010921": {
+      "created_at": "2026-12-01T09:21:40Z",
+      "message_id": 241,
+      "topics": [
+        {
+          "title": "OpenAI не может собрать $20B раунд даже на $1.25T",
+          "what": "OpenAI сокращает раунд инвестиций с целевых $30B на $20B, валюация упала с $1.4T+ на $1.25T. Даже самый популярный AI-продукт сложнее собирать.",
+          "why": "Сигнал переоценки: если OpenAI давится на фундинге, это меняет кассу для всех AI-стартапов. VC-деньги замораживаются.",
+          "category": "big_news",
+          "score": 5,
+          "source_name": "Financial Times",
+          "source_url": "https://www.techmeme.com/261201/p1#a261201p1",
+          "candidate_urls": [
+            "https://www.techmeme.com/261201/p1#a261201p1"
+          ],
+          "n": 1,
+          "status": "offered"
+        },
+        {
+          "title": "Google запустила Antigravity — агентов для разработки",
+          "what": "Google выпустила Antigravity под руководством Варуна Мохана — платформу, где агенты берут на себя задачи разработки ПО, меняя рабочий процесс инженеров.",
+          "why": "Агенты переходят из исследований в прод. Конкурент OpenAI в категории разработчик-инструменты. Нужно смотреть продактам в B2Dev.",
+          "category": "lab_launch",
+          "score": 4,
+          "source_name": "Google",
+          "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+          "candidate_urls": [
+            "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
+          ],
+          "n": 2,
+          "status": "offered"
+        },
+        {
+          "title": "Soket AI собрала $27M на триллион-параметрную модель",
+          "what": "Индия возглавила раунд $27M для Soket AI, которая разрабатывает триллион-параметровую модель. Компания в переговорах о $200M+ на следующий раунд.",
+          "why": "Индия выходит на глобальный рынок базовых моделей, конкурирует с US и China. Новый вектор капитала и таланта в AI.",
+          "category": "funding",
+          "score": 4,
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+          "candidate_urls": [
+            "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/"
+          ],
+          "n": 3,
+          "status": "offered"
+        },
+        {
+          "title": "Aries Global: $500M на M&A и модернизацию софта через AI",
+          "what": "Aries Global получила $500M non-dilutive funding (не акции) от General Catalyst. Компания покупает установившихся софт-вендоров и внедряет AI для повышения ценности.",
+          "why": "Новая модель консолидации: не синергии, а AI-редизайн. Сигнал, что старые софт-компании без AI-апгрейда переоценены.",
+          "category": "funding",
+          "score": 4,
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
+          "candidate_urls": [
+            "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
+          ],
+          "n": 4,
+          "status": "offered"
+        },
+        {
+          "title": "Nscale сдаёт компьютинг Китаю на $3B через Юго-Восток",
+          "what": "Nscale (UK) заключила контракты на $3B по аренде вычислительных ресурсов для ByteDance, Tencent и других. Чипы GB300 находятся в Индонезии.",
+          "why": "Китай обходит санкции через компьютинг-центры в соседних странах. Nvidia теряет контроль над распределением. Геополитическое давление на экспорт.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "Financial Times",
+          "source_url": "https://www.techmeme.com/261201/p2#a261201p2",
+          "candidate_urls": [
+            "https://www.techmeme.com/261201/p2#a261201p2"
+          ],
+          "n": 5,
+          "status": "offered"
+        },
+        {
+          "title": "40+ AI-компаний открыли офисы в Сингапуре в 2026",
+          "what": "В Сингапуре открыли или расширили офисы 40+ AI-компаний: половина из США, пятая часть из Европы. Для амеров это часто первый офис в Азии.",
+          "why": "Юго-Восточная Азия становится региональным хабом для AI. Сигнал про выход компаний из Америки в поиск регуляции и талантов.",
+          "category": "big_news",
+          "score": 3,
+          "source_name": "Bloomberg",
+          "source_url": "https://www.techmeme.com/261201/p4#a261201p4",
+          "candidate_urls": [
+            "https://www.techmeme.com/261201/p4#a261201p4"
+          ],
+          "n": 6,
+          "status": "offered"
+        },
+        {
+          "title": "College Board потеряла данные учеников, взломщик использовал AI",
+          "what": "College Board потеряла данные студентов и профессионалов SAT/AP. Взломщик, по словам компании, использовал «sophisticated AI tools».",
+          "why": "AI становится инструментом киберпреступников. Сигнал про новые классы взломов и нужду в безопасности для B2B-продактов.",
+          "category": "big_news",
+          "score": 3,
+          "source_name": "The Verge",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
+          "candidate_urls": [
+            "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach"
+          ],
+          "n": 7,
+          "status": "offered"
+        },
+        {
+          "title": "Reonic собрала €40M+ для AI установщиков солнечных панелей",
+          "what": "Берлинский Reonic завершил Series B на €40M+ под руководством Lazard Elaia. Платформа помогает установщикам СП/тепловых насосов с расчётами и управлением проектами.",
+          "why": "AI приносит операционную эффективность в узкие B2B-категории. Пример, что не нужно быть Uber, чтобы привлечь крупный капитал.",
+          "category": "funding",
+          "score": 3,
+          "source_name": "Tech.eu",
+          "source_url": "https://www.techmeme.com/261201/p8#a261201p8",
+          "candidate_urls": [
+            "https://www.techmeme.com/261201/p8#a261201p8"
+          ],
+          "n": 8,
+          "status": "offered"
+        },
+        {
+          "title": "Latent Space: почему инвесторы ошибаются о темпе AI",
+          "what": "Latent Space опубликовал анализ, почему предсказания из «Decade Ahead» меняются. Второй год показал, что AI развивается быстрее, чем ожидалось.",
+          "why": "Перспектива для продактов: планируй на ускорение, а не на замедление. Компании, ставившие на паузу, могут отстать.",
+          "category": "analysis",
+          "score": 3,
+          "source_name": "Latent Space",
+          "source_url": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/",
+          "candidate_urls": [
+            "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/"
+          ],
+          "n": 9,
+          "status": "offered"
+        }
+      ]
     }
   }
 }
