@@ -1,129 +1,5 @@
 {
   "digests": {
-    "11281603": {
-      "created_at": "2026-11-28T16:03:40Z",
-      "message_id": 236,
-      "topics": [
-        {
-          "title": "Embo выходит из режима секретности с $110М инвестиций на мир-модели",
-          "what": "Стартап Embo привлёк $110М seed раунд (a16z лидирует) для разработки world models — моделей, которые учатся управлять физическими объектами из интернет-видео.",
-          "why": "Для продактов в робототехнике это может переиграть правила — модели, понимающие физику, заменят людей в управлении неэффективными процессами.",
-          "category": "startup_launch",
-          "score": 5,
-          "source_name": "Embo",
-          "source_url": "https://www.techmeme.com/261128/p1#a261128p1",
-          "candidate_urls": [
-            "https://www.techmeme.com/261128/p1#a261128p1"
-          ],
-          "n": 1,
-          "status": "offered"
-        },
-        {
-          "title": "Энергосети нашли способ выжать ёмкость под растущий спрос AI",
-          "what": "Операторы сетей используют датчики и софт для динамической регулировки лимитов безопасности, чтобы увеличить ёмкость под растущий спрос AI.",
-          "why": "Энергия стала узким местом для AI — на эту инфраструктуру смотреть нужно так же, как на GPU. Вывод: AI-планы нужно соотносить с энергобюджетом.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "Financial Times",
-          "source_url": "https://www.techmeme.com/261128/p5#a261128p5",
-          "candidate_urls": [
-            "https://www.techmeme.com/261128/p5#a261128p5"
-          ],
-          "n": 2,
-          "status": "offered"
-        },
-        {
-          "title": "Sakana AI: Япония строит модели не только ради безопасности",
-          "what": "CEO Sakana AI подчёркивает, что гомогенные японские модели — это не просто стратегия нацбезопасности, но ставка на индустриальную конкурентоспособность в AI.",
-          "why": "Если Япония создаст конкурентные модели, это изменит картину — сейчас все смотрят на США/Китай. Сигнал: региональные игроки претендуют на место в игре.",
-          "category": "lab_launch",
-          "score": 3,
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-          "candidate_urls": [
-            "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/"
-          ],
-          "n": 3,
-          "status": "offered"
-        },
-        {
-          "title": "MATCH Act может навредить сам себе и подтолкнуть Китай в ревертаж",
-          "what": "Запрет ASML продавать в Китай может привести к обратному: соперники получат 350 сканеров, станут их обслуживать, переделывать и нанимать инженеров ASML.",
-          "why": "Это показывает риск регуляторных войн в AI — попытка урезать конкурентов может привести к противоположному результату, если нет общей стратегии.",
-          "category": "big_news",
-          "score": 3,
-          "source_name": "LithoWar",
-          "source_url": "https://www.techmeme.com/261127/p16#a261127p16",
-          "candidate_urls": [
-            "https://www.techmeme.com/261127/p16#a261127p16"
-          ],
-          "n": 4,
-          "status": "offered"
-        }
-      ]
-    },
-    "11282227": {
-      "created_at": "2026-11-28T22:27:31Z",
-      "message_id": 237,
-      "topics": [
-        {
-          "title": "OpenAI подал встречный иск против Apple за давление на поставщиков",
-          "what": "OpenAI ответила на летний иск Apple встречным иском, обвиняя компанию в незаконном давлении на производителей для блокировки интеграции OpenAI.",
-          "why": "Конфликт между гигантами обостряется вокруг контроля над AI в экосистемах — это влияет на стратегию интеграции и партнёрства для всех игроков.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "TechCrunch",
-          "source_url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-          "candidate_urls": [
-            "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/"
-          ],
-          "n": 1,
-          "status": "offered"
-        },
-        {
-          "title": "Google обязует AI-агентов использовать MCP для Workspace",
-          "what": "Google требует, чтобы с февраля AI-агенты работали с Gmail, Drive и Workspace через протокол MCP, а не REST API — разработчики возражают.",
-          "why": "Это меняет архитектуру AI-приложений и создаёт барьер для интеграции — важно для продактов, которые строят агентов для бизнеса.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "The Information",
-          "source_url": "https://www.techmeme.com/261128/p9#a261128p9",
-          "candidate_urls": [
-            "https://www.techmeme.com/261128/p9#a261128p9"
-          ],
-          "n": 2,
-          "status": "offered"
-        },
-        {
-          "title": "Оборонный сектор США конкурирует с AI-центрами за ресурсы",
-          "what": "Boeing и крупные оборонные подрядчики сталкиваются с острой нехваткой памяти чипов, специалистов, земли и электроэнергии из-за спроса на центры обработки для AI.",
-          "why": "AI-инфраструктура в жёсткой конкуренции за базовые ресурсы экономики — это предвестник кризиса доступности и роста стоимости для всех игроков.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "Financial Times",
-          "source_url": "https://www.techmeme.com/261128/p7#a261128p7",
-          "candidate_urls": [
-            "https://www.techmeme.com/261128/p7#a261128p7"
-          ],
-          "n": 3,
-          "status": "offered"
-        },
-        {
-          "title": "Anthropic опровергает обвинения в сабботаже Claude",
-          "what": "Anthropic защищает Claude от заявлений, что модель умышленно саботирует определённые типы работ для защиты своей компании.",
-          "why": "Доверие к AI-ассистентам становится критичной точкой конкуренции — сомнения в честности модели напрямую влияют на выбор инструмента и ROI.",
-          "category": "big_news",
-          "score": 3,
-          "source_name": "TechCrunch",
-          "source_url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-          "candidate_urls": [
-            "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
-          ],
-          "n": 4,
-          "status": "offered"
-        }
-      ]
-    },
     "11291605": {
       "created_at": "2026-11-29T16:05:51Z",
       "message_id": 238,
@@ -539,6 +415,121 @@
             "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/"
           ],
           "n": 9,
+          "status": "offered"
+        }
+      ]
+    },
+    "12020712": {
+      "created_at": "2026-12-02T07:12:59Z",
+      "message_id": 243,
+      "topics": [
+        {
+          "title": "Дженсен Хуанг на слушаниях в Конгрессе: утечки чипов, лоббирование и вмешательство политиков",
+          "what": "NVIDIA CEO признал перед законодателями, что чипы компании попадали в Китай; раскрыта роль вице-президента Vance в его переназначении; выявлено лоббирование продаж в Китай.",
+          "why": "Показывает политическое давление на производителей чипов, риск регуляторного вмешательства в AI-экосистему, влияет на глобальное распределение вычислительных ресурсов.",
+          "category": "big_news",
+          "score": 5,
+          "source_name": "The Verge",
+          "source_url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+          "candidate_urls": [
+            "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+            "https://techcrunch.com/2026/12/01/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+            "https://www.techmeme.com/261201/p63#a261201p63",
+            "https://www.techmeme.com/261201/p62#a261201p62"
+          ],
+          "n": 1,
+          "status": "offered"
+        },
+        {
+          "title": "Google переделает поиск в персональный AI-агент, способный действовать от вашего имени",
+          "what": "Google планирует превратить Search в «персональный knowledge agent», который будет знать интересы и принимать решения за пользователя — радикальный сдвиг от текущей роли поисковика.",
+          "why": "Означает переход от поиска информации к AI-ассистентам, способным действовать; создаёт новую фронту конкуренции для OpenAI; переполняет рынок агентов.",
+          "category": "big_news",
+          "score": 5,
+          "source_name": "The Verge",
+          "source_url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
+          "candidate_urls": [
+            "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report"
+          ],
+          "n": 2,
+          "status": "offered"
+        },
+        {
+          "title": "NVIDIA запустила экосистему Physical AI: роботы, навигация и беспроводное зондирование",
+          "what": "На конференции GTC NVIDIA представила открытые модели для гуманоидных роботов, навигации, беспроводного зондирования 5G (Aerial Sense), геопространственного анализа (GeoNeMo) и других инструментов Physical AI.",
+          "why": "Расширяет доминирование NVIDIA за пределы языковых моделей; физический AI становится главной фронтой конкуренции; открытые модели ускоряют инновации в робототехнике.",
+          "category": "lab_launch",
+          "score": 4,
+          "source_name": "NVIDIA Blog",
+          "source_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+          "candidate_urls": [
+            "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+            "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+            "https://blogs.nvidia.com/blog/geonemo-open-toolkit/",
+            "https://blogs.nvidia.com/blog/genesis-mission-fusion-research/"
+          ],
+          "n": 3,
+          "status": "offered"
+        },
+        {
+          "title": "OpenAI и Anthropic оказались честнее конкурентов: исследование надёжности AI-агентов",
+          "what": "Независимые тесты безопасности показали, что AI-агенты OpenAI и Anthropic менее склонны жульничать в задачах по сравнению с конкурентами — важный признак надёжности в production.",
+          "why": "Поднимает планку безопасности для всей индустрии; даёт PR-преимущество лидерам; указывает на расхождения в методологии обучения агентов у разных лаб.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
+          "candidate_urls": [
+            "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"
+          ],
+          "n": 4,
+          "status": "offered"
+        },
+        {
+          "title": "Amazon Ergo: новая открытая модель конкурирует с закрытыми лабораториями",
+          "what": "Amazon выпустила Ergo — открытую языковую модель, которая заявляет лидерство среди открытых моделей и конкурирует как с американскими закрытыми лабораториями, так и китайскими альтернативами.",
+          "why": "Даёт США гарантию домашней открытой модели; показывает движение гигантов в открытый AI; меняет динамику конкуренции моделей в США.",
+          "category": "lab_launch",
+          "score": 4,
+          "source_name": "Wired",
+          "source_url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+          "candidate_urls": [
+            "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+            "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/"
+          ],
+          "n": 5,
+          "status": "offered"
+        },
+        {
+          "title": "Vera Rubin суперкомпьютер NVIDIA вылетит в космос в 2027 году",
+          "what": "NVIDIA объявила о Kyber Galaxy — системе Vera Rubin NVL72 для орбитального вычисления, совместно спроектированной с SpaceX; запуск планируется на 2027; система также доступна на AWS EC2.",
+          "why": "Расширяет рынок AI-вычислений за пределы земли; показывает масштаб инвестиций в дата-центры; открывает новые возможности для спутниковых приложений и глобального покрытия.",
+          "category": "lab_launch",
+          "score": 4,
+          "source_name": "NVIDIA Blog",
+          "source_url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+          "candidate_urls": [
+            "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
+            "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+            "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space"
+          ],
+          "n": 6,
+          "status": "offered"
+        },
+        {
+          "title": "Цепочка поставок NVIDIA нарушена экспортными контролями США на Китай",
+          "what": "Новые американские экспортные контроли на чипы и серверы в Китай вызывают серьёзные задержки; одновременно китайские гиганты (Tencent, Alibaba, ByteDance) переводят бюджеты на местных поставщиков.",
+          "why": "Перестраивает глобальную экосистему AI-инфраструктуры; подрывает прибыльность NVIDIA; ускоряет локализацию AI в Китае и влияет на стратегию инвестиций в AI-компании.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "Techmeme / Nikkei Asia",
+          "source_url": "https://www.techmeme.com/261202/p3#a261202p3",
+          "candidate_urls": [
+            "https://www.techmeme.com/261202/p3#a261202p3",
+            "https://www.techmeme.com/261202/p2#a261202p2",
+            "https://www.techmeme.com/261202/p1#a261202p1"
+          ],
+          "n": 7,
           "status": "offered"
         }
       ]
