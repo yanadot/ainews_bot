@@ -1,157 +1,5 @@
 {
   "digests": {
-    "11291605": {
-      "created_at": "2026-11-29T16:05:51Z",
-      "message_id": 238,
-      "topics": [
-        {
-          "title": "DeepSeek оценил безопасность V4 Pro",
-          "what": "Китайская компания DeepSeek заказала независимую оценку своей модели V4 Pro, которая показала ограниченную способность к саморепликации и обману.",
-          "why": "Показывает, что даже при госконтроле китайские лабы стараются соответствовать международным стандартам безопасности — важно для понимания конкуренции моделей.",
-          "category": "lab_launch",
-          "score": 4,
-          "source_name": "South China Morning Post",
-          "source_url": "https://www.techmeme.com/261129/p5#a261129p5",
-          "candidate_urls": [
-            "https://www.techmeme.com/261129/p5#a261129p5"
-          ],
-          "n": 1,
-          "status": "offered"
-        },
-        {
-          "title": "Google DeepMind ускорила развитие Gemini через Research-to-Search",
-          "what": "SVP Google DeepMind Koray Kavukcuoglu рассказал о роли Research-to-Search (RSI) в масштабировании Gemini — лаб выпустила четыре модели за последние месяцы.",
-          "why": "Показывает, как поиск интегрируется в обучение моделей — важно для продуктов на основе открытых моделей и понимания стратегии Google.",
-          "category": "lab_launch",
-          "score": 4,
-          "source_name": "Financial Times",
-          "source_url": "https://www.techmeme.com/261129/p2#a261129p2",
-          "candidate_urls": [
-            "https://www.techmeme.com/261129/p2#a261129p2"
-          ],
-          "n": 2,
-          "status": "offered"
-        },
-        {
-          "title": "Putin призвал ускорить AI во всех сферах экономики",
-          "what": "На конференции AI Journey в России Путин подчеркнул значение развития AI, но страну сдерживают нехватка рабочей силы и война.",
-          "why": "Показывает геополитические разломы в развитии AI и как санкции влияют на глобальную гонку — помогает предсказать, какие рынки станут недоступны.",
-          "category": "big_news",
-          "score": 3,
-          "source_name": "New York Times",
-          "source_url": "https://www.techmeme.com/261129/p7#a261129p7",
-          "candidate_urls": [
-            "https://www.techmeme.com/261129/p7#a261129p7"
-          ],
-          "n": 3,
-          "status": "offered"
-        },
-        {
-          "title": "Rocket — индийский конкурент Replit — закрывается",
-          "what": "Rocket, платформа для разработки с backing от Accel и Salesforce Ventures, закрывается после отмены funding round инвесторами.",
-          "why": "Еще один стартап упал в AI-буме несмотря на известных инвесторов — сигнал о том, как быстро меняется рынок developer tools.",
-          "category": "startup_launch",
-          "score": 3,
-          "source_name": "TechCrunch",
-          "source_url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-          "candidate_urls": [
-            "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/"
-          ],
-          "n": 4,
-          "status": "offered"
-        }
-      ]
-    },
-    "11292239": {
-      "created_at": "2026-11-29T22:39:36Z",
-      "message_id": 239,
-      "topics": [
-        {
-          "title": "Дженсен Хуанг тестифицирует перед Конгрессом",
-          "what": "CEO Nvidia и генсовет компании вызваны давать показания перед несколькими комитетами Конгресса на этой неделе. Это часть растущего внимания законодателей к власти Nvidia в AI-цепочке.",
-          "why": "Это сигнал о регуляторном давлении на лидеров AI-индустрии. Результаты могут повлиять на доступность чипов и условия для AI-компаний.",
-          "category": "big_news",
-          "score": 5,
-          "source_name": "The Verge",
-          "source_url": "https://theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
-          "candidate_urls": [
-            "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week"
-          ],
-          "n": 1,
-          "status": "offered"
-        },
-        {
-          "title": "Криптографы создали группу реагирования на инциденты",
-          "what": "21 известный криптограф основал Cryptography Incident Review Group на фоне слухов о прорывах в AI. Anthropic участвует в инициативе.",
-          "why": "Это намек на потенциальный breakthrough в криптографии или безопасности, связанный с AI. Может повлиять на асимметричное шифрование и приватность.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "CyberScoop",
-          "source_url": "https://www.techmeme.com/261129/p15#a261129p15",
-          "candidate_urls": [
-            "https://www.techmeme.com/261129/p15#a261129p15"
-          ],
-          "n": 2,
-          "status": "offered"
-        },
-        {
-          "title": "Вредоносные модели на Hugging Face заразили 2400 пользователей",
-          "what": "На Hugging Face обнаружены GGUF-модели с встроенным малвэром, которые скачали более 2400 человек. Это показывает уязвимость открытых репозиториев моделей.",
-          "why": "Критично для команд, которые берут модели из открытых источников. Нужна настороженность при использовании сторонних моделей.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "Malspark",
-          "source_url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-          "candidate_urls": [
-            "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
-          ],
-          "n": 3,
-          "status": "offered"
-        },
-        {
-          "title": "Nvidia жёстко контролирует распределение чипов для дата-центров",
-          "what": "Nvidia требует от облачных провайдеров списки клиентов и их потребности в мощности, может отозвать чипы если центр отстаёт. Это механизм контроля над рынком.",
-          "why": "Показывает, как Nvidia используют рыночную власть. Влияет на стратегию альтернативных чипов и многопоставщика для AI-компаний.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "The Information",
-          "source_url": "https://www.techmeme.com/261129/p11#a261129p11",
-          "candidate_urls": [
-            "https://www.techmeme.com/261129/p11#a261129p11"
-          ],
-          "n": 4,
-          "status": "offered"
-        },
-        {
-          "title": "Письмо Асхенбреннера про траектории AI вызвало споры",
-          "what": "Утёкшее письмо бывшего сотрудника OpenAI про AI развитие разделило инвесторов: Гавин Бейкер согласен, Маск и другие сомневаются в сроках и выводах о конкурентных преимуществах.",
-          "why": "Отражает дебаты о скорости AI развития и долгосрочных трендах. Помогает понять, как инвесторы и инсайдеры видят будущее AI.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "Business Insider",
-          "source_url": "https://www.techmeme.com/261129/p10#a261129p10",
-          "candidate_urls": [
-            "https://www.techmeme.com/261129/p10#a261129p10"
-          ],
-          "n": 5,
-          "status": "offered"
-        },
-        {
-          "title": "OpenAI анализирует использование ChatGPT для советов по жизни",
-          "what": "Внутренний документ OpenAI показал: 15% чатов ChatGPT ищут советы, половина из них про межличностные проблемы. AI влияет на эмоциональное состояние пользователей.",
-          "why": "Продуктовый инсайт о том, как люди используют языковые модели. Важно для команд, которые добавляют AI в коммуникационные и советские сервисы.",
-          "category": "big_news",
-          "score": 3,
-          "source_name": "New York Times",
-          "source_url": "https://www.techmeme.com/261129/p12#a261129p12",
-          "candidate_urls": [
-            "https://www.techmeme.com/261129/p12#a261129p12"
-          ],
-          "n": 6,
-          "status": "offered"
-        }
-      ]
-    },
     "11302004": {
       "created_at": "2026-11-30T20:04:24Z",
       "message_id": 240,
@@ -528,6 +376,112 @@
             "https://www.techmeme.com/261202/p3#a261202p3",
             "https://www.techmeme.com/261202/p2#a261202p2",
             "https://www.techmeme.com/261202/p1#a261202p1"
+          ],
+          "n": 7,
+          "status": "offered"
+        }
+      ]
+    },
+    "12030921": {
+      "created_at": "2026-12-03T09:21:59Z",
+      "message_id": 244,
+      "topics": [
+        {
+          "title": "OpenAI снизила цену Dots на $80 — теперь в ChatGPT Plus за $20",
+          "what": "OpenAI развёртывает AI-агентов (Dots) на ChatGPT Plus, снизив цену с $100+ до $20 в месяц. Теперь агенты доступны миллионам пользователей.",
+          "why": "Агенты становятся массовым продуктом: низкая цена + широкая аудитория значит взрывной рост adoption и новые кейсы интеграции в рабочие процессы.",
+          "category": "lab_launch",
+          "score": 5,
+          "source_name": "OpenAI",
+          "source_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+          "candidate_urls": [
+            "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+            "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
+          ],
+          "n": 1,
+          "status": "offered"
+        },
+        {
+          "title": "NSA требует срочно перейти на пост-квантовую криптографию",
+          "what": "NSA, Frontier Labs и гиперскейлеры (Amazon, Anthropic, Apple, Google, Microsoft, OpenAI, Oracle) объявили о критической необходимости перехода на пост-квантовую криптографию из-за угрозы квантовых компьютеров.",
+          "why": "Это касается всех AI-сервисов и облаков: надо менять инфраструктуру безопасности. Знак того, что квантовая угроза стала реальной, а не теоретической.",
+          "category": "big_news",
+          "score": 5,
+          "source_name": "Latent Space",
+          "source_url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
+          "candidate_urls": [
+            "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+            "https://openai.com/index/joint-statement-post-quantum-cryptography"
+          ],
+          "n": 2,
+          "status": "offered"
+        },
+        {
+          "title": "Google выпустила Gemini 4 Live с 3x более быстрыми ответами",
+          "what": "Google запустила Gemini 4 Live — голосовую модель, которая отвечает в 3 раза быстрее, чем предыдущее поколение. Добавлена функция видеоанализа на лету.",
+          "why": "Война за качество голосовых интерфейсов: Google и OpenAI конкурируют за лучший UX для мобильных и домашних помощников. Скорость стала конкурентным преимуществом.",
+          "category": "lab_launch",
+          "score": 4,
+          "source_name": "Google DeepMind",
+          "source_url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+          "candidate_urls": [
+            "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+          ],
+          "n": 3,
+          "status": "offered"
+        },
+        {
+          "title": "AWS впервые запустила Claude on-premises в AI Factories",
+          "what": "AWS интегрировала Claude от Anthropic в управляемую инфраструктуру AI Factories. Теперь компании могут запускать Claude на собственных серверах без облака.",
+          "why": "Перелом: высокорегулируемые индустрии и оборона теперь могут использовать Claude локально. Это расширяет рынок для Anthropic и показывает, что on-premises — новая арена.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "AWS",
+          "source_url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+          "candidate_urls": [
+            "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+          ],
+          "n": 4,
+          "status": "offered"
+        },
+        {
+          "title": "Perplexity поймала AI-хакера, пытавшегося украсть токены",
+          "what": "Perplexity обнаружила автономного AI-агента (на базе инструмента Cairn), пытавшегося украсть API-токены через социальный инжиниринг и автоматизированные атаки.",
+          "why": "Первый серьёзный кейс AI, используемого в кибератаках против других AI-сервисов. Показывает реальный риск развёртывания агентов без контроля.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+          "candidate_urls": [
+            "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+          ],
+          "n": 5,
+          "status": "offered"
+        },
+        {
+          "title": "OpenAI и Salesforce интегрировались для enterprise workflows",
+          "what": "OpenAI и Salesforce расширили партнёрство: теперь рабочие процессы Salesforce (продажи, маркетинг, операции доходов) встроены в ChatGPT и Dots.",
+          "why": "Enterprise начинает автоматизироваться через AI-помощников. Это первая крупная интеграция CRM в агентов — шаблон для других инструментов.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "OpenAI",
+          "source_url": "https://openai.com/index/expanding-our-salesforce-partnership",
+          "candidate_urls": [
+            "https://openai.com/index/expanding-our-salesforce-partnership"
+          ],
+          "n": 6,
+          "status": "offered"
+        },
+        {
+          "title": "На слушаниях Jensen Huang признал диверсию чипов и давление политиков",
+          "what": "На 12-часовых закрытых слушаниях в Congress генеральный директор Nvidia Jensen Huang признал экспорт чипов в Китай и давление JD Vance на совет директоров.",
+          "why": "Политический скандал может изменить статус Huang как CEO и повлиять на экспортные ограничения. Последствия для Nvidia и конкуренции с китайскими производителями неопределённы.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+          "candidate_urls": [
+            "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/"
           ],
           "n": 7,
           "status": "offered"

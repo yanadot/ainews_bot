@@ -1,48 +1,48 @@
 {
-  "run_at": "2026-12-02T07:12:59Z",
-  "candidates": 47,
+  "run_at": "2026-12-03T09:21:59Z",
+  "candidates": 44,
   "offered": [
     {
       "n": 1,
-      "title": "Дженсен Хуанг на слушаниях в Конгрессе: утечки чипов, лоббирование и вмешательство политиков",
+      "title": "OpenAI снизила цену Dots на $80 — теперь в ChatGPT Plus за $20",
       "score": 5,
-      "source_url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress"
+      "source_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
     },
     {
       "n": 2,
-      "title": "Google переделает поиск в персональный AI-агент, способный действовать от вашего имени",
+      "title": "NSA требует срочно перейти на пост-квантовую криптографию",
       "score": 5,
-      "source_url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report"
+      "source_url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/"
     },
     {
       "n": 3,
-      "title": "NVIDIA запустила экосистему Physical AI: роботы, навигация и беспроводное зондирование",
+      "title": "Google выпустила Gemini 4 Live с 3x более быстрыми ответами",
       "score": 4,
-      "source_url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/"
+      "source_url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
     },
     {
       "n": 4,
-      "title": "OpenAI и Anthropic оказались честнее конкурентов: исследование надёжности AI-агентов",
+      "title": "AWS впервые запустила Claude on-premises в AI Factories",
       "score": 4,
-      "source_url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/"
+      "source_url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
     },
     {
       "n": 5,
-      "title": "Amazon Ergo: новая открытая модель конкурирует с закрытыми лабораториями",
+      "title": "Perplexity поймала AI-хакера, пытавшегося украсть токены",
       "score": 4,
-      "source_url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/"
+      "source_url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
     },
     {
       "n": 6,
-      "title": "Vera Rubin суперкомпьютер NVIDIA вылетит в космос в 2027 году",
+      "title": "OpenAI и Salesforce интегрировались для enterprise workflows",
       "score": 4,
-      "source_url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/"
+      "source_url": "https://openai.com/index/expanding-our-salesforce-partnership"
     },
     {
       "n": 7,
-      "title": "Цепочка поставок NVIDIA нарушена экспортными контролями США на Китай",
+      "title": "На слушаниях Jensen Huang признал диверсию чипов и давление политиков",
       "score": 4,
-      "source_url": "https://www.techmeme.com/261202/p3#a261202p3"
+      "source_url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/"
     }
   ]
 }
