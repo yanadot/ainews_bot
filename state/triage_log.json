@@ -1,48 +1,60 @@
 {
-  "run_at": "2026-12-03T09:21:59Z",
-  "candidates": 44,
+  "run_at": "2026-12-04T15:46:22Z",
+  "candidates": 57,
   "offered": [
     {
       "n": 1,
-      "title": "OpenAI снизила цену Dots на $80 — теперь в ChatGPT Plus за $20",
+      "title": "TeraWulf строит дата-центр на $5 млрд для Anthropic",
       "score": 5,
-      "source_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+      "source_url": "https://www.techmeme.com/261204/p4"
     },
     {
       "n": 2,
-      "title": "NSA требует срочно перейти на пост-квантовую криптографию",
+      "title": "Cognition оценили в $78 млрд, Baseten — $30 млрд",
       "score": 5,
-      "source_url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/"
+      "source_url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/"
     },
     {
       "n": 3,
-      "title": "Google выпустила Gemini 4 Live с 3x более быстрыми ответами",
+      "title": "OpenAI не может привлечь капитал: пузырь сдувается",
       "score": 4,
-      "source_url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
+      "source_url": "https://futurism.com/artificial-intelligence/openai-financial-trouble"
     },
     {
       "n": 4,
-      "title": "AWS впервые запустила Claude on-premises в AI Factories",
+      "title": "DoorDash взломали через автоматизированные AI-инструменты",
       "score": 4,
-      "source_url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+      "source_url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
     },
     {
       "n": 5,
-      "title": "Perplexity поймала AI-хакера, пытавшегося украсть токены",
+      "title": "Google выпустила Pillowfort для создания игр с AI",
       "score": 4,
-      "source_url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+      "source_url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming"
     },
     {
       "n": 6,
-      "title": "OpenAI и Salesforce интегрировались для enterprise workflows",
+      "title": "Mistral представила Crash Dynamics — модель для физики и инженерии",
       "score": 4,
-      "source_url": "https://openai.com/index/expanding-our-salesforce-partnership"
+      "source_url": "https://mistral.ai/news/mistral-crash-dynamics/"
     },
     {
       "n": 7,
-      "title": "На слушаниях Jensen Huang признал диверсию чипов и давление политиков",
+      "title": "Molmo 3 добавила 3D-понимание к vision-language моделям",
       "score": 4,
-      "source_url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/"
+      "source_url": "https://huggingface.co/blog/allenai/molmo3"
+    },
+    {
+      "n": 8,
+      "title": "Gemini API получила mid-conversation instructions",
+      "score": 4,
+      "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+    },
+    {
+      "n": 9,
+      "title": "AI-видео теперь переделывает реальное видео в поддельные ракурсы",
+      "score": 4,
+      "source_url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
     }
   ]
 }

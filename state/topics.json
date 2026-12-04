@@ -1,272 +1,5 @@
 {
   "digests": {
-    "11302004": {
-      "created_at": "2026-11-30T20:04:24Z",
-      "message_id": 240,
-      "topics": [
-        {
-          "title": "Mistral выпустила многомодальную модель Clipstral (1.2B)",
-          "what": "Mistral представила открытую 1.2B модель для обработки картинок, видео и текста с нулевой предварительной настройкой.",
-          "why": "Компания вызывает закрытых лидеров открытыми решениями. Для продактов важна доступная альтернатива облачным API.",
-          "category": "lab_launch",
-          "score": 5,
-          "source_name": "Mistral",
-          "source_url": "https://mistral.ai/news/mistral-multimodal-embed/",
-          "candidate_urls": [
-            "https://mistral.ai/news/mistral-multimodal-embed/"
-          ],
-          "n": 1,
-          "status": "offered"
-        },
-        {
-          "title": "Google разрешила отключить обучение AI, сохраняя историю",
-          "what": "Google отменила политику автоматического использования поиска для обучения AI. Теперь пользователи могут отключить это отдельно.",
-          "why": "Первый откат крупного лидера под юридическим давлением. Сигнал: регуляция по использованию данных ужесточается.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "Google",
-          "source_url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-          "candidate_urls": [
-            "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-            "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
-          ],
-          "n": 2,
-          "status": "offered"
-        },
-        {
-          "title": "AI помогла математикам решить одну из сложнейших проблем",
-          "what": "Учёные на конференции в британском парламенте показали, как AI помогла взломать ключевую проблему теории чисел.",
-          "why": "AI меняет правила в фундаментальной науке. Это конкурентное преимущество для R&D команп; учёные работают быстрее с партнёром-AI.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "MIT Technology Review",
-          "source_url": "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/",
-          "candidate_urls": [
-            "https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/"
-          ],
-          "n": 3,
-          "status": "offered"
-        },
-        {
-          "title": "Google и Molecule.one открыли химическую реакцию с AI",
-          "what": "Google и стартап использовали AI для открытия коммерчески значимой химической реакции, доказав потенциал автолабораторий.",
-          "why": "Первый крупный практический результат. Угроза для традиционного research; возможность для новых компаний войти в R&D фармы.",
-          "category": "lab_launch",
-          "score": 4,
-          "source_name": "TechCrunch",
-          "source_url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/",
-          "candidate_urls": [
-            "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/"
-          ],
-          "n": 4,
-          "status": "offered"
-        },
-        {
-          "title": "OpenAI предложила стандарты контроля над фронтирным AI",
-          "what": "OpenAI опубликовала рамку для регуляции с 'speed limit' на обучение и гарантиями контроля человека над сверхмощным AI.",
-          "why": "Лидер сам пишет правила. Может стать стандартом регуляции; важно, будут ли конкуренты его принимать или игнорировать.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "OpenAI",
-          "source_url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-          "candidate_urls": [
-            "https://openai.com/index/people-must-remain-in-control-of-the-future",
-            "https://www.techmeme.com/261130/p40#a261130p40"
-          ],
-          "n": 5,
-          "status": "offered"
-        },
-        {
-          "title": "Enact собрала $30M на роботов с тактильным чувством",
-          "what": "Zurich-стартап закрыл $30M на роботов, которые 'чувствуют' текстуру. Инвесторы: Yann LeCun, Arthur Mensch, Thomas Wolf.",
-          "why": "Смещение внимания с языка на физику и роботизацию. Крупные имена инвестят в новую категорию embedded AI.",
-          "category": "startup_launch",
-          "score": 4,
-          "source_name": "MIT Technology Review",
-          "source_url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
-          "candidate_urls": [
-            "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/"
-          ],
-          "n": 6,
-          "status": "offered"
-        },
-        {
-          "title": "Apple подписала контракты с издателями для обучения Siri",
-          "what": "Apple заключила лицензионные сделки с AP, CNN, BBC для обучения Siri AI на лицензированном контенте. Платит по доле использования.",
-          "why": "Юридический ход в войне за данные обучения. OpenAI и Anthropic давили на то же; Apple первая платит издателям.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "The Verge",
-          "source_url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
-          "candidate_urls": [
-            "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
-            "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/"
-          ],
-          "n": 7,
-          "status": "offered"
-        },
-        {
-          "title": "Amazon запустила офисные приложения с AI для конкуренции",
-          "what": "AWS представила Quick Docs, Sheets и Slides — набор офисных инструментов с AI для конкуренции с Microsoft 365 и Google Workspace.",
-          "why": "Microsoft 365 + OpenAI пока лидируют. Amazon пытается отхватить долю через облако AWS; угроза синергии Microsoft-OpenAI.",
-          "category": "lab_launch",
-          "score": 3,
-          "source_name": "The Verge",
-          "source_url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
-          "candidate_urls": [
-            "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides"
-          ],
-          "n": 8,
-          "status": "offered"
-        },
-        {
-          "title": "Anthropic отложила модель и призвала к законам о замедлении",
-          "what": "Anthropic сдвинула pretraining следующей модели на 6 недель. CEO Dario Amodei предложил законы для 'speed limit' на фронтирные AI.",
-          "why": "Даже лидеры говорят о пакте замедления. Вопрос: кто первый нарушит? Это капитуляция перед регуляцией или гипноз конкурентов.",
-          "category": "big_news",
-          "score": 3,
-          "source_name": "TechCrunch",
-          "source_url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
-          "candidate_urls": [
-            "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
-          ],
-          "n": 9,
-          "status": "offered"
-        }
-      ]
-    },
-    "12010921": {
-      "created_at": "2026-12-01T09:21:40Z",
-      "message_id": 241,
-      "topics": [
-        {
-          "title": "OpenAI не может собрать $20B раунд даже на $1.25T",
-          "what": "OpenAI сокращает раунд инвестиций с целевых $30B на $20B, валюация упала с $1.4T+ на $1.25T. Даже самый популярный AI-продукт сложнее собирать.",
-          "why": "Сигнал переоценки: если OpenAI давится на фундинге, это меняет кассу для всех AI-стартапов. VC-деньги замораживаются.",
-          "category": "big_news",
-          "score": 5,
-          "source_name": "Financial Times",
-          "source_url": "https://www.techmeme.com/261201/p1#a261201p1",
-          "candidate_urls": [
-            "https://www.techmeme.com/261201/p1#a261201p1"
-          ],
-          "n": 1,
-          "status": "offered"
-        },
-        {
-          "title": "Google запустила Antigravity — агентов для разработки",
-          "what": "Google выпустила Antigravity под руководством Варуна Мохана — платформу, где агенты берут на себя задачи разработки ПО, меняя рабочий процесс инженеров.",
-          "why": "Агенты переходят из исследований в прод. Конкурент OpenAI в категории разработчик-инструменты. Нужно смотреть продактам в B2Dev.",
-          "category": "lab_launch",
-          "score": 4,
-          "source_name": "Google",
-          "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
-          "candidate_urls": [
-            "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
-          ],
-          "n": 2,
-          "status": "offered"
-        },
-        {
-          "title": "Soket AI собрала $27M на триллион-параметрную модель",
-          "what": "Индия возглавила раунд $27M для Soket AI, которая разрабатывает триллион-параметровую модель. Компания в переговорах о $200M+ на следующий раунд.",
-          "why": "Индия выходит на глобальный рынок базовых моделей, конкурирует с US и China. Новый вектор капитала и таланта в AI.",
-          "category": "funding",
-          "score": 4,
-          "source_name": "TechCrunch",
-          "source_url": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
-          "candidate_urls": [
-            "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/"
-          ],
-          "n": 3,
-          "status": "offered"
-        },
-        {
-          "title": "Aries Global: $500M на M&A и модернизацию софта через AI",
-          "what": "Aries Global получила $500M non-dilutive funding (не акции) от General Catalyst. Компания покупает установившихся софт-вендоров и внедряет AI для повышения ценности.",
-          "why": "Новая модель консолидации: не синергии, а AI-редизайн. Сигнал, что старые софт-компании без AI-апгрейда переоценены.",
-          "category": "funding",
-          "score": 4,
-          "source_name": "TechCrunch",
-          "source_url": "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/",
-          "candidate_urls": [
-            "https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/"
-          ],
-          "n": 4,
-          "status": "offered"
-        },
-        {
-          "title": "Nscale сдаёт компьютинг Китаю на $3B через Юго-Восток",
-          "what": "Nscale (UK) заключила контракты на $3B по аренде вычислительных ресурсов для ByteDance, Tencent и других. Чипы GB300 находятся в Индонезии.",
-          "why": "Китай обходит санкции через компьютинг-центры в соседних странах. Nvidia теряет контроль над распределением. Геополитическое давление на экспорт.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "Financial Times",
-          "source_url": "https://www.techmeme.com/261201/p2#a261201p2",
-          "candidate_urls": [
-            "https://www.techmeme.com/261201/p2#a261201p2"
-          ],
-          "n": 5,
-          "status": "offered"
-        },
-        {
-          "title": "40+ AI-компаний открыли офисы в Сингапуре в 2026",
-          "what": "В Сингапуре открыли или расширили офисы 40+ AI-компаний: половина из США, пятая часть из Европы. Для амеров это часто первый офис в Азии.",
-          "why": "Юго-Восточная Азия становится региональным хабом для AI. Сигнал про выход компаний из Америки в поиск регуляции и талантов.",
-          "category": "big_news",
-          "score": 3,
-          "source_name": "Bloomberg",
-          "source_url": "https://www.techmeme.com/261201/p4#a261201p4",
-          "candidate_urls": [
-            "https://www.techmeme.com/261201/p4#a261201p4"
-          ],
-          "n": 6,
-          "status": "offered"
-        },
-        {
-          "title": "College Board потеряла данные учеников, взломщик использовал AI",
-          "what": "College Board потеряла данные студентов и профессионалов SAT/AP. Взломщик, по словам компании, использовал «sophisticated AI tools».",
-          "why": "AI становится инструментом киберпреступников. Сигнал про новые классы взломов и нужду в безопасности для B2B-продактов.",
-          "category": "big_news",
-          "score": 3,
-          "source_name": "The Verge",
-          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach",
-          "candidate_urls": [
-            "https://www.theverge.com/ai-artificial-intelligence/1047164/sat-ai-data-breach"
-          ],
-          "n": 7,
-          "status": "offered"
-        },
-        {
-          "title": "Reonic собрала €40M+ для AI установщиков солнечных панелей",
-          "what": "Берлинский Reonic завершил Series B на €40M+ под руководством Lazard Elaia. Платформа помогает установщикам СП/тепловых насосов с расчётами и управлением проектами.",
-          "why": "AI приносит операционную эффективность в узкие B2B-категории. Пример, что не нужно быть Uber, чтобы привлечь крупный капитал.",
-          "category": "funding",
-          "score": 3,
-          "source_name": "Tech.eu",
-          "source_url": "https://www.techmeme.com/261201/p8#a261201p8",
-          "candidate_urls": [
-            "https://www.techmeme.com/261201/p8#a261201p8"
-          ],
-          "n": 8,
-          "status": "offered"
-        },
-        {
-          "title": "Latent Space: почему инвесторы ошибаются о темпе AI",
-          "what": "Latent Space опубликовал анализ, почему предсказания из «Decade Ahead» меняются. Второй год показал, что AI развивается быстрее, чем ожидалось.",
-          "why": "Перспектива для продактов: планируй на ускорение, а не на замедление. Компании, ставившие на паузу, могут отстать.",
-          "category": "analysis",
-          "score": 3,
-          "source_name": "Latent Space",
-          "source_url": "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/",
-          "candidate_urls": [
-            "https://latent.space/p/ainews-situational-awareness-2-years-in-to-the-decade-ahead/"
-          ],
-          "n": 9,
-          "status": "offered"
-        }
-      ]
-    },
     "12020712": {
       "created_at": "2026-12-02T07:12:59Z",
       "message_id": 243,
@@ -484,6 +217,138 @@
             "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/"
           ],
           "n": 7,
+          "status": "offered"
+        }
+      ]
+    },
+    "12041546": {
+      "created_at": "2026-12-04T15:46:22Z",
+      "message_id": 245,
+      "topics": [
+        {
+          "title": "TeraWulf строит дата-центр на $5 млрд для Anthropic",
+          "what": "TeraWulf привлекает долг для мощного дата-центра в Кентукки (401 МВт), который на 20 лет отойдёт Anthropic.",
+          "why": "Собственная инфраструктура — редкое стратегическое преимущество для AI-компании в условиях дефицита вычислений.",
+          "category": "funding",
+          "score": 5,
+          "source_name": "Financial Times",
+          "source_url": "https://www.techmeme.com/261204/p4",
+          "candidate_urls": [
+            "https://www.techmeme.com/261204/p4#a261204p4"
+          ],
+          "n": 1,
+          "status": "offered"
+        },
+        {
+          "title": "Cognition оценили в $78 млрд, Baseten — $30 млрд",
+          "what": "Создатели Devin (инженерный агент) привлекли финансирование с рекордными оценками; провайдер инфраструктуры Baseten тоже на волне.",
+          "why": "Инвесторы видят в AI-агентах и облачной инфраструктуре для них основной рынок; это меняет иерархию стартапов.",
+          "category": "funding",
+          "score": 5,
+          "source_name": "Latent Space",
+          "source_url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
+          "candidate_urls": [
+            "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/"
+          ],
+          "n": 2,
+          "status": "offered"
+        },
+        {
+          "title": "OpenAI не может привлечь капитал: пузырь сдувается",
+          "what": "OpenAI испытывает сложности с привлечением нового финансирования; инвесторы охладели после первоначального энтузиазма.",
+          "why": "Контраст с бумом вокруг Cognition показывает, что рынок переоценивает закрытые лаборатории в пользу приложений и инфраструктуры.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "Futurism",
+          "source_url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+          "candidate_urls": [
+            "https://futurism.com/artificial-intelligence/openai-financial-trouble"
+          ],
+          "n": 3,
+          "status": "offered"
+        },
+        {
+          "title": "DoorDash взломали через автоматизированные AI-инструменты",
+          "what": "Хакеры получили доступ к DoorDash используя автоматические AI-утилиты; скомпрометированы адреса и контакты пользователей.",
+          "why": "Первый крупный инцидент, где AI-инструменты помогли атакующим; это будет дополнительный вектор рисков для защиты.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "The Verge",
+          "source_url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+          "candidate_urls": [
+            "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
+          ],
+          "n": 4,
+          "status": "offered"
+        },
+        {
+          "title": "Google выпустила Pillowfort для создания игр с AI",
+          "what": "Инструмент для co-creation игр на основе Gemini 4; позволяет строить 2D и 3D проекты с помощью AI.",
+          "why": "Это расширение инструментов Google в consumer-сегмент и попытка захватить рынок творческих инструментов.",
+          "category": "lab_launch",
+          "score": 4,
+          "source_name": "Google",
+          "source_url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+          "candidate_urls": [
+            "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming"
+          ],
+          "n": 5,
+          "status": "offered"
+        },
+        {
+          "title": "Mistral представила Crash Dynamics — модель для физики и инженерии",
+          "what": "Компания из семейства Forged models выпустила специализированную foundation model для расчётов аварийных сценариев и инженерных задач.",
+          "why": "Это новая категория моделей — domain-specific physics models, потенциально нужны индустрии и стартапам для инжиниринга.",
+          "category": "lab_launch",
+          "score": 4,
+          "source_name": "Mistral",
+          "source_url": "https://mistral.ai/news/mistral-crash-dynamics/",
+          "candidate_urls": [
+            "https://mistral.ai/news/mistral-crash-dynamics/"
+          ],
+          "n": 6,
+          "status": "offered"
+        },
+        {
+          "title": "Molmo 3 добавила 3D-понимание к vision-language моделям",
+          "what": "AllenAI выпустила открытую Molmo 3 с поддержкой 3D-сцен и ground-truth привязкой к реальным объектам.",
+          "why": "Vision-модели движутся к более сложному пониманию пространства; это важно для робототехники и AR-приложений.",
+          "category": "lab_launch",
+          "score": 4,
+          "source_name": "Hugging Face",
+          "source_url": "https://huggingface.co/blog/allenai/molmo3",
+          "candidate_urls": [
+            "https://huggingface.co/blog/allenai/molmo3"
+          ],
+          "n": 7,
+          "status": "offered"
+        },
+        {
+          "title": "Gemini API получила mid-conversation instructions",
+          "what": "В Gemini API добавлена возможность менять инструкции и обновлять tools прямо во время разговора с моделью.",
+          "why": "Это упрощает dynamic workflows для разработчиков; раньше нужно было перезапускать запрос с новыми параметрами.",
+          "category": "lab_launch",
+          "score": 4,
+          "source_name": "Google",
+          "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+          "candidate_urls": [
+            "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+          ],
+          "n": 8,
+          "status": "offered"
+        },
+        {
+          "title": "AI-видео теперь переделывает реальное видео в поддельные ракурсы",
+          "what": "Новые инструменты (World Labs Atlas, Gaussian Splat и др.) берут настоящее видео и делают из него фейк-ракурсы с реальными людьми.",
+          "why": "Граница между подлинным и поддельным видео стирается; это новый вызов для медиа-верификации и борьбы с дезинформацией.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "The Verge",
+          "source_url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+          "candidate_urls": [
+            "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
+          ],
+          "n": 9,
           "status": "offered"
         }
       ]
