@@ -137,6 +137,60 @@
       "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
       "ts": "2026-12-04T15:46:22Z",
       "kind": "offered"
+    },
+    {
+      "topic": "Nvidia объявила о материальных слабостях в контроле, отложила 10-Q",
+      "url": "https://www.wsj.com/",
+      "ts": "2026-12-04T23:04:28Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "TSMC инвестирует ещё $100 млрд в завод в Аризоне",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "ts": "2026-12-04T23:04:28Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Китайские хакеры используют AI-инструмент Artex для взлома US-ведомств",
+      "url": "https://www.nytimes.com/",
+      "ts": "2026-12-04T23:04:28Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "OpenAI меняет метрику успеха с роста юзеров на доход перед IPO",
+      "url": "https://www.bloomberg.com/",
+      "ts": "2026-12-04T23:04:28Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Anthropic запускает Ode, инвестирует $1.5 млрд в AI-сервисы",
+      "url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+      "ts": "2026-12-04T23:04:28Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "YouTube запретит AI-музыке получать доход от подписок",
+      "url": "https://www.ft.com/",
+      "ts": "2026-12-04T23:04:28Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "OpenAI даёт ChatGPT Enterprise для гос. органов Калифорнии со скидкой 50%",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "ts": "2026-12-04T23:04:28Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Dew запустила браузер с встроенными AI-агентами как альтернативу Arc",
+      "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+      "ts": "2026-12-04T23:04:28Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "OpenAI ограничивает доступ независимых оценщиков в своей лаборатории",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "ts": "2026-12-04T23:04:28Z",
+      "kind": "offered"
     }
   ]
 }

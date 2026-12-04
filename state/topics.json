@@ -352,6 +352,141 @@
           "status": "offered"
         }
       ]
+    },
+    "12042304": {
+      "created_at": "2026-12-04T23:04:28Z",
+      "message_id": 246,
+      "topics": [
+        {
+          "title": "Nvidia объявила о материальных слабостях в контроле, отложила 10-Q",
+          "what": "Nvidia не может вовремя подать квартальный отчёт (10-Q) из-за слабостей контроля, доска расследует отношения CEO Huang со сотрудниками.",
+          "why": "Первый финансовый скандал Nvidia, показывает корпоративный кризис в компании, от которой зависит вся индустрия AI.",
+          "category": "big_news",
+          "score": 5,
+          "source_name": "Wall Street Journal",
+          "source_url": "https://www.wsj.com/",
+          "candidate_urls": [
+            "https://www.techmeme.com/261204/p38#a261204p38",
+            "https://www.techmeme.com/261204/p36#a261204p36",
+            "https://www.techmeme.com/261204/p37#a261204p37"
+          ],
+          "n": 1,
+          "status": "offered"
+        },
+        {
+          "title": "TSMC инвестирует ещё $100 млрд в завод в Аризоне",
+          "what": "TSMC объявила о дополнительных $100 млрд инвестиций в расширение завода в Аризоне, который производит AI-чипы.",
+          "why": "Подтверждает стабильно высокий спрос на AI-чипы и уверенность производителей в долгосрочности тренда.",
+          "category": "big_news",
+          "score": 5,
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+          "candidate_urls": [
+            "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+            "https://www.techmeme.com/261204/p32#a261204p32"
+          ],
+          "n": 2,
+          "status": "offered"
+        },
+        {
+          "title": "Китайские хакеры используют AI-инструмент Artex для взлома US-ведомств",
+          "what": "Хакеры, связанные с Китаем, взламывают системы CIA, FBI и других ведомств с помощью AI-инструмента Artex.",
+          "why": "AI-инструменты становятся оружием в киберконфликтах; показывает реальный риск на уровне государств.",
+          "category": "big_news",
+          "score": 5,
+          "source_name": "New York Times",
+          "source_url": "https://www.nytimes.com/",
+          "candidate_urls": [
+            "https://www.techmeme.com/261204/p31#a261204p31"
+          ],
+          "n": 3,
+          "status": "offered"
+        },
+        {
+          "title": "OpenAI меняет метрику успеха с роста юзеров на доход перед IPO",
+          "what": "OpenAI сообщила сотрудникам о переходе от метрики роста пользователей к time-discounted revenue перед IPO.",
+          "why": "Стратегический поворот: компания готовится к IPO и фокусируется на монетизации вместо завоевания рынка.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "Bloomberg",
+          "source_url": "https://www.bloomberg.com/",
+          "candidate_urls": [
+            "https://www.techmeme.com/261204/p29#a261204p29"
+          ],
+          "n": 4,
+          "status": "offered"
+        },
+        {
+          "title": "Anthropic запускает Ode, инвестирует $1.5 млрд в AI-сервисы",
+          "what": "Anthropic объявила о проекте Ode и инвестирует $1.5 млрд в развитие коммерческих AI-сервисов.",
+          "why": "Anthropic позиционирует себя поставщиком сервисов, конкурируя с OpenAI и Google выше уровня модели.",
+          "category": "lab_launch",
+          "score": 4,
+          "source_name": "Latent Space",
+          "source_url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
+          "candidate_urls": [
+            "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/"
+          ],
+          "n": 5,
+          "status": "offered"
+        },
+        {
+          "title": "YouTube запретит AI-музыке получать доход от подписок",
+          "what": "YouTube запретит генеративной музыке получать доход от подписок, считая её низкокачественным контентом.",
+          "why": "Первый крупный шаг крупной платформы против монетизации AI-контента, сигнал для других платформ.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "Financial Times",
+          "source_url": "https://www.ft.com/",
+          "candidate_urls": [
+            "https://www.techmeme.com/261204/p35#a261204p35"
+          ],
+          "n": 6,
+          "status": "offered"
+        },
+        {
+          "title": "OpenAI даёт ChatGPT Enterprise для гос. органов Калифорнии со скидкой 50%",
+          "what": "OpenAI предоставит органам власти Калифорнии ChatGPT Enterprise без месячного платежа и 50% скидкой на использование.",
+          "why": "OpenAI захватывает государственный сектор; показывает скорость внедрения AI в госуправление.",
+          "category": "big_news",
+          "score": 3,
+          "source_name": "OpenAI",
+          "source_url": "https://openai.com/index/expanding-ai-access-california-government",
+          "candidate_urls": [
+            "https://openai.com/index/expanding-ai-access-california-government"
+          ],
+          "n": 7,
+          "status": "offered"
+        },
+        {
+          "title": "Dew запустила браузер с встроенными AI-агентами как альтернативу Arc",
+          "what": "Dew представила браузер с встроенными AI-агентами; доступен на Mac, Linux и Windows планируются.",
+          "why": "Новая категория — браузер как платформа для AI-агентов; показывает интеграцию AI в повседневные инструменты.",
+          "category": "startup_launch",
+          "score": 3,
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+          "candidate_urls": [
+            "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/"
+          ],
+          "n": 8,
+          "status": "offered"
+        },
+        {
+          "title": "OpenAI ограничивает доступ независимых оценщиков в своей лаборатории",
+          "what": "OpenAI ограничивает возможности независимых исследователей в программе оценки моделей в офисе компании.",
+          "why": "Вызывает вопросы о прозрачности разработки AI и беспокойство за независимость оценок безопасности.",
+          "category": "big_news",
+          "score": 3,
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+          "candidate_urls": [
+            "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+          ],
+          "n": 9,
+          "status": "offered"
+        }
+      ]
     }
   }
 }

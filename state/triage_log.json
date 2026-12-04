@@ -1,60 +1,60 @@
 {
-  "run_at": "2026-12-04T15:46:22Z",
-  "candidates": 57,
+  "run_at": "2026-12-04T23:04:28Z",
+  "candidates": 21,
   "offered": [
     {
       "n": 1,
-      "title": "TeraWulf строит дата-центр на $5 млрд для Anthropic",
+      "title": "Nvidia объявила о материальных слабостях в контроле, отложила 10-Q",
       "score": 5,
-      "source_url": "https://www.techmeme.com/261204/p4"
+      "source_url": "https://www.wsj.com/"
     },
     {
       "n": 2,
-      "title": "Cognition оценили в $78 млрд, Baseten — $30 млрд",
+      "title": "TSMC инвестирует ещё $100 млрд в завод в Аризоне",
       "score": 5,
-      "source_url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/"
+      "source_url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
     },
     {
       "n": 3,
-      "title": "OpenAI не может привлечь капитал: пузырь сдувается",
-      "score": 4,
-      "source_url": "https://futurism.com/artificial-intelligence/openai-financial-trouble"
+      "title": "Китайские хакеры используют AI-инструмент Artex для взлома US-ведомств",
+      "score": 5,
+      "source_url": "https://www.nytimes.com/"
     },
     {
       "n": 4,
-      "title": "DoorDash взломали через автоматизированные AI-инструменты",
+      "title": "OpenAI меняет метрику успеха с роста юзеров на доход перед IPO",
       "score": 4,
-      "source_url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
+      "source_url": "https://www.bloomberg.com/"
     },
     {
       "n": 5,
-      "title": "Google выпустила Pillowfort для создания игр с AI",
+      "title": "Anthropic запускает Ode, инвестирует $1.5 млрд в AI-сервисы",
       "score": 4,
-      "source_url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming"
+      "source_url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/"
     },
     {
       "n": 6,
-      "title": "Mistral представила Crash Dynamics — модель для физики и инженерии",
+      "title": "YouTube запретит AI-музыке получать доход от подписок",
       "score": 4,
-      "source_url": "https://mistral.ai/news/mistral-crash-dynamics/"
+      "source_url": "https://www.ft.com/"
     },
     {
       "n": 7,
-      "title": "Molmo 3 добавила 3D-понимание к vision-language моделям",
-      "score": 4,
-      "source_url": "https://huggingface.co/blog/allenai/molmo3"
+      "title": "OpenAI даёт ChatGPT Enterprise для гос. органов Калифорнии со скидкой 50%",
+      "score": 3,
+      "source_url": "https://openai.com/index/expanding-ai-access-california-government"
     },
     {
       "n": 8,
-      "title": "Gemini API получила mid-conversation instructions",
-      "score": 4,
-      "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+      "title": "Dew запустила браузер с встроенными AI-агентами как альтернативу Arc",
+      "score": 3,
+      "source_url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/"
     },
     {
       "n": 9,
-      "title": "AI-видео теперь переделывает реальное видео в поддельные ракурсы",
-      "score": 4,
-      "source_url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
+      "title": "OpenAI ограничивает доступ независимых оценщиков в своей лаборатории",
+      "score": 3,
+      "source_url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
     }
   ]
 }
