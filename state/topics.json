@@ -466,6 +466,86 @@
           "status": "offered"
         }
       ]
+    },
+    "12052247": {
+      "created_at": "2026-12-05T22:47:59Z",
+      "message_id": 248,
+      "topics": [
+        {
+          "title": "OpenAI и Anthropic обнаружили уязвимости в интернет-криптографии",
+          "what": "OpenAI и Anthropic объявили о совместном открытии слабостей в криптографии, защищающей интернет, но новые стандарты NIST-PQC на это не влияют и срочной угрозы нет.",
+          "why": "Показывает инвестиции лабораторий в кибербезопасность и работу с государством; важно для компаний, заботящихся о защите данных пользователей и соответствии нормативам.",
+          "category": "big_news",
+          "score": 5,
+          "source_name": "Anthropic",
+          "source_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+          "candidate_urls": [
+            "https://www.anthropic.com/news/joint-statement-cryptography",
+            "https://openai.com/index/joint-statement-recent-advances-cryptography",
+            "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+            "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
+          ],
+          "n": 1,
+          "status": "offered"
+        },
+        {
+          "title": "Jensen Huang на слушаниях: 138 раз 'не помню', 122 раза 'не знаю'",
+          "what": "Nvidia CEO Jensen Huang на закрытых слушаниях в конгрессе 138 раз сказал 'не помню' и 122 раза 'не знаю', помогая инвестиционным исковским группам против Nvidia.",
+          "why": "Показывает масштаб проблем Nvidia с регуляторами; риск для AI-компаний в условиях растущего давления на экспорт чипов и контроль со стороны государства.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+          "candidate_urls": [
+            "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+            "https://www.techmeme.com/261205/p13#a261205p13"
+          ],
+          "n": 2,
+          "status": "offered"
+        },
+        {
+          "title": "YouTube режет доход AI-музыке от подписок",
+          "what": "YouTube объявил, что полностью AI-генерированные треки больше не получат доход от подписок, хотя полной демонетизации не произойдет.",
+          "why": "Для стартапов в AI-музыке: платформы меняют правила монетизации, и нужно адаптировать бизнес-модели перед масштабированием.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+          "candidate_urls": [
+            "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+          ],
+          "n": 3,
+          "status": "offered"
+        },
+        {
+          "title": "OpenAI ad business достиг $3B годовой выручки за месяц",
+          "what": "CFO OpenAI сообщил, что рекламный бизнес компании достиг $3B годовой выручки после Cyber Monday, менее чем за месяц после $2B, но рост остаётся нестабильным.",
+          "why": "Показывает новый вектор монетизации AI-продуктов через рекламу; важно понимать финансовую динамику крупных лабораторий перед IPO и давлением инвесторов.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "TechCrunch",
+          "source_url": "https://www.techmeme.com/261205/p11#a261205p11",
+          "candidate_urls": [
+            "https://www.techmeme.com/261205/p11#a261205p11"
+          ],
+          "n": 4,
+          "status": "offered"
+        },
+        {
+          "title": "SoftBank купил и продал AI data center компанию из-за рисков",
+          "what": "SoftBank в этом году купил US-подразделение SkyVault AI, но затем продал его из-за растущих опасений насчёт связей компании.",
+          "why": "Показывает, как крупные инвесторы оценивают риски в AI-инфраструктуре; воспроизводит тренд растущих геополитических рисков в AI и сложность проведения дилигенса.",
+          "category": "big_news",
+          "score": 3,
+          "source_name": "The Information",
+          "source_url": "https://www.techmeme.com/261205/p14#a261205p14",
+          "candidate_urls": [
+            "https://www.techmeme.com/261205/p14#a261205p14"
+          ],
+          "n": 5,
+          "status": "offered"
+        }
+      ]
     }
   }
 }

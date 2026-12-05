@@ -1,42 +1,36 @@
 {
-  "run_at": "2026-12-05T16:12:08Z",
-  "candidates": 14,
+  "run_at": "2026-12-05T22:47:59Z",
+  "candidates": 10,
   "offered": [
     {
       "n": 1,
-      "title": "Nvidia отложила отчёт из-за проблем с управлением, Huang давал показания",
+      "title": "OpenAI и Anthropic обнаружили уязвимости в интернет-криптографии",
       "score": 5,
-      "source_url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+      "source_url": "https://www.anthropic.com/news/joint-statement-cryptography"
     },
     {
       "n": 2,
-      "title": "OpenAI зарабатывает $50B в год, но рост замедлился",
+      "title": "Jensen Huang на слушаниях: 138 раз 'не помню', 122 раза 'не знаю'",
       "score": 4,
-      "source_url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
+      "source_url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
     },
     {
       "n": 3,
-      "title": "Apple представила CoRe — совместное обучение представлений для текста и изображений",
+      "title": "YouTube режет доход AI-музыке от подписок",
       "score": 4,
-      "source_url": "https://machinelearning.apple.com/research/core-contextual-representations"
+      "source_url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
     },
     {
       "n": 4,
-      "title": "Odyssey: мировые модели для управления роботами в реальности",
-      "score": 3,
-      "source_url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
+      "title": "OpenAI ad business достиг $3B годовой выручки за месяц",
+      "score": 4,
+      "source_url": "https://www.techmeme.com/261205/p11#a261205p11"
     },
     {
       "n": 5,
-      "title": "Глава MI6 предложил кризисные линии между Западом и Китаем",
+      "title": "SoftBank купил и продал AI data center компанию из-за рисков",
       "score": 3,
-      "source_url": "https://www.techmeme.com/261205/p10#a261205p10"
-    },
-    {
-      "n": 6,
-      "title": "США и Китай перекраивают экономический порядок, остальной мир отстаёт",
-      "score": 3,
-      "source_url": "https://www.techmeme.com/261205/p9#a261205p9"
+      "source_url": "https://www.techmeme.com/261205/p14#a261205p14"
     }
   ]
 }

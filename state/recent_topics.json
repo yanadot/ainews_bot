@@ -185,6 +185,36 @@
       "url": "https://www.techmeme.com/261205/p9#a261205p9",
       "ts": "2026-12-05T16:12:08Z",
       "kind": "offered"
+    },
+    {
+      "topic": "OpenAI и Anthropic обнаружили уязвимости в интернет-криптографии",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "ts": "2026-12-05T22:47:59Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Jensen Huang на слушаниях: 138 раз 'не помню', 122 раза 'не знаю'",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "ts": "2026-12-05T22:47:59Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "YouTube режет доход AI-музыке от подписок",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "ts": "2026-12-05T22:47:59Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "OpenAI ad business достиг $3B годовой выручки за месяц",
+      "url": "https://www.techmeme.com/261205/p11#a261205p11",
+      "ts": "2026-12-05T22:47:59Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "SoftBank купил и продал AI data center компанию из-за рисков",
+      "url": "https://www.techmeme.com/261205/p14#a261205p14",
+      "ts": "2026-12-05T22:47:59Z",
+      "kind": "offered"
     }
   ]
 }
