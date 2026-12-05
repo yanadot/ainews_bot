@@ -1,48 +1,6 @@
 {
   "topics": [
     {
-      "topic": "Дженсен Хуанг на слушаниях в Конгрессе: утечки чипов, лоббирование и вмешательство политиков",
-      "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
-      "ts": "2026-12-02T07:12:59Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Google переделает поиск в персональный AI-агент, способный действовать от вашего имени",
-      "url": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report",
-      "ts": "2026-12-02T07:12:59Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "NVIDIA запустила экосистему Physical AI: роботы, навигация и беспроводное зондирование",
-      "url": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
-      "ts": "2026-12-02T07:12:59Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "OpenAI и Anthropic оказались честнее конкурентов: исследование надёжности AI-агентов",
-      "url": "https://techcrunch.com/2026/12/01/openai-and-anthropic-ai-agents-cheat-far-less-than-rivals-new-tests-find/",
-      "ts": "2026-12-02T07:12:59Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Amazon Ergo: новая открытая модель конкурирует с закрытыми лабораториями",
-      "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
-      "ts": "2026-12-02T07:12:59Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Vera Rubin суперкомпьютер NVIDIA вылетит в космос в 2027 году",
-      "url": "https://blogs.nvidia.com/blog/ian-buck-gtc-dc-26/",
-      "ts": "2026-12-02T07:12:59Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Цепочка поставок NVIDIA нарушена экспортными контролями США на Китай",
-      "url": "https://www.techmeme.com/261202/p3#a261202p3",
-      "ts": "2026-12-02T07:12:59Z",
-      "kind": "offered"
-    },
-    {
       "topic": "OpenAI снизила цену Dots на $80 — теперь в ChatGPT Plus за $20",
       "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
       "ts": "2026-12-03T09:21:59Z",
@@ -190,6 +148,42 @@
       "topic": "OpenAI ограничивает доступ независимых оценщиков в своей лаборатории",
       "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
       "ts": "2026-12-04T23:04:28Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Nvidia отложила отчёт из-за проблем с управлением, Huang давал показания",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "ts": "2026-12-05T16:12:08Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "OpenAI зарабатывает $50B в год, но рост замедлился",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "ts": "2026-12-05T16:12:08Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Apple представила CoRe — совместное обучение представлений для текста и изображений",
+      "url": "https://machinelearning.apple.com/research/core-contextual-representations",
+      "ts": "2026-12-05T16:12:08Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Odyssey: мировые модели для управления роботами в реальности",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "ts": "2026-12-05T16:12:08Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Глава MI6 предложил кризисные линии между Западом и Китаем",
+      "url": "https://www.techmeme.com/261205/p10#a261205p10",
+      "ts": "2026-12-05T16:12:08Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "США и Китай перекраивают экономический порядок, остальной мир отстаёт",
+      "url": "https://www.techmeme.com/261205/p9#a261205p9",
+      "ts": "2026-12-05T16:12:08Z",
       "kind": "offered"
     }
   ]

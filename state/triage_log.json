@@ -1,60 +1,42 @@
 {
-  "run_at": "2026-12-04T23:04:28Z",
-  "candidates": 21,
+  "run_at": "2026-12-05T16:12:08Z",
+  "candidates": 14,
   "offered": [
     {
       "n": 1,
-      "title": "Nvidia объявила о материальных слабостях в контроле, отложила 10-Q",
+      "title": "Nvidia отложила отчёт из-за проблем с управлением, Huang давал показания",
       "score": 5,
-      "source_url": "https://www.wsj.com/"
+      "source_url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
     },
     {
       "n": 2,
-      "title": "TSMC инвестирует ещё $100 млрд в завод в Аризоне",
-      "score": 5,
-      "source_url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/"
+      "title": "OpenAI зарабатывает $50B в год, но рост замедлился",
+      "score": 4,
+      "source_url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
     },
     {
       "n": 3,
-      "title": "Китайские хакеры используют AI-инструмент Artex для взлома US-ведомств",
-      "score": 5,
-      "source_url": "https://www.nytimes.com/"
+      "title": "Apple представила CoRe — совместное обучение представлений для текста и изображений",
+      "score": 4,
+      "source_url": "https://machinelearning.apple.com/research/core-contextual-representations"
     },
     {
       "n": 4,
-      "title": "OpenAI меняет метрику успеха с роста юзеров на доход перед IPO",
-      "score": 4,
-      "source_url": "https://www.bloomberg.com/"
+      "title": "Odyssey: мировые модели для управления роботами в реальности",
+      "score": 3,
+      "source_url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
     },
     {
       "n": 5,
-      "title": "Anthropic запускает Ode, инвестирует $1.5 млрд в AI-сервисы",
-      "score": 4,
-      "source_url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/"
+      "title": "Глава MI6 предложил кризисные линии между Западом и Китаем",
+      "score": 3,
+      "source_url": "https://www.techmeme.com/261205/p10#a261205p10"
     },
     {
       "n": 6,
-      "title": "YouTube запретит AI-музыке получать доход от подписок",
-      "score": 4,
-      "source_url": "https://www.ft.com/"
-    },
-    {
-      "n": 7,
-      "title": "OpenAI даёт ChatGPT Enterprise для гос. органов Калифорнии со скидкой 50%",
+      "title": "США и Китай перекраивают экономический порядок, остальной мир отстаёт",
       "score": 3,
-      "source_url": "https://openai.com/index/expanding-ai-access-california-government"
-    },
-    {
-      "n": 8,
-      "title": "Dew запустила браузер с встроенными AI-агентами как альтернативу Arc",
-      "score": 3,
-      "source_url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/"
-    },
-    {
-      "n": 9,
-      "title": "OpenAI ограничивает доступ независимых оценщиков в своей лаборатории",
-      "score": 3,
-      "source_url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+      "source_url": "https://www.techmeme.com/261205/p9#a261205p9"
     }
   ]
 }
