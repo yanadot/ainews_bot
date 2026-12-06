@@ -1,36 +1,42 @@
 {
-  "run_at": "2026-12-06T16:13:49Z",
-  "candidates": 12,
+  "run_at": "2026-12-06T22:54:06Z",
+  "candidates": 18,
   "offered": [
     {
       "n": 1,
-      "title": "Tidal удаляет 29 млн AI-песен и запретит новые",
+      "title": "OpenAI меняет метрику успеха: $3B выручки от рекламы — один день",
       "score": 4,
-      "source_url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/"
+      "source_url": "https://twitter.com/ns123abc/status/2128911006709457268"
     },
     {
       "n": 2,
-      "title": "CTO украл код стартапа через Claude",
+      "title": "Apple рассматривает App Store для AI-агентов",
       "score": 4,
-      "source_url": "https://www.bloomberg.com"
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
     },
     {
       "n": 3,
-      "title": "Mistral выпустила Vibe для работы с большим кодом",
+      "title": "Tencent HyMath: модель для исследований на open-source",
       "score": 4,
-      "source_url": "https://mistral.ai/products/vibe/"
+      "source_url": "https://hy.tencent.ai/research/hymath?langVersion=en"
     },
     {
       "n": 4,
-      "title": "Глава ЦРУ: есть угрозы безопасности из-за Nvidia",
-      "score": 4,
-      "source_url": "https://www.nytimes.com"
+      "title": "Британия отказала новому AI-закону — выбрала инновацию над контролем",
+      "score": 3,
+      "source_url": "https://www.techmeme.com/261206/p8#a261206p8"
     },
     {
       "n": 5,
-      "title": "Скандал Nvidia выявил зависимость TSMC и SK Hynix",
+      "title": "Anything закрыл AI app builder за год после оценки в $100M",
       "score": 3,
-      "source_url": "https://www.ft.com"
+      "source_url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+    },
+    {
+      "n": 6,
+      "title": "Генеральный прокурор: Nvidia не нарушала закон",
+      "score": 3,
+      "source_url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
     }
   ]
 }
