@@ -534,7 +534,8 @@
             "https://twitter.com/ns123abc/status/2128911006709457268"
           ],
           "n": 1,
-          "status": "offered"
+          "status": "awaiting_focus",
+          "focus_msg_id": 252
         },
         {
           "title": "Apple рассматривает App Store для AI-агентов",
