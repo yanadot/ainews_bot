@@ -457,7 +457,8 @@
             "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/"
           ],
           "n": 1,
-          "status": "offered"
+          "status": "awaiting_focus",
+          "focus_msg_id": 250
         },
         {
           "title": "CTO украл код стартапа через Claude",
