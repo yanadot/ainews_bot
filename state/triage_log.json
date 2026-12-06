@@ -1,36 +1,36 @@
 {
-  "run_at": "2026-12-05T22:47:59Z",
-  "candidates": 10,
+  "run_at": "2026-12-06T16:13:49Z",
+  "candidates": 12,
   "offered": [
     {
       "n": 1,
-      "title": "OpenAI и Anthropic обнаружили уязвимости в интернет-криптографии",
-      "score": 5,
-      "source_url": "https://www.anthropic.com/news/joint-statement-cryptography"
+      "title": "Tidal удаляет 29 млн AI-песен и запретит новые",
+      "score": 4,
+      "source_url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/"
     },
     {
       "n": 2,
-      "title": "Jensen Huang на слушаниях: 138 раз 'не помню', 122 раза 'не знаю'",
+      "title": "CTO украл код стартапа через Claude",
       "score": 4,
-      "source_url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/"
+      "source_url": "https://www.bloomberg.com"
     },
     {
       "n": 3,
-      "title": "YouTube режет доход AI-музыке от подписок",
+      "title": "Mistral выпустила Vibe для работы с большим кодом",
       "score": 4,
-      "source_url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
+      "source_url": "https://mistral.ai/products/vibe/"
     },
     {
       "n": 4,
-      "title": "OpenAI ad business достиг $3B годовой выручки за месяц",
+      "title": "Глава ЦРУ: есть угрозы безопасности из-за Nvidia",
       "score": 4,
-      "source_url": "https://www.techmeme.com/261205/p11#a261205p11"
+      "source_url": "https://www.nytimes.com"
     },
     {
       "n": 5,
-      "title": "SoftBank купил и продал AI data center компанию из-за рисков",
+      "title": "Скандал Nvidia выявил зависимость TSMC и SK Hynix",
       "score": 3,
-      "source_url": "https://www.techmeme.com/261205/p14#a261205p14"
+      "source_url": "https://www.ft.com"
     }
   ]
 }

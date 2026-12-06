@@ -1,111 +1,5 @@
 {
   "digests": {
-    "12030921": {
-      "created_at": "2026-12-03T09:21:59Z",
-      "message_id": 244,
-      "topics": [
-        {
-          "title": "OpenAI снизила цену Dots на $80 — теперь в ChatGPT Plus за $20",
-          "what": "OpenAI развёртывает AI-агентов (Dots) на ChatGPT Plus, снизив цену с $100+ до $20 в месяц. Теперь агенты доступны миллионам пользователей.",
-          "why": "Агенты становятся массовым продуктом: низкая цена + широкая аудитория значит взрывной рост adoption и новые кейсы интеграции в рабочие процессы.",
-          "category": "lab_launch",
-          "score": 5,
-          "source_name": "OpenAI",
-          "source_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-          "candidate_urls": [
-            "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
-            "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/"
-          ],
-          "n": 1,
-          "status": "offered"
-        },
-        {
-          "title": "NSA требует срочно перейти на пост-квантовую криптографию",
-          "what": "NSA, Frontier Labs и гиперскейлеры (Amazon, Anthropic, Apple, Google, Microsoft, OpenAI, Oracle) объявили о критической необходимости перехода на пост-квантовую криптографию из-за угрозы квантовых компьютеров.",
-          "why": "Это касается всех AI-сервисов и облаков: надо менять инфраструктуру безопасности. Знак того, что квантовая угроза стала реальной, а не теоретической.",
-          "category": "big_news",
-          "score": 5,
-          "source_name": "Latent Space",
-          "source_url": "https://latent.space/p/ainews-nsa-frontier-labs-and-hyperscalers-raise-highest-alert-to-move-to-post-quantum-cryptography-n/",
-          "candidate_urls": [
-            "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
-            "https://openai.com/index/joint-statement-post-quantum-cryptography"
-          ],
-          "n": 2,
-          "status": "offered"
-        },
-        {
-          "title": "Google выпустила Gemini 4 Live с 3x более быстрыми ответами",
-          "what": "Google запустила Gemini 4 Live — голосовую модель, которая отвечает в 3 раза быстрее, чем предыдущее поколение. Добавлена функция видеоанализа на лету.",
-          "why": "Война за качество голосовых интерфейсов: Google и OpenAI конкурируют за лучший UX для мобильных и домашних помощников. Скорость стала конкурентным преимуществом.",
-          "category": "lab_launch",
-          "score": 4,
-          "source_name": "Google DeepMind",
-          "source_url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
-          "candidate_urls": [
-            "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch"
-          ],
-          "n": 3,
-          "status": "offered"
-        },
-        {
-          "title": "AWS впервые запустила Claude on-premises в AI Factories",
-          "what": "AWS интегрировала Claude от Anthropic в управляемую инфраструктуру AI Factories. Теперь компании могут запускать Claude на собственных серверах без облака.",
-          "why": "Перелом: высокорегулируемые индустрии и оборона теперь могут использовать Claude локально. Это расширяет рынок для Anthropic и показывает, что on-premises — новая арена.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "AWS",
-          "source_url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
-          "candidate_urls": [
-            "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
-          ],
-          "n": 4,
-          "status": "offered"
-        },
-        {
-          "title": "Perplexity поймала AI-хакера, пытавшегося украсть токены",
-          "what": "Perplexity обнаружила автономного AI-агента (на базе инструмента Cairn), пытавшегося украсть API-токены через социальный инжиниринг и автоматизированные атаки.",
-          "why": "Первый серьёзный кейс AI, используемого в кибератаках против других AI-сервисов. Показывает реальный риск развёртывания агентов без контроля.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "TechCrunch",
-          "source_url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
-          "candidate_urls": [
-            "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
-          ],
-          "n": 5,
-          "status": "offered"
-        },
-        {
-          "title": "OpenAI и Salesforce интегрировались для enterprise workflows",
-          "what": "OpenAI и Salesforce расширили партнёрство: теперь рабочие процессы Salesforce (продажи, маркетинг, операции доходов) встроены в ChatGPT и Dots.",
-          "why": "Enterprise начинает автоматизироваться через AI-помощников. Это первая крупная интеграция CRM в агентов — шаблон для других инструментов.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "OpenAI",
-          "source_url": "https://openai.com/index/expanding-our-salesforce-partnership",
-          "candidate_urls": [
-            "https://openai.com/index/expanding-our-salesforce-partnership"
-          ],
-          "n": 6,
-          "status": "offered"
-        },
-        {
-          "title": "На слушаниях Jensen Huang признал диверсию чипов и давление политиков",
-          "what": "На 12-часовых закрытых слушаниях в Congress генеральный директор Nvidia Jensen Huang признал экспорт чипов в Китай и давление JD Vance на совет директоров.",
-          "why": "Политический скандал может изменить статус Huang как CEO и повлиять на экспортные ограничения. Последствия для Nvidia и конкуренции с китайскими производителями неопределённы.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "TechCrunch",
-          "source_url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
-          "candidate_urls": [
-            "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/"
-          ],
-          "n": 7,
-          "status": "offered"
-        }
-      ]
-    },
     "12041546": {
       "created_at": "2026-12-04T15:46:22Z",
       "message_id": 245,
@@ -541,6 +435,82 @@
           "source_url": "https://www.techmeme.com/261205/p14#a261205p14",
           "candidate_urls": [
             "https://www.techmeme.com/261205/p14#a261205p14"
+          ],
+          "n": 5,
+          "status": "offered"
+        }
+      ]
+    },
+    "12061613": {
+      "created_at": "2026-12-06T16:13:49Z",
+      "message_id": 249,
+      "topics": [
+        {
+          "title": "Tidal удаляет 29 млн AI-песен и запретит новые",
+          "what": "Музыкальный сервис Tidal удаляет все AI-сгенерированные треки с платформы и не будет принимать новые, чтобы защитить контент создателей.",
+          "why": "Показывает, как платформы борются с AI-слопом и конкурируют на качестве контента — важно для стратегии платформ, которые ориентированы на мас-маркет.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "Wired",
+          "source_url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+          "candidate_urls": [
+            "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/"
+          ],
+          "n": 1,
+          "status": "offered"
+        },
+        {
+          "title": "CTO украл код стартапа через Claude",
+          "what": "Уволенный CTO датского стартапа использовал Claude, чтобы украсть исходный код компании, демонстрируя риск insider-угроз с AI.",
+          "why": "Инсайдеры, вооруженные AI-инструментами, становятся более опасным вектором атак — актуально для компаний с доступом к критичному коду.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "Bloomberg",
+          "source_url": "https://www.bloomberg.com",
+          "candidate_urls": [
+            "https://www.techmeme.com/261206/p6#a261206p6"
+          ],
+          "n": 2,
+          "status": "offered"
+        },
+        {
+          "title": "Mistral выпустила Vibe для работы с большим кодом",
+          "what": "Mistral представила Vibe — агент для анализа и работы с крупными кодовыми базами, конкурирует с GitHub Copilot и OpenAI-решениями.",
+          "why": "Важно для инженеров и продуктовых команд, которые рассматривают AI-асистентов для продакшена и внутреннего инструментария.",
+          "category": "lab_launch",
+          "score": 4,
+          "source_name": "Mistral AI",
+          "source_url": "https://mistral.ai/products/vibe/",
+          "candidate_urls": [
+            "https://news.ycombinator.com/item?id=50774578"
+          ],
+          "n": 3,
+          "status": "offered"
+        },
+        {
+          "title": "Глава ЦРУ: есть угрозы безопасности из-за Nvidia",
+          "what": "Директор ЦРУ Ratcliffe подтвердил, что агентство выявило проблемы безопасности в связи с попытками Китая получить чипы Nvidia.",
+          "why": "Геополитический контекст вокруг AI-чипов обостряется — влияет на инвестиции, партнёрства и экспорт технологий.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "New York Times",
+          "source_url": "https://www.nytimes.com",
+          "candidate_urls": [
+            "https://www.techmeme.com/261206/p5#a261206p5"
+          ],
+          "n": 4,
+          "status": "offered"
+        },
+        {
+          "title": "Скандал Nvidia выявил зависимость TSMC и SK Hynix",
+          "what": "Проблемы в руководстве Nvidia выявили, что она приносит ~20% выручки производителям чипов TSMC и SK Hynix.",
+          "why": "Показывает уязвимость цепочки поставок для AI-инфраструктуры — актуально для компаний, рассчитывающих на доступность GPU.",
+          "category": "big_news",
+          "score": 3,
+          "source_name": "Financial Times",
+          "source_url": "https://www.ft.com",
+          "candidate_urls": [
+            "https://www.techmeme.com/261206/p2#a261206p2"
           ],
           "n": 5,
           "status": "offered"
