@@ -495,8 +495,9 @@
             "https://www.techmeme.com/261207/p47#a261207p47"
           ],
           "n": 1,
-          "status": "awaiting_focus",
-          "focus_msg_id": 254
+          "status": "written",
+          "focus_msg_id": 254,
+          "focus": ""
         },
         {
           "title": "JPMorgan Chase обсуждает прямую интеграцию платежей с AI-агентами",
