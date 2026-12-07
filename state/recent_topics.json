@@ -1,60 +1,6 @@
 {
   "topics": [
     {
-      "topic": "TeraWulf строит дата-центр на $5 млрд для Anthropic",
-      "url": "https://www.techmeme.com/261204/p4",
-      "ts": "2026-12-04T15:46:22Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Cognition оценили в $78 млрд, Baseten — $30 млрд",
-      "url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
-      "ts": "2026-12-04T15:46:22Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "OpenAI не может привлечь капитал: пузырь сдувается",
-      "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
-      "ts": "2026-12-04T15:46:22Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "DoorDash взломали через автоматизированные AI-инструменты",
-      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-      "ts": "2026-12-04T15:46:22Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Google выпустила Pillowfort для создания игр с AI",
-      "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-      "ts": "2026-12-04T15:46:22Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Mistral представила Crash Dynamics — модель для физики и инженерии",
-      "url": "https://mistral.ai/news/mistral-crash-dynamics/",
-      "ts": "2026-12-04T15:46:22Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Molmo 3 добавила 3D-понимание к vision-language моделям",
-      "url": "https://huggingface.co/blog/allenai/molmo3",
-      "ts": "2026-12-04T15:46:22Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Gemini API получила mid-conversation instructions",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-      "ts": "2026-12-04T15:46:22Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "AI-видео теперь переделывает реальное видео в поддельные ракурсы",
-      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-      "ts": "2026-12-04T15:46:22Z",
-      "kind": "offered"
-    },
-    {
       "topic": "Nvidia объявила о материальных слабостях в контроле, отложила 10-Q",
       "url": "https://www.wsj.com/",
       "ts": "2026-12-04T23:04:28Z",
@@ -238,6 +184,54 @@
       "topic": "Генеральный прокурор: Nvidia не нарушала закон",
       "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
       "ts": "2026-12-06T22:54:06Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Nvidia, OpenAI и Microsoft создали консорциум для интеграции AI-агентов",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "ts": "2026-12-07T20:38:26Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "JPMorgan Chase обсуждает прямую интеграцию платежей с AI-агентами",
+      "url": "https://www.techmeme.com/261207/p50#a261207p50",
+      "ts": "2026-12-07T20:38:26Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Калифорния предложила закон на встроенный аудит AI-компаний",
+      "url": "https://www.techmeme.com/261207/p52#a261207p52",
+      "ts": "2026-12-07T20:38:26Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Cohere выпустила Transcribe 2 с версией Nano",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "ts": "2026-12-07T20:38:26Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "MiniMax ограничила доступ к M4 из-за рисков криптографии",
+      "url": "https://www.techmeme.com/261207/p54#a261207p54",
+      "ts": "2026-12-07T20:38:26Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Arondite привлекла $30M на управление дронами и роботами",
+      "url": "https://www.techmeme.com/261207/p49#a261207p49",
+      "ts": "2026-12-07T20:38:26Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Suno ввела новый лейбл для обозначения AI-музыки",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "ts": "2026-12-07T20:38:26Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Apple опубликовала метод self-distillation для обучения моделей",
+      "url": "https://machinelearning.apple.com/research/rubrics-privileged-information",
+      "ts": "2026-12-07T20:38:26Z",
       "kind": "offered"
     }
   ]

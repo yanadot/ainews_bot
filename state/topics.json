@@ -1,137 +1,5 @@
 {
   "digests": {
-    "12041546": {
-      "created_at": "2026-12-04T15:46:22Z",
-      "message_id": 245,
-      "topics": [
-        {
-          "title": "TeraWulf строит дата-центр на $5 млрд для Anthropic",
-          "what": "TeraWulf привлекает долг для мощного дата-центра в Кентукки (401 МВт), который на 20 лет отойдёт Anthropic.",
-          "why": "Собственная инфраструктура — редкое стратегическое преимущество для AI-компании в условиях дефицита вычислений.",
-          "category": "funding",
-          "score": 5,
-          "source_name": "Financial Times",
-          "source_url": "https://www.techmeme.com/261204/p4",
-          "candidate_urls": [
-            "https://www.techmeme.com/261204/p4#a261204p4"
-          ],
-          "n": 1,
-          "status": "offered"
-        },
-        {
-          "title": "Cognition оценили в $78 млрд, Baseten — $30 млрд",
-          "what": "Создатели Devin (инженерный агент) привлекли финансирование с рекордными оценками; провайдер инфраструктуры Baseten тоже на волне.",
-          "why": "Инвесторы видят в AI-агентах и облачной инфраструктуре для них основной рынок; это меняет иерархию стартапов.",
-          "category": "funding",
-          "score": 5,
-          "source_name": "Latent Space",
-          "source_url": "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/",
-          "candidate_urls": [
-            "https://latent.space/p/ainews-bots-drive-cognition-to-78b-baseten-at-30b-bots-are-hot/"
-          ],
-          "n": 2,
-          "status": "offered"
-        },
-        {
-          "title": "OpenAI не может привлечь капитал: пузырь сдувается",
-          "what": "OpenAI испытывает сложности с привлечением нового финансирования; инвесторы охладели после первоначального энтузиазма.",
-          "why": "Контраст с бумом вокруг Cognition показывает, что рынок переоценивает закрытые лаборатории в пользу приложений и инфраструктуры.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "Futurism",
-          "source_url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
-          "candidate_urls": [
-            "https://futurism.com/artificial-intelligence/openai-financial-trouble"
-          ],
-          "n": 3,
-          "status": "offered"
-        },
-        {
-          "title": "DoorDash взломали через автоматизированные AI-инструменты",
-          "what": "Хакеры получили доступ к DoorDash используя автоматические AI-утилиты; скомпрометированы адреса и контакты пользователей.",
-          "why": "Первый крупный инцидент, где AI-инструменты помогли атакующим; это будет дополнительный вектор рисков для защиты.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "The Verge",
-          "source_url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
-          "candidate_urls": [
-            "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach"
-          ],
-          "n": 4,
-          "status": "offered"
-        },
-        {
-          "title": "Google выпустила Pillowfort для создания игр с AI",
-          "what": "Инструмент для co-creation игр на основе Gemini 4; позволяет строить 2D и 3D проекты с помощью AI.",
-          "why": "Это расширение инструментов Google в consumer-сегмент и попытка захватить рынок творческих инструментов.",
-          "category": "lab_launch",
-          "score": 4,
-          "source_name": "Google",
-          "source_url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-          "candidate_urls": [
-            "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming"
-          ],
-          "n": 5,
-          "status": "offered"
-        },
-        {
-          "title": "Mistral представила Crash Dynamics — модель для физики и инженерии",
-          "what": "Компания из семейства Forged models выпустила специализированную foundation model для расчётов аварийных сценариев и инженерных задач.",
-          "why": "Это новая категория моделей — domain-specific physics models, потенциально нужны индустрии и стартапам для инжиниринга.",
-          "category": "lab_launch",
-          "score": 4,
-          "source_name": "Mistral",
-          "source_url": "https://mistral.ai/news/mistral-crash-dynamics/",
-          "candidate_urls": [
-            "https://mistral.ai/news/mistral-crash-dynamics/"
-          ],
-          "n": 6,
-          "status": "offered"
-        },
-        {
-          "title": "Molmo 3 добавила 3D-понимание к vision-language моделям",
-          "what": "AllenAI выпустила открытую Molmo 3 с поддержкой 3D-сцен и ground-truth привязкой к реальным объектам.",
-          "why": "Vision-модели движутся к более сложному пониманию пространства; это важно для робототехники и AR-приложений.",
-          "category": "lab_launch",
-          "score": 4,
-          "source_name": "Hugging Face",
-          "source_url": "https://huggingface.co/blog/allenai/molmo3",
-          "candidate_urls": [
-            "https://huggingface.co/blog/allenai/molmo3"
-          ],
-          "n": 7,
-          "status": "offered"
-        },
-        {
-          "title": "Gemini API получила mid-conversation instructions",
-          "what": "В Gemini API добавлена возможность менять инструкции и обновлять tools прямо во время разговора с моделью.",
-          "why": "Это упрощает dynamic workflows для разработчиков; раньше нужно было перезапускать запрос с новыми параметрами.",
-          "category": "lab_launch",
-          "score": 4,
-          "source_name": "Google",
-          "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
-          "candidate_urls": [
-            "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
-          ],
-          "n": 8,
-          "status": "offered"
-        },
-        {
-          "title": "AI-видео теперь переделывает реальное видео в поддельные ракурсы",
-          "what": "Новые инструменты (World Labs Atlas, Gaussian Splat и др.) берут настоящее видео и делают из него фейк-ракурсы с реальными людьми.",
-          "why": "Граница между подлинным и поддельным видео стирается; это новый вызов для медиа-верификации и борьбы с дезинформацией.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "The Verge",
-          "source_url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-          "candidate_urls": [
-            "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat"
-          ],
-          "n": 9,
-          "status": "offered"
-        }
-      ]
-    },
     "12042304": {
       "created_at": "2026-12-04T23:04:28Z",
       "message_id": 246,
@@ -606,6 +474,126 @@
             "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
           ],
           "n": 6,
+          "status": "offered"
+        }
+      ]
+    },
+    "12072038": {
+      "created_at": "2026-12-07T20:38:26Z",
+      "message_id": 253,
+      "topics": [
+        {
+          "title": "Nvidia, OpenAI и Microsoft создали консорциум для интеграции AI-агентов",
+          "what": "Компании объявили инициативу для стандартизации обмена данными между AI-агентами через Interoperable Context стандарты.",
+          "why": "Упрощает интеграцию решений, снижает lock-in эффект и открывает рынок микро-интеграций между агентами разных производителей.",
+          "category": "big_news",
+          "score": 5,
+          "source_name": "The Verge / Bloomberg",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+          "candidate_urls": [
+            "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+            "https://www.techmeme.com/261207/p47#a261207p47"
+          ],
+          "n": 1,
+          "status": "offered"
+        },
+        {
+          "title": "JPMorgan Chase обсуждает прямую интеграцию платежей с AI-агентами",
+          "what": "Банк переговаривает с AI-компаниями о прямой интеграции для того чтобы агенты совершали платежи и покупки через карты клиентов.",
+          "why": "Первая крупная финансовая институция встраивает AI-агентов в реальные платёжные сценарии, это де-факто стандартизирует интеграцию.",
+          "category": "big_news",
+          "score": 5,
+          "source_name": "The Information / Techmeme",
+          "source_url": "https://www.techmeme.com/261207/p50#a261207p50",
+          "candidate_urls": [
+            "https://www.techmeme.com/261207/p50#a261207p50"
+          ],
+          "n": 2,
+          "status": "offered"
+        },
+        {
+          "title": "Калифорния предложила закон на встроенный аудит AI-компаний",
+          "what": "Законопроект Assure Act предусматривает внедрение аудиторов прямо в AI-лабы и экстренные полномочия для остановки обучения моделей.",
+          "why": "Первый попыт встроить регуляторный надзор прямо в процесс разработки, может стать прототипом для других юрисдикций.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "Wall Street Journal / Techmeme",
+          "source_url": "https://www.techmeme.com/261207/p52#a261207p52",
+          "candidate_urls": [
+            "https://www.techmeme.com/261207/p52#a261207p52"
+          ],
+          "n": 3,
+          "status": "offered"
+        },
+        {
+          "title": "Cohere выпустила Transcribe 2 с версией Nano",
+          "what": "Обновлённая open-weight модель распознавания речи с режимом очистки речи, теперь доступна облегчённая версия Nano.",
+          "why": "Альтернатива закрытым решениям для локального развёртывания в продуктах, подходит для устройств с ограничениями.",
+          "category": "lab_launch",
+          "score": 4,
+          "source_name": "Cohere Blog",
+          "source_url": "https://cohere.com/blog/transcribe-2",
+          "candidate_urls": [
+            "https://cohere.com/blog/transcribe-2",
+            "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
+          ],
+          "n": 4,
+          "status": "offered"
+        },
+        {
+          "title": "MiniMax ограничила доступ к M4 из-за рисков криптографии",
+          "what": "Компания отложила публикацию весов моделей M4 и ограничила доступ некоторых возможностей после обнаружения способности ломать криптоалгоритмы.",
+          "why": "Показывает практический конфликт между открытостью и безопасностью, дилемму при масштабировании моделей для крупных сервис-провайдеров.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "MiniMax / South China Morning Post",
+          "source_url": "https://www.techmeme.com/261207/p54#a261207p54",
+          "candidate_urls": [
+            "https://www.techmeme.com/261207/p54#a261207p54"
+          ],
+          "n": 5,
+          "status": "offered"
+        },
+        {
+          "title": "Arondite привлекла $30M на управление дронами и роботами",
+          "what": "Британский AI-стартап получил Series A для платформы интеграции боевых дронов, наземных роботов и датчиков разных производителей.",
+          "why": "Пример узкой B2B-ниши где AI-координация создаёт ощутимую ценность и привлекает серьёзный капитал, показывает спрос в оборонном секторе.",
+          "category": "startup_launch",
+          "score": 3,
+          "source_name": "Tech.eu / Techmeme",
+          "source_url": "https://www.techmeme.com/261207/p49#a261207p49",
+          "candidate_urls": [
+            "https://www.techmeme.com/261207/p49#a261207p49"
+          ],
+          "n": 6,
+          "status": "offered"
+        },
+        {
+          "title": "Suno ввела новый лейбл для обозначения AI-музыки",
+          "what": "Компания представила новый ярлык для треков с участием AI вместо полного процентного указания степени участия.",
+          "why": "Попытка компромисса в войне вокруг AI-музыки: не скрывает AI, но и не требует полного раскрытия, может повлиять на то как платформы расчитываются.",
+          "category": "big_news",
+          "score": 3,
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+          "candidate_urls": [
+            "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
+          ],
+          "n": 7,
+          "status": "offered"
+        },
+        {
+          "title": "Apple опубликовала метод self-distillation для обучения моделей",
+          "what": "Исследование методом on-policy self-distillation, где модель обучается сама с собой в разных контекстах, показало успехи на математических задачах.",
+          "why": "Альтернатива дорогостоящему synthetic data и дополнительному обучению, может упростить калибровку и улучшение собственных моделей.",
+          "category": "lab_launch",
+          "score": 3,
+          "source_name": "Apple Machine Learning Research",
+          "source_url": "https://machinelearning.apple.com/research/rubrics-privileged-information",
+          "candidate_urls": [
+            "https://machinelearning.apple.com/research/rubrics-privileged-information"
+          ],
+          "n": 8,
           "status": "offered"
         }
       ]

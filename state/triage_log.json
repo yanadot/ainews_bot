@@ -1,42 +1,54 @@
 {
-  "run_at": "2026-12-06T22:54:06Z",
-  "candidates": 18,
+  "run_at": "2026-12-07T20:38:26Z",
+  "candidates": 22,
   "offered": [
     {
       "n": 1,
-      "title": "OpenAI меняет метрику успеха: $3B выручки от рекламы — один день",
-      "score": 4,
-      "source_url": "https://twitter.com/ns123abc/status/2128911006709457268"
+      "title": "Nvidia, OpenAI и Microsoft создали консорциум для интеграции AI-агентов",
+      "score": 5,
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
     },
     {
       "n": 2,
-      "title": "Apple рассматривает App Store для AI-агентов",
-      "score": 4,
-      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+      "title": "JPMorgan Chase обсуждает прямую интеграцию платежей с AI-агентами",
+      "score": 5,
+      "source_url": "https://www.techmeme.com/261207/p50#a261207p50"
     },
     {
       "n": 3,
-      "title": "Tencent HyMath: модель для исследований на open-source",
+      "title": "Калифорния предложила закон на встроенный аудит AI-компаний",
       "score": 4,
-      "source_url": "https://hy.tencent.ai/research/hymath?langVersion=en"
+      "source_url": "https://www.techmeme.com/261207/p52#a261207p52"
     },
     {
       "n": 4,
-      "title": "Британия отказала новому AI-закону — выбрала инновацию над контролем",
-      "score": 3,
-      "source_url": "https://www.techmeme.com/261206/p8#a261206p8"
+      "title": "Cohere выпустила Transcribe 2 с версией Nano",
+      "score": 4,
+      "source_url": "https://cohere.com/blog/transcribe-2"
     },
     {
       "n": 5,
-      "title": "Anything закрыл AI app builder за год после оценки в $100M",
-      "score": 3,
-      "source_url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+      "title": "MiniMax ограничила доступ к M4 из-за рисков криптографии",
+      "score": 4,
+      "source_url": "https://www.techmeme.com/261207/p54#a261207p54"
     },
     {
       "n": 6,
-      "title": "Генеральный прокурор: Nvidia не нарушала закон",
+      "title": "Arondite привлекла $30M на управление дронами и роботами",
       "score": 3,
-      "source_url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
+      "source_url": "https://www.techmeme.com/261207/p49#a261207p49"
+    },
+    {
+      "n": 7,
+      "title": "Suno ввела новый лейбл для обозначения AI-музыки",
+      "score": 3,
+      "source_url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
+    },
+    {
+      "n": 8,
+      "title": "Apple опубликовала метод self-distillation для обучения моделей",
+      "score": 3,
+      "source_url": "https://machinelearning.apple.com/research/rubrics-privileged-information"
     }
   ]
 }
