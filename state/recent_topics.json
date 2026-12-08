@@ -1,42 +1,6 @@
 {
   "topics": [
     {
-      "topic": "Nvidia отложила отчёт из-за проблем с управлением, Huang давал показания",
-      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "ts": "2026-12-05T16:12:08Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "OpenAI зарабатывает $50B в год, но рост замедлился",
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "ts": "2026-12-05T16:12:08Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Apple представила CoRe — совместное обучение представлений для текста и изображений",
-      "url": "https://machinelearning.apple.com/research/core-contextual-representations",
-      "ts": "2026-12-05T16:12:08Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Odyssey: мировые модели для управления роботами в реальности",
-      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-      "ts": "2026-12-05T16:12:08Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Глава MI6 предложил кризисные линии между Западом и Китаем",
-      "url": "https://www.techmeme.com/261205/p10#a261205p10",
-      "ts": "2026-12-05T16:12:08Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "США и Китай перекраивают экономический порядок, остальной мир отстаёт",
-      "url": "https://www.techmeme.com/261205/p9#a261205p9",
-      "ts": "2026-12-05T16:12:08Z",
-      "kind": "offered"
-    },
-    {
       "topic": "OpenAI и Anthropic обнаружили уязвимости в интернет-криптографии",
       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
       "ts": "2026-12-05T22:47:59Z",
@@ -184,6 +148,60 @@
       "topic": "Nvidia, OpenAI и Microsoft создали консорциум для интеграции AI-агентов",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
       "ts": "2026-12-07T20:41:14Z"
+    },
+    {
+      "topic": "Google Nano Banana 3 — новая модель для редактирования картинок",
+      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+      "ts": "2026-12-08T19:25:38Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Canva запустила Cora — ассистент для дизайна на всей платформе",
+      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+      "ts": "2026-12-08T19:25:38Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "New York Times подала иск к SpaceX за Grok — спор про авторское право",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+      "ts": "2026-12-08T19:25:38Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Microsoft: человечество потеряло контроль над AI",
+      "url": "https://microsoft.ai/news/governments-must-now-define-the-safe-frontier-of-ai-development/",
+      "ts": "2026-12-08T19:25:38Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Anthropic обновила политику: криптография теперь запрещена",
+      "url": "https://www.techmeme.com/261208/p36#a261208p36",
+      "ts": "2026-12-08T19:25:38Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Niantic Spatial выпустила Vega — модель для 3D-карт реального мира",
+      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "ts": "2026-12-08T19:25:38Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Overland AI привлекла $360M на robotics и автономные машины",
+      "url": "https://www.techmeme.com/261208/p38#a261208p38",
+      "ts": "2026-12-08T19:25:38Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Nothing Ear Note — наушники для записи встреч с AI за $199",
+      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
+      "ts": "2026-12-08T19:25:38Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Kimi K3.1 Pro впервые приравнял открытую модель к Claude",
+      "url": "https://www.techmeme.com/261208/p32#a261208p32",
+      "ts": "2026-12-08T19:25:38Z",
+      "kind": "offered"
     }
   ]
 }

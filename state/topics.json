@@ -1,234 +1,5 @@
 {
   "digests": {
-    "12042304": {
-      "created_at": "2026-12-04T23:04:28Z",
-      "message_id": 246,
-      "topics": [
-        {
-          "title": "Nvidia объявила о материальных слабостях в контроле, отложила 10-Q",
-          "what": "Nvidia не может вовремя подать квартальный отчёт (10-Q) из-за слабостей контроля, доска расследует отношения CEO Huang со сотрудниками.",
-          "why": "Первый финансовый скандал Nvidia, показывает корпоративный кризис в компании, от которой зависит вся индустрия AI.",
-          "category": "big_news",
-          "score": 5,
-          "source_name": "Wall Street Journal",
-          "source_url": "https://www.wsj.com/",
-          "candidate_urls": [
-            "https://www.techmeme.com/261204/p38#a261204p38",
-            "https://www.techmeme.com/261204/p36#a261204p36",
-            "https://www.techmeme.com/261204/p37#a261204p37"
-          ],
-          "n": 1,
-          "status": "offered"
-        },
-        {
-          "title": "TSMC инвестирует ещё $100 млрд в завод в Аризоне",
-          "what": "TSMC объявила о дополнительных $100 млрд инвестиций в расширение завода в Аризоне, который производит AI-чипы.",
-          "why": "Подтверждает стабильно высокий спрос на AI-чипы и уверенность производителей в долгосрочности тренда.",
-          "category": "big_news",
-          "score": 5,
-          "source_name": "TechCrunch",
-          "source_url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-          "candidate_urls": [
-            "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-            "https://www.techmeme.com/261204/p32#a261204p32"
-          ],
-          "n": 2,
-          "status": "offered"
-        },
-        {
-          "title": "Китайские хакеры используют AI-инструмент Artex для взлома US-ведомств",
-          "what": "Хакеры, связанные с Китаем, взламывают системы CIA, FBI и других ведомств с помощью AI-инструмента Artex.",
-          "why": "AI-инструменты становятся оружием в киберконфликтах; показывает реальный риск на уровне государств.",
-          "category": "big_news",
-          "score": 5,
-          "source_name": "New York Times",
-          "source_url": "https://www.nytimes.com/",
-          "candidate_urls": [
-            "https://www.techmeme.com/261204/p31#a261204p31"
-          ],
-          "n": 3,
-          "status": "offered"
-        },
-        {
-          "title": "OpenAI меняет метрику успеха с роста юзеров на доход перед IPO",
-          "what": "OpenAI сообщила сотрудникам о переходе от метрики роста пользователей к time-discounted revenue перед IPO.",
-          "why": "Стратегический поворот: компания готовится к IPO и фокусируется на монетизации вместо завоевания рынка.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "Bloomberg",
-          "source_url": "https://www.bloomberg.com/",
-          "candidate_urls": [
-            "https://www.techmeme.com/261204/p29#a261204p29"
-          ],
-          "n": 4,
-          "status": "offered"
-        },
-        {
-          "title": "Anthropic запускает Ode, инвестирует $1.5 млрд в AI-сервисы",
-          "what": "Anthropic объявила о проекте Ode и инвестирует $1.5 млрд в развитие коммерческих AI-сервисов.",
-          "why": "Anthropic позиционирует себя поставщиком сервисов, конкурируя с OpenAI и Google выше уровня модели.",
-          "category": "lab_launch",
-          "score": 4,
-          "source_name": "Latent Space",
-          "source_url": "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/",
-          "candidate_urls": [
-            "https://latent.space/p/inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-hugh-wimberly/"
-          ],
-          "n": 5,
-          "status": "offered"
-        },
-        {
-          "title": "YouTube запретит AI-музыке получать доход от подписок",
-          "what": "YouTube запретит генеративной музыке получать доход от подписок, считая её низкокачественным контентом.",
-          "why": "Первый крупный шаг крупной платформы против монетизации AI-контента, сигнал для других платформ.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "Financial Times",
-          "source_url": "https://www.ft.com/",
-          "candidate_urls": [
-            "https://www.techmeme.com/261204/p35#a261204p35"
-          ],
-          "n": 6,
-          "status": "offered"
-        },
-        {
-          "title": "OpenAI даёт ChatGPT Enterprise для гос. органов Калифорнии со скидкой 50%",
-          "what": "OpenAI предоставит органам власти Калифорнии ChatGPT Enterprise без месячного платежа и 50% скидкой на использование.",
-          "why": "OpenAI захватывает государственный сектор; показывает скорость внедрения AI в госуправление.",
-          "category": "big_news",
-          "score": 3,
-          "source_name": "OpenAI",
-          "source_url": "https://openai.com/index/expanding-ai-access-california-government",
-          "candidate_urls": [
-            "https://openai.com/index/expanding-ai-access-california-government"
-          ],
-          "n": 7,
-          "status": "offered"
-        },
-        {
-          "title": "Dew запустила браузер с встроенными AI-агентами как альтернативу Arc",
-          "what": "Dew представила браузер с встроенными AI-агентами; доступен на Mac, Linux и Windows планируются.",
-          "why": "Новая категория — браузер как платформа для AI-агентов; показывает интеграцию AI в повседневные инструменты.",
-          "category": "startup_launch",
-          "score": 3,
-          "source_name": "TechCrunch",
-          "source_url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
-          "candidate_urls": [
-            "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/"
-          ],
-          "n": 8,
-          "status": "offered"
-        },
-        {
-          "title": "OpenAI ограничивает доступ независимых оценщиков в своей лаборатории",
-          "what": "OpenAI ограничивает возможности независимых исследователей в программе оценки моделей в офисе компании.",
-          "why": "Вызывает вопросы о прозрачности разработки AI и беспокойство за независимость оценок безопасности.",
-          "category": "big_news",
-          "score": 3,
-          "source_name": "TechCrunch",
-          "source_url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-          "candidate_urls": [
-            "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
-          ],
-          "n": 9,
-          "status": "offered"
-        }
-      ]
-    },
-    "12051612": {
-      "created_at": "2026-12-05T16:12:08Z",
-      "message_id": 247,
-      "topics": [
-        {
-          "title": "Nvidia отложила отчёт из-за проблем с управлением, Huang давал показания",
-          "what": "Nvidia не смогла подать квартальный отчёт (10-Q) вовремя, пожаловавшись на проблему с «тоном на вершине». CEO Jensen Huang рассказал на заседаниях о переговорах с Trump (50% налог на чипы в Китае снизили до 25%) и об оставленных в Шанхае устройствах с конфиденциальной информацией.",
-          "why": "Первый раз за десятилетие Nvidia запаздывает с отчётом — сигнал серьёзных проблем. Показывает, как геополитика и внутренние скандалы дестабилизируют крупнейшего поставщика AI-чипов, от которого зависят все большие лабы.",
-          "category": "big_news",
-          "score": 5,
-          "source_name": "TechCrunch / SEC Filing",
-          "source_url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-          "candidate_urls": [
-            "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-            "https://www.techmeme.com/261205/p1#a261205p1",
-            "https://www.techmeme.com/261205/p2#a261205p2",
-            "https://www.techmeme.com/261204/p48#a261204p48",
-            "https://www.techmeme.com/261205/p7#a261205p7"
-          ],
-          "n": 1,
-          "status": "offered"
-        },
-        {
-          "title": "OpenAI зарабатывает $50B в год, но рост замедлился",
-          "what": "Выручка OpenAI достигла $50 млрд годовых, но по результатам последнего квартала доход застопорился. Компания столкнулась с проблемами билинга новых моделей и другими техническими затруднениями.",
-          "why": "Показывает, что даже лидер отрасли не может расти экспоненциально. Это критический сигнал о масштабах рынка: рост вдвое медленнее, чем ожидали инвесторы.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "TechCrunch",
-          "source_url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-          "candidate_urls": [
-            "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/"
-          ],
-          "n": 2,
-          "status": "offered"
-        },
-        {
-          "title": "Apple представила CoRe — совместное обучение представлений для текста и изображений",
-          "what": "Apple Machine Learning Research выпустила CoRe: модель, которая обучает единые контекстные представления для текста и изображений одновременно, так что одно представление служит и пониманием, и для генерации в другой модальности.",
-          "why": "Показывает, что Apple развивает собственные продвинутые модели, а не только покупает технологии. Интересно для продактов с мультимодальными данными.",
-          "category": "lab_launch",
-          "score": 4,
-          "source_name": "Apple Machine Learning Research",
-          "source_url": "https://machinelearning.apple.com/research/core-contextual-representations",
-          "candidate_urls": [
-            "https://machinelearning.apple.com/research/core-contextual-representations"
-          ],
-          "n": 3,
-          "status": "offered"
-        },
-        {
-          "title": "Odyssey: мировые модели для управления роботами в реальности",
-          "what": "CEO Odyssey Oliver Cameron рассказал на AWS re:Invent о world models — моделях AI, которые могут понимать и управлять физическими роботами и автомобилями в реальном мире без контролируемого обучения.",
-          "why": "World models — ключевой шаг к практическому AI, который действует в физическом мире. Robotics и automation — один из крупнейших нерешённых вызовов, компаний в этой области стоит следить.",
-          "category": "startup_launch",
-          "score": 3,
-          "source_name": "The Verge Decoder",
-          "source_url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
-          "candidate_urls": [
-            "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation"
-          ],
-          "n": 4,
-          "status": "offered"
-        },
-        {
-          "title": "Глава MI6 предложил кризисные линии между Западом и Китаем",
-          "what": "Начальник британской разведки MI6 публично призвал установить кризисные телефоны между Западом и Китаем для управления рисками AI и предупредил о «периоде широких и сложных кибератак».",
-          "why": "Это государственный уровень осознания напряженности вокруг AI — уже на уровне холодной войны. Компаниям нужно понимать геополитические риски для AI-чувствительных юрисдикций.",
-          "category": "big_news",
-          "score": 3,
-          "source_name": "Bloomberg / MI6",
-          "source_url": "https://www.techmeme.com/261205/p10#a261205p10",
-          "candidate_urls": [
-            "https://www.techmeme.com/261205/p10#a261205p10"
-          ],
-          "n": 5,
-          "status": "offered"
-        },
-        {
-          "title": "США и Китай перекраивают экономический порядок, остальной мир отстаёт",
-          "what": "В 2026 году США и Китай расширили своё доминирование в AI и переделали глобальный экономический порядок. Большинство других стран оказались в аутсайдерах и разделились на лагеря, ориентированные на один из двух центров.",
-          "why": "Критический тренд для фаундеров за пределами США и Китая: глобальный раскол изменяет возможности и стратегии. Инвесторам нужно понять, где расти и кому продавать.",
-          "category": "big_news",
-          "score": 3,
-          "source_name": "New York Times / Techmeme",
-          "source_url": "https://www.techmeme.com/261205/p9#a261205p9",
-          "candidate_urls": [
-            "https://www.techmeme.com/261205/p9#a261205p9"
-          ],
-          "n": 6,
-          "status": "offered"
-        }
-      ]
-    },
     "12052247": {
       "created_at": "2026-12-05T22:47:59Z",
       "message_id": 248,
@@ -596,6 +367,145 @@
             "https://machinelearning.apple.com/research/rubrics-privileged-information"
           ],
           "n": 8,
+          "status": "offered"
+        }
+      ]
+    },
+    "12081925": {
+      "created_at": "2026-12-08T19:25:38Z",
+      "message_id": 258,
+      "topics": [
+        {
+          "title": "Google Nano Banana 3 — новая модель для редактирования картинок",
+          "what": "Google выпустила модель Nano Banana 3 для генерации и редактирования картинок в поиске и Gemini с поддержкой послойного редактирования и точной работой с объектами.",
+          "why": "Инструмент для продактов, работающих с визуальным контентом; конкурирует с DALL-E и Midjourney, давит цены.",
+          "category": "lab_launch",
+          "score": 5,
+          "source_name": "Google Blog",
+          "source_url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+          "candidate_urls": [
+            "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+            "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+            "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
+            "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator"
+          ],
+          "n": 1,
+          "status": "offered"
+        },
+        {
+          "title": "Canva запустила Cora — ассистент для дизайна на всей платформе",
+          "what": "Canva представила Cora, AI-ассистента для генерации дизайна по всем инструментам платформы (презентации, доки, сайты, соцсети). Компания обещает снизить AI-затраты на 90%.",
+          "why": "Критично для конкурентов Canva и продуктов с дизайном: показывает, как встроить AI глубже и дешевле.",
+          "category": "startup_launch",
+          "score": 5,
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+          "candidate_urls": [
+            "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+            "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
+            "https://www.techmeme.com/261208/p37#a261208p37"
+          ],
+          "n": 2,
+          "status": "offered"
+        },
+        {
+          "title": "New York Times подала иск к SpaceX за Grok — спор про авторское право",
+          "what": "New York Times в суде обвиняет SpaceX в незаконном использовании статей для обучения Grok. Это первый крупный судебный спор про контент и авторское право в AI.",
+          "why": "Важно для всех, кто работает с контентом и AI: может установить прецедент, как компенсировать создателей контента.",
+          "category": "big_news",
+          "score": 5,
+          "source_name": "The Verge",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+          "candidate_urls": [
+            "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright"
+          ],
+          "n": 3,
+          "status": "offered"
+        },
+        {
+          "title": "Microsoft: человечество потеряло контроль над AI",
+          "what": "Президент Microsoft Brad Smith на слушаниях в Вашингтоне назвал необходимость срочного законодательного регулирования AI, заявив о потере контроля.",
+          "why": "Сигнал о том, как крупные лабы видят будущее регулирования; влияет на стратегию корпоративных AI-проектов.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "Microsoft AI",
+          "source_url": "https://microsoft.ai/news/governments-must-now-define-the-safe-frontier-of-ai-development/",
+          "candidate_urls": [
+            "https://microsoft.ai/news/governments-must-now-define-the-safe-frontier-of-ai-development/",
+            "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"
+          ],
+          "n": 4,
+          "status": "offered"
+        },
+        {
+          "title": "Anthropic обновила политику: криптография теперь запрещена",
+          "what": "Anthropic запретила использование Claude для разработки методов взлома криптографии и решения математических задач, стоящих за криптографией.",
+          "why": "Показывает, как лабы адаптируют безопасность с ростом возможностей моделей; признак ужесточения политик.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "Anthropic",
+          "source_url": "https://www.techmeme.com/261208/p36#a261208p36",
+          "candidate_urls": [
+            "https://www.techmeme.com/261208/p36#a261208p36"
+          ],
+          "n": 5,
+          "status": "offered"
+        },
+        {
+          "title": "Niantic Spatial выпустила Vega — модель для 3D-карт реального мира",
+          "what": "Компания Niantic (создатель Pokémon Go) представила Vega, модель AI для быстрого создания точных 3D-карт из фото и датчиков сенсоров.",
+          "why": "Прорыв для robotics и автономных систем; важно для навигации и AR-продуктов.",
+          "category": "lab_launch",
+          "score": 4,
+          "source_name": "MIT Technology Review",
+          "source_url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+          "candidate_urls": [
+            "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
+          ],
+          "n": 6,
+          "status": "offered"
+        },
+        {
+          "title": "Overland AI привлекла $360M на robotics и автономные машины",
+          "what": "Оборонный стартап Overland AI, работающий на роботах и автономных машинах, закрыл Series B на $360M при оценке $1.5B.",
+          "why": "Показывает масштаб инвестиций в AI-robotics; сигнал интереса к оборонным и промышленным применениям AI.",
+          "category": "funding",
+          "score": 4,
+          "source_name": "Techmeme",
+          "source_url": "https://www.techmeme.com/261208/p38#a261208p38",
+          "candidate_urls": [
+            "https://www.techmeme.com/261208/p38#a261208p38"
+          ],
+          "n": 7,
+          "status": "offered"
+        },
+        {
+          "title": "Nothing Ear Note — наушники для записи встреч с AI за $199",
+          "what": "Nothing выпустила Ear Note, наушники с автоматической записью встреч и AI-расшифровкой разговоров. Первый потребительский AI-продукт компании.",
+          "why": "Тренд на встраивание AI в повседневные гаджеты; показывает, как AI становится частью железа, а не только сервисом.",
+          "category": "startup_launch",
+          "score": 4,
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
+          "candidate_urls": [
+            "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
+            "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones"
+          ],
+          "n": 8,
+          "status": "offered"
+        },
+        {
+          "title": "Kimi K3.1 Pro впервые приравнял открытую модель к Claude",
+          "what": "Британский AISI опубликовал результаты: открытая модель Kimi K3.1 Pro впервые достигла уровня Claude Mythos 5 на cyber-диапазонах тестирования.",
+          "why": "Значимо для open-source сообщества: показывает, что открытые модели могут конкурировать с закрытыми лабами.",
+          "category": "lab_launch",
+          "score": 4,
+          "source_name": "AI Security Institute",
+          "source_url": "https://www.techmeme.com/261208/p32#a261208p32",
+          "candidate_urls": [
+            "https://www.techmeme.com/261208/p32#a261208p32"
+          ],
+          "n": 9,
           "status": "offered"
         }
       ]

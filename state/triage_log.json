@@ -1,54 +1,60 @@
 {
-  "run_at": "2026-12-07T20:38:26Z",
-  "candidates": 22,
+  "run_at": "2026-12-08T19:25:38Z",
+  "candidates": 45,
   "offered": [
     {
       "n": 1,
-      "title": "Nvidia, OpenAI и Microsoft создали консорциум для интеграции AI-агентов",
+      "title": "Google Nano Banana 3 — новая модель для редактирования картинок",
       "score": 5,
-      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+      "source_url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
     },
     {
       "n": 2,
-      "title": "JPMorgan Chase обсуждает прямую интеграцию платежей с AI-агентами",
+      "title": "Canva запустила Cora — ассистент для дизайна на всей платформе",
       "score": 5,
-      "source_url": "https://www.techmeme.com/261207/p50#a261207p50"
+      "source_url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
     },
     {
       "n": 3,
-      "title": "Калифорния предложила закон на встроенный аудит AI-компаний",
-      "score": 4,
-      "source_url": "https://www.techmeme.com/261207/p52#a261207p52"
+      "title": "New York Times подала иск к SpaceX за Grok — спор про авторское право",
+      "score": 5,
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright"
     },
     {
       "n": 4,
-      "title": "Cohere выпустила Transcribe 2 с версией Nano",
+      "title": "Microsoft: человечество потеряло контроль над AI",
       "score": 4,
-      "source_url": "https://cohere.com/blog/transcribe-2"
+      "source_url": "https://microsoft.ai/news/governments-must-now-define-the-safe-frontier-of-ai-development/"
     },
     {
       "n": 5,
-      "title": "MiniMax ограничила доступ к M4 из-за рисков криптографии",
+      "title": "Anthropic обновила политику: криптография теперь запрещена",
       "score": 4,
-      "source_url": "https://www.techmeme.com/261207/p54#a261207p54"
+      "source_url": "https://www.techmeme.com/261208/p36#a261208p36"
     },
     {
       "n": 6,
-      "title": "Arondite привлекла $30M на управление дронами и роботами",
-      "score": 3,
-      "source_url": "https://www.techmeme.com/261207/p49#a261207p49"
+      "title": "Niantic Spatial выпустила Vega — модель для 3D-карт реального мира",
+      "score": 4,
+      "source_url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
     },
     {
       "n": 7,
-      "title": "Suno ввела новый лейбл для обозначения AI-музыки",
-      "score": 3,
-      "source_url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
+      "title": "Overland AI привлекла $360M на robotics и автономные машины",
+      "score": 4,
+      "source_url": "https://www.techmeme.com/261208/p38#a261208p38"
     },
     {
       "n": 8,
-      "title": "Apple опубликовала метод self-distillation для обучения моделей",
-      "score": 3,
-      "source_url": "https://machinelearning.apple.com/research/rubrics-privileged-information"
+      "title": "Nothing Ear Note — наушники для записи встреч с AI за $199",
+      "score": 4,
+      "source_url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/"
+    },
+    {
+      "n": 9,
+      "title": "Kimi K3.1 Pro впервые приравнял открытую модель к Claude",
+      "score": 4,
+      "source_url": "https://www.techmeme.com/261208/p32#a261208p32"
     }
   ]
 }
