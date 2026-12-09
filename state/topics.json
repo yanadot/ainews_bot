@@ -1,162 +1,5 @@
 {
   "digests": {
-    "12052247": {
-      "created_at": "2026-12-05T22:47:59Z",
-      "message_id": 248,
-      "topics": [
-        {
-          "title": "OpenAI и Anthropic обнаружили уязвимости в интернет-криптографии",
-          "what": "OpenAI и Anthropic объявили о совместном открытии слабостей в криптографии, защищающей интернет, но новые стандарты NIST-PQC на это не влияют и срочной угрозы нет.",
-          "why": "Показывает инвестиции лабораторий в кибербезопасность и работу с государством; важно для компаний, заботящихся о защите данных пользователей и соответствии нормативам.",
-          "category": "big_news",
-          "score": 5,
-          "source_name": "Anthropic",
-          "source_url": "https://www.anthropic.com/news/joint-statement-cryptography",
-          "candidate_urls": [
-            "https://www.anthropic.com/news/joint-statement-cryptography",
-            "https://openai.com/index/joint-statement-recent-advances-cryptography",
-            "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-            "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography"
-          ],
-          "n": 1,
-          "status": "offered"
-        },
-        {
-          "title": "Jensen Huang на слушаниях: 138 раз 'не помню', 122 раза 'не знаю'",
-          "what": "Nvidia CEO Jensen Huang на закрытых слушаниях в конгрессе 138 раз сказал 'не помню' и 122 раза 'не знаю', помогая инвестиционным исковским группам против Nvidia.",
-          "why": "Показывает масштаб проблем Nvidia с регуляторами; риск для AI-компаний в условиях растущего давления на экспорт чипов и контроль со стороны государства.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "TechCrunch",
-          "source_url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-          "candidate_urls": [
-            "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-            "https://www.techmeme.com/261205/p13#a261205p13"
-          ],
-          "n": 2,
-          "status": "offered"
-        },
-        {
-          "title": "YouTube режет доход AI-музыке от подписок",
-          "what": "YouTube объявил, что полностью AI-генерированные треки больше не получат доход от подписок, хотя полной демонетизации не произойдет.",
-          "why": "Для стартапов в AI-музыке: платформы меняют правила монетизации, и нужно адаптировать бизнес-модели перед масштабированием.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "TechCrunch",
-          "source_url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-          "candidate_urls": [
-            "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/"
-          ],
-          "n": 3,
-          "status": "offered"
-        },
-        {
-          "title": "OpenAI ad business достиг $3B годовой выручки за месяц",
-          "what": "CFO OpenAI сообщил, что рекламный бизнес компании достиг $3B годовой выручки после Cyber Monday, менее чем за месяц после $2B, но рост остаётся нестабильным.",
-          "why": "Показывает новый вектор монетизации AI-продуктов через рекламу; важно понимать финансовую динамику крупных лабораторий перед IPO и давлением инвесторов.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "TechCrunch",
-          "source_url": "https://www.techmeme.com/261205/p11#a261205p11",
-          "candidate_urls": [
-            "https://www.techmeme.com/261205/p11#a261205p11"
-          ],
-          "n": 4,
-          "status": "offered"
-        },
-        {
-          "title": "SoftBank купил и продал AI data center компанию из-за рисков",
-          "what": "SoftBank в этом году купил US-подразделение SkyVault AI, но затем продал его из-за растущих опасений насчёт связей компании.",
-          "why": "Показывает, как крупные инвесторы оценивают риски в AI-инфраструктуре; воспроизводит тренд растущих геополитических рисков в AI и сложность проведения дилигенса.",
-          "category": "big_news",
-          "score": 3,
-          "source_name": "The Information",
-          "source_url": "https://www.techmeme.com/261205/p14#a261205p14",
-          "candidate_urls": [
-            "https://www.techmeme.com/261205/p14#a261205p14"
-          ],
-          "n": 5,
-          "status": "offered"
-        }
-      ]
-    },
-    "12061613": {
-      "created_at": "2026-12-06T16:13:49Z",
-      "message_id": 249,
-      "topics": [
-        {
-          "title": "Tidal удаляет 29 млн AI-песен и запретит новые",
-          "what": "Музыкальный сервис Tidal удаляет все AI-сгенерированные треки с платформы и не будет принимать новые, чтобы защитить контент создателей.",
-          "why": "Показывает, как платформы борются с AI-слопом и конкурируют на качестве контента — важно для стратегии платформ, которые ориентированы на мас-маркет.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "Wired",
-          "source_url": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
-          "candidate_urls": [
-            "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/"
-          ],
-          "n": 1,
-          "status": "awaiting_focus",
-          "focus_msg_id": 250
-        },
-        {
-          "title": "CTO украл код стартапа через Claude",
-          "what": "Уволенный CTO датского стартапа использовал Claude, чтобы украсть исходный код компании, демонстрируя риск insider-угроз с AI.",
-          "why": "Инсайдеры, вооруженные AI-инструментами, становятся более опасным вектором атак — актуально для компаний с доступом к критичному коду.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "Bloomberg",
-          "source_url": "https://www.bloomberg.com",
-          "candidate_urls": [
-            "https://www.techmeme.com/261206/p6#a261206p6"
-          ],
-          "n": 2,
-          "status": "offered"
-        },
-        {
-          "title": "Mistral выпустила Vibe для работы с большим кодом",
-          "what": "Mistral представила Vibe — агент для анализа и работы с крупными кодовыми базами, конкурирует с GitHub Copilot и OpenAI-решениями.",
-          "why": "Важно для инженеров и продуктовых команд, которые рассматривают AI-асистентов для продакшена и внутреннего инструментария.",
-          "category": "lab_launch",
-          "score": 4,
-          "source_name": "Mistral AI",
-          "source_url": "https://mistral.ai/products/vibe/",
-          "candidate_urls": [
-            "https://news.ycombinator.com/item?id=50774578"
-          ],
-          "n": 3,
-          "status": "offered"
-        },
-        {
-          "title": "Глава ЦРУ: есть угрозы безопасности из-за Nvidia",
-          "what": "Директор ЦРУ Ratcliffe подтвердил, что агентство выявило проблемы безопасности в связи с попытками Китая получить чипы Nvidia.",
-          "why": "Геополитический контекст вокруг AI-чипов обостряется — влияет на инвестиции, партнёрства и экспорт технологий.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "New York Times",
-          "source_url": "https://www.nytimes.com",
-          "candidate_urls": [
-            "https://www.techmeme.com/261206/p5#a261206p5"
-          ],
-          "n": 4,
-          "status": "offered"
-        },
-        {
-          "title": "Скандал Nvidia выявил зависимость TSMC и SK Hynix",
-          "what": "Проблемы в руководстве Nvidia выявили, что она приносит ~20% выручки производителям чипов TSMC и SK Hynix.",
-          "why": "Показывает уязвимость цепочки поставок для AI-инфраструктуры — актуально для компаний, рассчитывающих на доступность GPU.",
-          "category": "big_news",
-          "score": 3,
-          "source_name": "Financial Times",
-          "source_url": "https://www.ft.com",
-          "candidate_urls": [
-            "https://www.techmeme.com/261206/p2#a261206p2"
-          ],
-          "n": 5,
-          "status": "offered"
-        }
-      ]
-    },
     "12062254": {
       "created_at": "2026-12-06T22:54:06Z",
       "message_id": 251,
@@ -506,6 +349,112 @@
             "https://www.techmeme.com/261208/p32#a261208p32"
           ],
           "n": 9,
+          "status": "offered"
+        }
+      ]
+    },
+    "12092213": {
+      "created_at": "2026-12-09T22:13:27Z",
+      "message_id": 259,
+      "topics": [
+        {
+          "title": "Google запускает Gemini agent для работы и позволяет создавать «mini» агенты",
+          "what": "Google начал глобальный rollout AI-агента для рабочих процессов в Workspace, Slack и других сервисах; также дал возможность создавать специализированные мини-агенты для команд.",
+          "why": "Это первый мейнстрим запуск рабочего AI-агента от лидера облака — сигнал, что агенты переходят от апофеоза к инструментам, конкурирует с OpenAI и Microsoft.",
+          "category": "lab_launch",
+          "score": 5,
+          "source_name": "Google",
+          "source_url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+          "candidate_urls": [
+            "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+            "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"
+          ],
+          "n": 1,
+          "status": "offered"
+        },
+        {
+          "title": "Valkai привлекла $250M на AI для ускорения клинических испытаний",
+          "what": "NYC-стартап Valkai использует AI-агентов для ускорения клинических испытаний и получения одобрений; привлек $250M от Sequoia, a16z и Index при оценке $1.5B.",
+          "why": "Это вертикальное применение агентов в фармацевтике с крупным финансированием — сигнал, что инвесторы верят в реальное применение AI для высокостоимостных процессов.",
+          "category": "startup_launch",
+          "score": 5,
+          "source_name": "Valkai",
+          "source_url": "https://www.techmeme.com/261209/p34#a261209p34",
+          "candidate_urls": [
+            "https://www.techmeme.com/261209/p34#a261209p34"
+          ],
+          "n": 2,
+          "status": "offered"
+        },
+        {
+          "title": "OpenAI и Moonshot добавили предупреждения в ChatGPT против насилия",
+          "what": "OpenAI и компания Moonshot усилили защиту ChatGPT: добавили in-chat-предупреждения и временные паузы аккаунта для предотвращения вреда, связанного с насилием.",
+          "why": "Это показывает, как компании балансируют между открытостью и безопасностью — важный вывод для продактов на пересечении с социальными рисками.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "OpenAI",
+          "source_url": "https://openai.com/index/violence-interventions-in-chatgpt",
+          "candidate_urls": [
+            "https://openai.com/index/violence-interventions-in-chatgpt"
+          ],
+          "n": 3,
+          "status": "offered"
+        },
+        {
+          "title": "Mazda и OpenAI применяют Astra для дизайна автомобилей",
+          "what": "Mazda и OpenAI тестируют AI-агентов Astra для дизайна: используют симуляции для тестирования краш-компонентов, улучшения аэродинамики и поиска проектных решений.",
+          "why": "Это кейс использования AI в высокотехнологичном manufacturing — показывает, как агенты переходят из текстового в физический мир.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "OpenAI",
+          "source_url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+          "candidate_urls": [
+            "https://openai.com/index/mazda-openai-automotive-design-astra"
+          ],
+          "n": 4,
+          "status": "offered"
+        },
+        {
+          "title": "Hercules привлекла $41M для AI-генерации бизнес-приложений",
+          "what": "Brendан Falk (создатель Fig) запустил Hercules: платформу, которая использует AI для создания кастомных приложений для CRM, ERP и управления цепочкой поставок; раунд Series A от General Catalyst и a16z.",
+          "why": "Это новая категория: между no-code и настоящей разработкой — если работает, переопределяет, как компании строят внутренние инструменты.",
+          "category": "startup_launch",
+          "score": 4,
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+          "candidate_urls": [
+            "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+            "https://www.techmeme.com/261209/p40#a261209p40"
+          ],
+          "n": 5,
+          "status": "offered"
+        },
+        {
+          "title": "Anthropic выпустила explore page для Claude артефактов",
+          "what": "Anthropic запустила explore page в Claude — позволяет находить артефакты, созданные коллегами, и публичную страницу курированных артефактов.",
+          "why": "Это социальный ход для Claude в конкурентной борьбе с ChatGPT — показывает, как компании добавляют сетевые эффекты в свои AI-продукты.",
+          "category": "lab_launch",
+          "score": 4,
+          "source_name": "Anthropic",
+          "source_url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+          "candidate_urls": [
+            "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/"
+          ],
+          "n": 6,
+          "status": "offered"
+        },
+        {
+          "title": "UK CMA проверяет Meta за блокировку AI-агентов от WhatsApp",
+          "what": "Британский регулятор CMA открыл расследование: проверяет, злоупотребляла ли Meta своей доминантностью, блокируя конкурирующих AI-агентов от WhatsApp и предложил временное восстановление их доступа.",
+          "why": "Это первый регуляторный вызов для AI-агентов как категории — показывает, как компании используют платформенную власть для блокировки конкурентов.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "CMA",
+          "source_url": "https://www.techmeme.com/261209/p42#a261209p42",
+          "candidate_urls": [
+            "https://www.techmeme.com/261209/p42#a261209p42"
+          ],
+          "n": 7,
           "status": "offered"
         }
       ]

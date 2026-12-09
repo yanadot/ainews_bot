@@ -1,60 +1,48 @@
 {
-  "run_at": "2026-12-08T19:25:38Z",
-  "candidates": 45,
+  "run_at": "2026-12-09T22:13:27Z",
+  "candidates": 39,
   "offered": [
     {
       "n": 1,
-      "title": "Google Nano Banana 3 — новая модель для редактирования картинок",
+      "title": "Google запускает Gemini agent для работы и позволяет создавать «mini» агенты",
       "score": 5,
-      "source_url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
+      "source_url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
     },
     {
       "n": 2,
-      "title": "Canva запустила Cora — ассистент для дизайна на всей платформе",
+      "title": "Valkai привлекла $250M на AI для ускорения клинических испытаний",
       "score": 5,
-      "source_url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/"
+      "source_url": "https://www.techmeme.com/261209/p34#a261209p34"
     },
     {
       "n": 3,
-      "title": "New York Times подала иск к SpaceX за Grok — спор про авторское право",
-      "score": 5,
-      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright"
+      "title": "OpenAI и Moonshot добавили предупреждения в ChatGPT против насилия",
+      "score": 4,
+      "source_url": "https://openai.com/index/violence-interventions-in-chatgpt"
     },
     {
       "n": 4,
-      "title": "Microsoft: человечество потеряло контроль над AI",
+      "title": "Mazda и OpenAI применяют Astra для дизайна автомобилей",
       "score": 4,
-      "source_url": "https://microsoft.ai/news/governments-must-now-define-the-safe-frontier-of-ai-development/"
+      "source_url": "https://openai.com/index/mazda-openai-automotive-design-astra"
     },
     {
       "n": 5,
-      "title": "Anthropic обновила политику: криптография теперь запрещена",
+      "title": "Hercules привлекла $41M для AI-генерации бизнес-приложений",
       "score": 4,
-      "source_url": "https://www.techmeme.com/261208/p36#a261208p36"
+      "source_url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
     },
     {
       "n": 6,
-      "title": "Niantic Spatial выпустила Vega — модель для 3D-карт реального мира",
+      "title": "Anthropic выпустила explore page для Claude артефактов",
       "score": 4,
-      "source_url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
+      "source_url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/"
     },
     {
       "n": 7,
-      "title": "Overland AI привлекла $360M на robotics и автономные машины",
+      "title": "UK CMA проверяет Meta за блокировку AI-агентов от WhatsApp",
       "score": 4,
-      "source_url": "https://www.techmeme.com/261208/p38#a261208p38"
-    },
-    {
-      "n": 8,
-      "title": "Nothing Ear Note — наушники для записи встреч с AI за $199",
-      "score": 4,
-      "source_url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/"
-    },
-    {
-      "n": 9,
-      "title": "Kimi K3.1 Pro впервые приравнял открытую модель к Claude",
-      "score": 4,
-      "source_url": "https://www.techmeme.com/261208/p32#a261208p32"
+      "source_url": "https://www.techmeme.com/261209/p42#a261209p42"
     }
   ]
 }
