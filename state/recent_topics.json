@@ -1,42 +1,6 @@
 {
   "topics": [
     {
-      "topic": "OpenAI меняет метрику успеха: $3B выручки от рекламы — один день",
-      "url": "https://twitter.com/ns123abc/status/2128911006709457268",
-      "ts": "2026-12-06T22:54:06Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Apple рассматривает App Store для AI-агентов",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-      "ts": "2026-12-06T22:54:06Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Tencent HyMath: модель для исследований на open-source",
-      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-      "ts": "2026-12-06T22:54:06Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Британия отказала новому AI-закону — выбрала инновацию над контролем",
-      "url": "https://www.techmeme.com/261206/p8#a261206p8",
-      "ts": "2026-12-06T22:54:06Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Anything закрыл AI app builder за год после оценки в $100M",
-      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-      "ts": "2026-12-06T22:54:06Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Генеральный прокурор: Nvidia не нарушала закон",
-      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-      "ts": "2026-12-06T22:54:06Z",
-      "kind": "offered"
-    },
-    {
       "topic": "Nvidia, OpenAI и Microsoft создали консорциум для интеграции AI-агентов",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
       "ts": "2026-12-07T20:38:26Z",
@@ -183,6 +147,60 @@
       "topic": "UK CMA проверяет Meta за блокировку AI-агентов от WhatsApp",
       "url": "https://www.techmeme.com/261209/p42#a261209p42",
       "ts": "2026-12-09T22:13:27Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "DeepSeek нацелилась на $250 млрд при IPO в Шанхае",
+      "url": "https://www.techmeme.com/261210/p9#a261210p9",
+      "ts": "2026-12-10T10:43:00Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Valkai привлекла $1.5 млрд для AI в разработке лекарств",
+      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+      "ts": "2026-12-10T10:43:00Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Google запустила AI Ultra в кодовых помощниках разработчиков",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "ts": "2026-12-10T10:43:00Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Black Forest Labs купила Mimic Robotics",
+      "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+      "ts": "2026-12-10T10:43:00Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Nvidia раскрыла в 10-Q риски для бизнеса после инцидента с Jensen Huang",
+      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "ts": "2026-12-10T10:43:00Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "QVAC выпустила TranscribePsy2 — речь, которая работает везде",
+      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
+      "ts": "2026-12-10T10:43:00Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "OpenAI добавила автоматические предупреждения в ChatGPT против насилия",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "ts": "2026-12-10T10:43:00Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Amazon выпустила Bee Eclipse — устройство, которое слушало всех 4 дня подряд",
+      "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+      "ts": "2026-12-10T10:43:00Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Евросоюз готовит правило: HR-решения должны оставаться под контролем человека",
+      "url": "https://www.techmeme.com/261210/p5#a261210p5",
+      "ts": "2026-12-10T10:43:00Z",
       "kind": "offered"
     }
   ]

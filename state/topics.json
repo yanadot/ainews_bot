@@ -1,97 +1,5 @@
 {
   "digests": {
-    "12062254": {
-      "created_at": "2026-12-06T22:54:06Z",
-      "message_id": 251,
-      "topics": [
-        {
-          "title": "OpenAI меняет метрику успеха: $3B выручки от рекламы — один день",
-          "what": "CFO OpenAI раскрыл что $3B годовой выручки из рекламы была экстраполирована с одного дня торговли, а не реального годового тренда.",
-          "why": "Вызывает серьёзные вопросы о достоверности финансовых показателей перед IPO и инвестициями.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "Hacker News",
-          "source_url": "https://twitter.com/ns123abc/status/2128911006709457268",
-          "candidate_urls": [
-            "https://twitter.com/ns123abc/status/2128911006709457268"
-          ],
-          "n": 1,
-          "status": "awaiting_focus",
-          "focus_msg_id": 252
-        },
-        {
-          "title": "Apple рассматривает App Store для AI-агентов",
-          "what": "Apple обсуждает создание отдельного раздела App Store для AI-агентов, которые будут интегрироваться с Siri и сторонними сервисами.",
-          "why": "Это может переопределить как потребители взаимодействуют с AI и создать новую платформу для разработчиков агентов.",
-          "category": "lab_launch",
-          "score": 4,
-          "source_name": "Bloomberg / The Verge",
-          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-          "candidate_urls": [
-            "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
-            "https://www.techmeme.com/261206/p7#a261206p7"
-          ],
-          "n": 2,
-          "status": "offered"
-        },
-        {
-          "title": "Tencent HyMath: модель для исследований на open-source",
-          "what": "Tencent выпустила HyMath — открытую модель, которая работает как надёжный ассистент для математиков и исследователей.",
-          "why": "Показывает как открытые модели становятся специализированными и надёжными инструментами для профессионалов, а не универсальными генераторами.",
-          "category": "lab_launch",
-          "score": 4,
-          "source_name": "Hacker News",
-          "source_url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-          "candidate_urls": [
-            "https://hy.tencent.ai/research/hymath?langVersion=en"
-          ],
-          "n": 3,
-          "status": "offered"
-        },
-        {
-          "title": "Британия отказала новому AI-закону — выбрала инновацию над контролем",
-          "what": "Британский министр бизнеса отклонил требования ввести новый закон об AI, опасаясь что это отрежет страну от доступа к передовым моделям.",
-          "why": "Это стратегический выбор: инновация и конкурентность важнее регуляции; показывает как геополитика переопределяет политику AI.",
-          "category": "big_news",
-          "score": 3,
-          "source_name": "The Guardian",
-          "source_url": "https://www.techmeme.com/261206/p8#a261206p8",
-          "candidate_urls": [
-            "https://www.techmeme.com/261206/p8#a261206p8"
-          ],
-          "n": 4,
-          "status": "offered"
-        },
-        {
-          "title": "Anything закрыл AI app builder за год после оценки в $100M",
-          "what": "Стартап Anything, пикированный в $100M, прекращает работу своего AI app builder и рекомендует юзерам перейти на Replit.",
-          "why": "Демонстрирует рыночную консолидацию в no-code/low-code AI: выжили только сильнейшие, мелкие игроки не выдержали конкуренции.",
-          "category": "startup_launch",
-          "score": 3,
-          "source_name": "TechCrunch",
-          "source_url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
-          "candidate_urls": [
-            "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
-          ],
-          "n": 5,
-          "status": "offered"
-        },
-        {
-          "title": "Генеральный прокурор: Nvidia не нарушала закон",
-          "what": "Attorney General США публично защитил Nvidia, заявив что компания не совершала преступлений несмотря на расследования.",
-          "why": "Новое развитие в скандале с Nvidia: снижает регуляторный риск и влияет на инвестиционный климат для чип-компаний.",
-          "category": "big_news",
-          "score": 3,
-          "source_name": "TechCrunch",
-          "source_url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-          "candidate_urls": [
-            "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/"
-          ],
-          "n": 6,
-          "status": "offered"
-        }
-      ]
-    },
     "12072038": {
       "created_at": "2026-12-07T20:38:26Z",
       "message_id": 253,
@@ -455,6 +363,139 @@
             "https://www.techmeme.com/261209/p42#a261209p42"
           ],
           "n": 7,
+          "status": "offered"
+        }
+      ]
+    },
+    "12101043": {
+      "created_at": "2026-12-10T10:43:00Z",
+      "message_id": 260,
+      "topics": [
+        {
+          "title": "DeepSeek нацелилась на $250 млрд при IPO в Шанхае",
+          "what": "Китайский AI-стартап подаст документы на листинг к февралю 2027 года с оценкой в четверть триллиона долларов.",
+          "why": "Показывает, что AI стал центром внимания глобальных инвесторов; создаёт прямую конкуренцию OpenAI и Anthropic в оценках и капитализации.",
+          "category": "big_news",
+          "score": 5,
+          "source_name": "Reuters / Techmeme",
+          "source_url": "https://www.techmeme.com/261210/p9#a261210p9",
+          "candidate_urls": [
+            "https://www.techmeme.com/261210/p9#a261210p9"
+          ],
+          "n": 1,
+          "status": "offered"
+        },
+        {
+          "title": "Valkai привлекла $1.5 млрд для AI в разработке лекарств",
+          "what": "Стартап получил Series B от Sequoia, Index Ventures и a16z; оценка $1.5 млрд за два года работы.",
+          "why": "Инвесторы ставят крупные деньги на AI для критичных индустрий вроде фармы; сигнал, что это не мода, а реальный рынок.",
+          "category": "funding",
+          "score": 4,
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+          "candidate_urls": [
+            "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/"
+          ],
+          "n": 2,
+          "status": "offered"
+        },
+        {
+          "title": "Google запустила AI Ultra в кодовых помощниках разработчиков",
+          "what": "Новая версия Gemini появилась в IDE-плагинах Vercel, Replit, VSCode, Hermes Agent и других инструментах.",
+          "why": "Прямая конкуренция GitHub Copilot; Google теперь встраивает LLM прямо в рабочие инструменты, а не только в чаты.",
+          "category": "lab_launch",
+          "score": 4,
+          "source_name": "Google Blog",
+          "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+          "candidate_urls": [
+            "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+          ],
+          "n": 3,
+          "status": "offered"
+        },
+        {
+          "title": "Black Forest Labs купила Mimic Robotics",
+          "what": "Компания, известная генеративными моделями для изображений, приобрела разработчика ПО для управления роботами.",
+          "why": "Генеративные модели переходят из экранов в реальный мир; европейский игрок пытается захватить долю в промышленной автоматизации и robotics.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "Wired",
+          "source_url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+          "candidate_urls": [
+            "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/"
+          ],
+          "n": 4,
+          "status": "offered"
+        },
+        {
+          "title": "Nvidia раскрыла в 10-Q риски для бизнеса после инцидента с Jensen Huang",
+          "what": "В документе для инвесторов Nvidia предупредила о проблемах с экспортом в Китай, сложностях с облачными сервисами и политических рисках.",
+          "why": "Нестабильность в топ-компании; продуктовым командам и инвесторам нужно готовиться к альтернативам и диверсификации поставок чипов.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "TechCrunch / Wired",
+          "source_url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+          "candidate_urls": [
+            "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+            "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/"
+          ],
+          "n": 5,
+          "status": "offered"
+        },
+        {
+          "title": "QVAC выпустила TranscribePsy2 — речь, которая работает везде",
+          "what": "Многоязычная модель распознавания речи работает как на GPU, так и на мобильных телефонах без облака.",
+          "why": "Демократизация речевых моделей; интересно для продуктов, которые хотят добавить встроенное распознавание без зависимости от облачных API.",
+          "category": "lab_launch",
+          "score": 3,
+          "source_name": "Hugging Face",
+          "source_url": "https://huggingface.co/blog/qvac/transcribepsy2",
+          "candidate_urls": [
+            "https://huggingface.co/blog/qvac/transcribepsy2"
+          ],
+          "n": 6,
+          "status": "offered"
+        },
+        {
+          "title": "OpenAI добавила автоматические предупреждения в ChatGPT против насилия",
+          "what": "Система предупреждает пользователей при паттернах угроз и может паузировать аккаунт; тестирование показало 43% меньше проблемных запросов.",
+          "why": "Первый шаг в содержательной регуляции; важно для компаний, встраивающих LLM в свои продукты — нужны похожие механизмы безопасности.",
+          "category": "big_news",
+          "score": 3,
+          "source_name": "The Verge",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+          "candidate_urls": [
+            "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+          ],
+          "n": 7,
+          "status": "offered"
+        },
+        {
+          "title": "Amazon выпустила Bee Eclipse — устройство, которое слушало всех 4 дня подряд",
+          "what": "Розовый всегда включённый гаджет записывал разговоры пользователя и людей рядом; проблема обнаружилась при использовании.",
+          "why": "Острая дискуссия о приватности постоянно слушающих AI-девайсов; показывает, насколько сложно сделать «умное» устройство без паранойи и проблем.",
+          "category": "big_news",
+          "score": 3,
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+          "candidate_urls": [
+            "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/"
+          ],
+          "n": 8,
+          "status": "offered"
+        },
+        {
+          "title": "Евросоюз готовит правило: HR-решения должны оставаться под контролем человека",
+          "what": "Комиссар ЕС по занятости заявила, что найм, увольнения и оценки нельзя полностью делегировать AI без надзора.",
+          "why": "Начало жёсткой регуляции AI в критичных сферах; европейские компании готовят себе ограничения, которые станут преимуществом для конкурентов.",
+          "category": "big_news",
+          "score": 3,
+          "source_name": "Financial Times / Techmeme",
+          "source_url": "https://www.techmeme.com/261210/p5#a261210p5",
+          "candidate_urls": [
+            "https://www.techmeme.com/261210/p5#a261210p5"
+          ],
+          "n": 9,
           "status": "offered"
         }
       ]

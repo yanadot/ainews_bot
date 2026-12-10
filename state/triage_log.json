@@ -1,48 +1,60 @@
 {
-  "run_at": "2026-12-09T22:13:27Z",
-  "candidates": 39,
+  "run_at": "2026-12-10T10:43:00Z",
+  "candidates": 23,
   "offered": [
     {
       "n": 1,
-      "title": "Google запускает Gemini agent для работы и позволяет создавать «mini» агенты",
+      "title": "DeepSeek нацелилась на $250 млрд при IPO в Шанхае",
       "score": 5,
-      "source_url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis"
+      "source_url": "https://www.techmeme.com/261210/p9#a261210p9"
     },
     {
       "n": 2,
-      "title": "Valkai привлекла $250M на AI для ускорения клинических испытаний",
-      "score": 5,
-      "source_url": "https://www.techmeme.com/261209/p34#a261209p34"
+      "title": "Valkai привлекла $1.5 млрд для AI в разработке лекарств",
+      "score": 4,
+      "source_url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/"
     },
     {
       "n": 3,
-      "title": "OpenAI и Moonshot добавили предупреждения в ChatGPT против насилия",
+      "title": "Google запустила AI Ultra в кодовых помощниках разработчиков",
       "score": 4,
-      "source_url": "https://openai.com/index/violence-interventions-in-chatgpt"
+      "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
     },
     {
       "n": 4,
-      "title": "Mazda и OpenAI применяют Astra для дизайна автомобилей",
+      "title": "Black Forest Labs купила Mimic Robotics",
       "score": 4,
-      "source_url": "https://openai.com/index/mazda-openai-automotive-design-astra"
+      "source_url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/"
     },
     {
       "n": 5,
-      "title": "Hercules привлекла $41M для AI-генерации бизнес-приложений",
+      "title": "Nvidia раскрыла в 10-Q риски для бизнеса после инцидента с Jensen Huang",
       "score": 4,
-      "source_url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/"
+      "source_url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
     },
     {
       "n": 6,
-      "title": "Anthropic выпустила explore page для Claude артефактов",
-      "score": 4,
-      "source_url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/"
+      "title": "QVAC выпустила TranscribePsy2 — речь, которая работает везде",
+      "score": 3,
+      "source_url": "https://huggingface.co/blog/qvac/transcribepsy2"
     },
     {
       "n": 7,
-      "title": "UK CMA проверяет Meta за блокировку AI-агентов от WhatsApp",
-      "score": 4,
-      "source_url": "https://www.techmeme.com/261209/p42#a261209p42"
+      "title": "OpenAI добавила автоматические предупреждения в ChatGPT против насилия",
+      "score": 3,
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+    },
+    {
+      "n": 8,
+      "title": "Amazon выпустила Bee Eclipse — устройство, которое слушало всех 4 дня подряд",
+      "score": 3,
+      "source_url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/"
+    },
+    {
+      "n": 9,
+      "title": "Евросоюз готовит правило: HR-решения должны оставаться под контролем человека",
+      "score": 3,
+      "source_url": "https://www.techmeme.com/261210/p5#a261210p5"
     }
   ]
 }
