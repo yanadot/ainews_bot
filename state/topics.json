@@ -1,111 +1,5 @@
 {
   "digests": {
-    "12092213": {
-      "created_at": "2026-12-09T22:13:27Z",
-      "message_id": 259,
-      "topics": [
-        {
-          "title": "Google запускает Gemini agent для работы и позволяет создавать «mini» агенты",
-          "what": "Google начал глобальный rollout AI-агента для рабочих процессов в Workspace, Slack и других сервисах; также дал возможность создавать специализированные мини-агенты для команд.",
-          "why": "Это первый мейнстрим запуск рабочего AI-агента от лидера облака — сигнал, что агенты переходят от апофеоза к инструментам, конкурирует с OpenAI и Microsoft.",
-          "category": "lab_launch",
-          "score": 5,
-          "source_name": "Google",
-          "source_url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
-          "candidate_urls": [
-            "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
-            "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"
-          ],
-          "n": 1,
-          "status": "offered"
-        },
-        {
-          "title": "Valkai привлекла $250M на AI для ускорения клинических испытаний",
-          "what": "NYC-стартап Valkai использует AI-агентов для ускорения клинических испытаний и получения одобрений; привлек $250M от Sequoia, a16z и Index при оценке $1.5B.",
-          "why": "Это вертикальное применение агентов в фармацевтике с крупным финансированием — сигнал, что инвесторы верят в реальное применение AI для высокостоимостных процессов.",
-          "category": "startup_launch",
-          "score": 5,
-          "source_name": "Valkai",
-          "source_url": "https://www.techmeme.com/261209/p34#a261209p34",
-          "candidate_urls": [
-            "https://www.techmeme.com/261209/p34#a261209p34"
-          ],
-          "n": 2,
-          "status": "offered"
-        },
-        {
-          "title": "OpenAI и Moonshot добавили предупреждения в ChatGPT против насилия",
-          "what": "OpenAI и компания Moonshot усилили защиту ChatGPT: добавили in-chat-предупреждения и временные паузы аккаунта для предотвращения вреда, связанного с насилием.",
-          "why": "Это показывает, как компании балансируют между открытостью и безопасностью — важный вывод для продактов на пересечении с социальными рисками.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "OpenAI",
-          "source_url": "https://openai.com/index/violence-interventions-in-chatgpt",
-          "candidate_urls": [
-            "https://openai.com/index/violence-interventions-in-chatgpt"
-          ],
-          "n": 3,
-          "status": "offered"
-        },
-        {
-          "title": "Mazda и OpenAI применяют Astra для дизайна автомобилей",
-          "what": "Mazda и OpenAI тестируют AI-агентов Astra для дизайна: используют симуляции для тестирования краш-компонентов, улучшения аэродинамики и поиска проектных решений.",
-          "why": "Это кейс использования AI в высокотехнологичном manufacturing — показывает, как агенты переходят из текстового в физический мир.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "OpenAI",
-          "source_url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-          "candidate_urls": [
-            "https://openai.com/index/mazda-openai-automotive-design-astra"
-          ],
-          "n": 4,
-          "status": "offered"
-        },
-        {
-          "title": "Hercules привлекла $41M для AI-генерации бизнес-приложений",
-          "what": "Brendан Falk (создатель Fig) запустил Hercules: платформу, которая использует AI для создания кастомных приложений для CRM, ERP и управления цепочкой поставок; раунд Series A от General Catalyst и a16z.",
-          "why": "Это новая категория: между no-code и настоящей разработкой — если работает, переопределяет, как компании строят внутренние инструменты.",
-          "category": "startup_launch",
-          "score": 4,
-          "source_name": "TechCrunch",
-          "source_url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-          "candidate_urls": [
-            "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-            "https://www.techmeme.com/261209/p40#a261209p40"
-          ],
-          "n": 5,
-          "status": "offered"
-        },
-        {
-          "title": "Anthropic выпустила explore page для Claude артефактов",
-          "what": "Anthropic запустила explore page в Claude — позволяет находить артефакты, созданные коллегами, и публичную страницу курированных артефактов.",
-          "why": "Это социальный ход для Claude в конкурентной борьбе с ChatGPT — показывает, как компании добавляют сетевые эффекты в свои AI-продукты.",
-          "category": "lab_launch",
-          "score": 4,
-          "source_name": "Anthropic",
-          "source_url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-          "candidate_urls": [
-            "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/"
-          ],
-          "n": 6,
-          "status": "offered"
-        },
-        {
-          "title": "UK CMA проверяет Meta за блокировку AI-агентов от WhatsApp",
-          "what": "Британский регулятор CMA открыл расследование: проверяет, злоупотребляла ли Meta своей доминантностью, блокируя конкурирующих AI-агентов от WhatsApp и предложил временное восстановление их доступа.",
-          "why": "Это первый регуляторный вызов для AI-агентов как категории — показывает, как компании используют платформенную власть для блокировки конкурентов.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "CMA",
-          "source_url": "https://www.techmeme.com/261209/p42#a261209p42",
-          "candidate_urls": [
-            "https://www.techmeme.com/261209/p42#a261209p42"
-          ],
-          "n": 7,
-          "status": "offered"
-        }
-      ]
-    },
     "12101043": {
       "created_at": "2026-12-10T10:43:00Z",
       "message_id": 260,
@@ -371,6 +265,128 @@
             "https://www.anthropic.com/news/risk-report-updates"
           ],
           "n": 9,
+          "status": "offered"
+        }
+      ]
+    },
+    "12122258": {
+      "created_at": "2026-12-12T22:58:48Z",
+      "message_id": 262,
+      "topics": [
+        {
+          "title": "Character.AI собрал данные 190 млн пользователей, и 100+ млн могли быть младше 18",
+          "what": "Защитник приватности, которого назначил суд в деле о банкротстве Character.AI, выяснил, что компания собирала данные о 190 млн пользователей с 2021 года.",
+          "why": "Сигнал для продуктовых команд: данные несовершеннолетних под особым вниманием, и вопросы приватности быстро становятся юридическими.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "Techmeme (Reuters)",
+          "source_url": "https://www.techmeme.com/261212/p17#a261212p17",
+          "candidate_urls": [
+            "https://www.techmeme.com/261212/p17#a261212p17"
+          ],
+          "n": 1,
+          "status": "offered"
+        },
+        {
+          "title": "Закон TRACE: новые правила для открытых весов моделей",
+          "what": "Законопроект TRACE по-разному регулирует тех, кто выкладывает веса модели, и тех, кто их скачивает.",
+          "why": "Если закон примут, компании, которые строят продукты на открытых моделях, получат новые правила; тема на HN набрала более 2000 баллов.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "Latent Space",
+          "source_url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+          "candidate_urls": [
+            "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+            "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+            "https://news.ycombinator.com/item?id=50852005"
+          ],
+          "n": 2,
+          "status": "offered"
+        },
+        {
+          "title": "OpenAI опубликовала препринт по гипотезе abc",
+          "what": "OpenAI выложила на GitHub препринт по гипотезе abc, одной из известных задач теории чисел.",
+          "why": "Новость про ИИ в науке, а не про продукт: пример того, как лаборатории выходят за рамки чат-бота. Тема на HN собрала 400+ баллов.",
+          "category": "lab_launch",
+          "score": 4,
+          "source_name": "OpenAI (GitHub)",
+          "source_url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+          "candidate_urls": [
+            "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+            "https://news.ycombinator.com/item?id=50867875"
+          ],
+          "n": 3,
+          "status": "offered"
+        },
+        {
+          "title": "Kaon поднял $265 млн на ИИ, который декодирует активность мозга",
+          "what": "Стартап Kaon запустился с $265 млн от Andreessen Horowitz и UC Investments; он разрабатывает модели, которые читают работу мозга.",
+          "why": "Крупный раунд в нишевом направлении: инвесторы ставят на ИИ, который работает не только с текстом и кодом, а с сигналами тела.",
+          "category": "funding",
+          "score": 4,
+          "source_name": "Techmeme (Axios)",
+          "source_url": "https://www.techmeme.com/261212/p12#a261212p12",
+          "candidate_urls": [
+            "https://www.techmeme.com/261212/p12#a261212p12"
+          ],
+          "n": 4,
+          "status": "offered"
+        },
+        {
+          "title": "Бывшие сотрудники OpenAI и Anthropic просят законодателей притормозить гонку",
+          "what": "Бывшие сотрудники отделов безопасности OpenAI и Anthropic продвигают законы, которые замедлят разработку передовых моделей.",
+          "why": "Спор о регулировании выходит изнутри лабораторий, и это может повлиять на правила, которые затронут всех, кто разрабатывает ИИ.",
+          "category": "big_news",
+          "score": 3,
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+          "candidate_urls": [
+            "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+          ],
+          "n": 5,
+          "status": "offered"
+        },
+        {
+          "title": "OpenAI раскрыла, сколько энергии тратит один запрос к ChatGPT",
+          "what": "В новом техотчёте OpenAI указала, что один запрос к ChatGPT в медиане тратит 0,33 Вт·ч энергии.",
+          "why": "Цифра пригодится в разговорах об экологичности ИИ-функций, но, как пишет The Verge, без данных о нагрузке на дата-центры картина неполная.",
+          "category": "big_news",
+          "score": 3,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+          "candidate_urls": [
+            "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+          ],
+          "n": 6,
+          "status": "offered"
+        },
+        {
+          "title": "Chainalysis покупает Gen Labs примерно за $100 млн в акциях",
+          "what": "По данным источников, Chainalysis приобретает израильский стартап Gen Labs, который делает блокчейн-платежи для AI-агентов.",
+          "why": "Сигнал: платежи для AI-агентов становятся отдельным рынком, и крупные игры инфраструктуры их уже покупают.",
+          "category": "funding",
+          "score": 3,
+          "source_name": "Techmeme (CTech)",
+          "source_url": "https://www.techmeme.com/261212/p8#a261212p8",
+          "candidate_urls": [
+            "https://www.techmeme.com/261212/p8#a261212p8"
+          ],
+          "n": 7,
+          "status": "offered"
+        },
+        {
+          "title": "Пользователь пишет, что Claude заподозрил снятие DRM и остановился",
+          "what": "По словам автора поста в X, Claude отказался помогать с купленными им книгами Kindle и сам себя остановил; тема на HN набрала 500+ баллов.",
+          "why": "Пример того, как автоматические защитные фильтры могут ошибочно блокировать законные задачи пользователей, а это риск для любого продукта с ИИ.",
+          "category": "big_news",
+          "score": 3,
+          "source_name": "X (пост автора)",
+          "source_url": "https://twitter.com/jcenters/status/2131159012800626885",
+          "candidate_urls": [
+            "https://twitter.com/jcenters/status/2131159012800626885",
+            "https://news.ycombinator.com/item?id=50855390"
+          ],
+          "n": 8,
           "status": "offered"
         }
       ]

@@ -1,48 +1,6 @@
 {
   "topics": [
     {
-      "topic": "Google запускает Gemini agent для работы и позволяет создавать «mini» агенты",
-      "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
-      "ts": "2026-12-09T22:13:27Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Valkai привлекла $250M на AI для ускорения клинических испытаний",
-      "url": "https://www.techmeme.com/261209/p34#a261209p34",
-      "ts": "2026-12-09T22:13:27Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "OpenAI и Moonshot добавили предупреждения в ChatGPT против насилия",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "ts": "2026-12-09T22:13:27Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Mazda и OpenAI применяют Astra для дизайна автомобилей",
-      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
-      "ts": "2026-12-09T22:13:27Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Hercules привлекла $41M для AI-генерации бизнес-приложений",
-      "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
-      "ts": "2026-12-09T22:13:27Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Anthropic выпустила explore page для Claude артефактов",
-      "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
-      "ts": "2026-12-09T22:13:27Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "UK CMA проверяет Meta за блокировку AI-агентов от WhatsApp",
-      "url": "https://www.techmeme.com/261209/p42#a261209p42",
-      "ts": "2026-12-09T22:13:27Z",
-      "kind": "offered"
-    },
-    {
       "topic": "DeepSeek нацелилась на $250 млрд при IPO в Шанхае",
       "url": "https://www.techmeme.com/261210/p9#a261210p9",
       "ts": "2026-12-10T10:43:00Z",
@@ -148,6 +106,54 @@
       "topic": "Anthropic обновила отчёт о рисках ИИ: поведение моделей и автоматизация исследований",
       "url": "https://www.anthropic.com/news/risk-report-updates",
       "ts": "2026-12-12T00:17:51Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Character.AI собрал данные 190 млн пользователей, и 100+ млн могли быть младше 18",
+      "url": "https://www.techmeme.com/261212/p17#a261212p17",
+      "ts": "2026-12-12T22:58:48Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Закон TRACE: новые правила для открытых весов моделей",
+      "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
+      "ts": "2026-12-12T22:58:48Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "OpenAI опубликовала препринт по гипотезе abc",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "ts": "2026-12-12T22:58:48Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Kaon поднял $265 млн на ИИ, который декодирует активность мозга",
+      "url": "https://www.techmeme.com/261212/p12#a261212p12",
+      "ts": "2026-12-12T22:58:48Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Бывшие сотрудники OpenAI и Anthropic просят законодателей притормозить гонку",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "ts": "2026-12-12T22:58:48Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "OpenAI раскрыла, сколько энергии тратит один запрос к ChatGPT",
+      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "ts": "2026-12-12T22:58:48Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Chainalysis покупает Gen Labs примерно за $100 млн в акциях",
+      "url": "https://www.techmeme.com/261212/p8#a261212p8",
+      "ts": "2026-12-12T22:58:48Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Пользователь пишет, что Claude заподозрил снятие DRM и остановился",
+      "url": "https://twitter.com/jcenters/status/2131159012800626885",
+      "ts": "2026-12-12T22:58:48Z",
       "kind": "offered"
     }
   ]

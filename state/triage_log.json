@@ -1,60 +1,54 @@
 {
-  "run_at": "2026-12-12T00:17:51Z",
-  "candidates": 50,
+  "run_at": "2026-12-12T22:58:48Z",
+  "candidates": 25,
   "offered": [
     {
       "n": 1,
-      "title": "OpenAI выпустила GPT-6.3 Astra: флагман, который понимает видео и звук напрямую",
-      "score": 5,
-      "source_url": "https://openai.com/index/introducing-gpt-6-3-astra"
+      "title": "Character.AI собрал данные 190 млн пользователей, и 100+ млн могли быть младше 18",
+      "score": 4,
+      "source_url": "https://www.techmeme.com/261212/p17#a261212p17"
     },
     {
       "n": 2,
-      "title": "Мэриленд объявил ЧП из-за кибератаки, которую губернатор назвал «AI-управляемой»",
+      "title": "Закон TRACE: новые правила для открытых весов моделей",
       "score": 4,
-      "source_url": "https://www.techmeme.com/261211/p35#a261211p35"
+      "source_url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/"
     },
     {
       "n": 3,
-      "title": "Утекли финансы OpenAI: в ноябре выручка отстала от плана почти по всем направлениям",
+      "title": "OpenAI опубликовала препринт по гипотезе abc",
       "score": 4,
-      "source_url": "https://www.techmeme.com/261211/p38#a261211p38"
+      "source_url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
     },
     {
       "n": 4,
-      "title": "Nvidia перестанет продавать мощные ИИ-системы напрямую некоторым клиентам",
+      "title": "Kaon поднял $265 млн на ИИ, который декодирует активность мозга",
       "score": 4,
-      "source_url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
+      "source_url": "https://www.techmeme.com/261212/p12#a261212p12"
     },
     {
       "n": 5,
-      "title": "OpenAI, по слухам, метит на биржу в первой половине 2027 года",
-      "score": 4,
-      "source_url": "https://www.techmeme.com/261211/p33#a261211p33"
+      "title": "Бывшие сотрудники OpenAI и Anthropic просят законодателей притормозить гонку",
+      "score": 3,
+      "source_url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
     },
     {
       "n": 6,
-      "title": "Белый дом изучает план: техкомпании оплатят институт стандартов безопасности ИИ",
+      "title": "OpenAI раскрыла, сколько энергии тратит один запрос к ChatGPT",
       "score": 3,
-      "source_url": "https://www.techmeme.com/261211/p36#a261211p36"
+      "source_url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
     },
     {
       "n": 7,
-      "title": "Google обновила детектор SynthID: проверяет метки C2PA и запустила Verify AI API",
+      "title": "Chainalysis покупает Gen Labs примерно за $100 млн в акциях",
       "score": 3,
-      "source_url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
+      "source_url": "https://www.techmeme.com/261212/p8#a261212p8"
     },
     {
       "n": 8,
-      "title": "Flora запустила агента Ivy: вместо чата цифровая доска, связанная с Photoshop и Figma",
+      "title": "Пользователь пишет, что Claude заподозрил снятие DRM и остановился",
       "score": 3,
-      "source_url": "https://www.wired.com/story/flora-ai-ivy-agent/"
-    },
-    {
-      "n": 9,
-      "title": "Anthropic обновила отчёт о рисках ИИ: поведение моделей и автоматизация исследований",
-      "score": 3,
-      "source_url": "https://www.anthropic.com/news/risk-report-updates"
+      "source_url": "https://twitter.com/jcenters/status/2131159012800626885"
     }
   ]
 }
