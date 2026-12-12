@@ -1,60 +1,60 @@
 {
-  "run_at": "2026-12-10T10:43:00Z",
-  "candidates": 23,
+  "run_at": "2026-12-12T00:17:51Z",
+  "candidates": 50,
   "offered": [
     {
       "n": 1,
-      "title": "DeepSeek нацелилась на $250 млрд при IPO в Шанхае",
+      "title": "OpenAI выпустила GPT-6.3 Astra: флагман, который понимает видео и звук напрямую",
       "score": 5,
-      "source_url": "https://www.techmeme.com/261210/p9#a261210p9"
+      "source_url": "https://openai.com/index/introducing-gpt-6-3-astra"
     },
     {
       "n": 2,
-      "title": "Valkai привлекла $1.5 млрд для AI в разработке лекарств",
+      "title": "Мэриленд объявил ЧП из-за кибератаки, которую губернатор назвал «AI-управляемой»",
       "score": 4,
-      "source_url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/"
+      "source_url": "https://www.techmeme.com/261211/p35#a261211p35"
     },
     {
       "n": 3,
-      "title": "Google запустила AI Ultra в кодовых помощниках разработчиков",
+      "title": "Утекли финансы OpenAI: в ноябре выручка отстала от плана почти по всем направлениям",
       "score": 4,
-      "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+      "source_url": "https://www.techmeme.com/261211/p38#a261211p38"
     },
     {
       "n": 4,
-      "title": "Black Forest Labs купила Mimic Robotics",
+      "title": "Nvidia перестанет продавать мощные ИИ-системы напрямую некоторым клиентам",
       "score": 4,
-      "source_url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/"
+      "source_url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
     },
     {
       "n": 5,
-      "title": "Nvidia раскрыла в 10-Q риски для бизнеса после инцидента с Jensen Huang",
+      "title": "OpenAI, по слухам, метит на биржу в первой половине 2027 года",
       "score": 4,
-      "source_url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
+      "source_url": "https://www.techmeme.com/261211/p33#a261211p33"
     },
     {
       "n": 6,
-      "title": "QVAC выпустила TranscribePsy2 — речь, которая работает везде",
+      "title": "Белый дом изучает план: техкомпании оплатят институт стандартов безопасности ИИ",
       "score": 3,
-      "source_url": "https://huggingface.co/blog/qvac/transcribepsy2"
+      "source_url": "https://www.techmeme.com/261211/p36#a261211p36"
     },
     {
       "n": 7,
-      "title": "OpenAI добавила автоматические предупреждения в ChatGPT против насилия",
+      "title": "Google обновила детектор SynthID: проверяет метки C2PA и запустила Verify AI API",
       "score": 3,
-      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
+      "source_url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/"
     },
     {
       "n": 8,
-      "title": "Amazon выпустила Bee Eclipse — устройство, которое слушало всех 4 дня подряд",
+      "title": "Flora запустила агента Ivy: вместо чата цифровая доска, связанная с Photoshop и Figma",
       "score": 3,
-      "source_url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/"
+      "source_url": "https://www.wired.com/story/flora-ai-ivy-agent/"
     },
     {
       "n": 9,
-      "title": "Евросоюз готовит правило: HR-решения должны оставаться под контролем человека",
+      "title": "Anthropic обновила отчёт о рисках ИИ: поведение моделей и автоматизация исследований",
       "score": 3,
-      "source_url": "https://www.techmeme.com/261210/p5#a261210p5"
+      "source_url": "https://www.anthropic.com/news/risk-report-updates"
     }
   ]
 }

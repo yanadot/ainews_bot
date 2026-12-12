@@ -1,113 +1,6 @@
 {
   "topics": [
     {
-      "topic": "Nvidia, OpenAI и Microsoft создали консорциум для интеграции AI-агентов",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-      "ts": "2026-12-07T20:38:26Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "JPMorgan Chase обсуждает прямую интеграцию платежей с AI-агентами",
-      "url": "https://www.techmeme.com/261207/p50#a261207p50",
-      "ts": "2026-12-07T20:38:26Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Калифорния предложила закон на встроенный аудит AI-компаний",
-      "url": "https://www.techmeme.com/261207/p52#a261207p52",
-      "ts": "2026-12-07T20:38:26Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Cohere выпустила Transcribe 2 с версией Nano",
-      "url": "https://cohere.com/blog/transcribe-2",
-      "ts": "2026-12-07T20:38:26Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "MiniMax ограничила доступ к M4 из-за рисков криптографии",
-      "url": "https://www.techmeme.com/261207/p54#a261207p54",
-      "ts": "2026-12-07T20:38:26Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Arondite привлекла $30M на управление дронами и роботами",
-      "url": "https://www.techmeme.com/261207/p49#a261207p49",
-      "ts": "2026-12-07T20:38:26Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Suno ввела новый лейбл для обозначения AI-музыки",
-      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-      "ts": "2026-12-07T20:38:26Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Apple опубликовала метод self-distillation для обучения моделей",
-      "url": "https://machinelearning.apple.com/research/rubrics-privileged-information",
-      "ts": "2026-12-07T20:38:26Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Nvidia, OpenAI и Microsoft создали консорциум для интеграции AI-агентов",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-      "ts": "2026-12-07T20:41:14Z"
-    },
-    {
-      "topic": "Google Nano Banana 3 — новая модель для редактирования картинок",
-      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-      "ts": "2026-12-08T19:25:38Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Canva запустила Cora — ассистент для дизайна на всей платформе",
-      "url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
-      "ts": "2026-12-08T19:25:38Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "New York Times подала иск к SpaceX за Grok — спор про авторское право",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
-      "ts": "2026-12-08T19:25:38Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Microsoft: человечество потеряло контроль над AI",
-      "url": "https://microsoft.ai/news/governments-must-now-define-the-safe-frontier-of-ai-development/",
-      "ts": "2026-12-08T19:25:38Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Anthropic обновила политику: криптография теперь запрещена",
-      "url": "https://www.techmeme.com/261208/p36#a261208p36",
-      "ts": "2026-12-08T19:25:38Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Niantic Spatial выпустила Vega — модель для 3D-карт реального мира",
-      "url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-      "ts": "2026-12-08T19:25:38Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Overland AI привлекла $360M на robotics и автономные машины",
-      "url": "https://www.techmeme.com/261208/p38#a261208p38",
-      "ts": "2026-12-08T19:25:38Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Nothing Ear Note — наушники для записи встреч с AI за $199",
-      "url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
-      "ts": "2026-12-08T19:25:38Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Kimi K3.1 Pro впервые приравнял открытую модель к Claude",
-      "url": "https://www.techmeme.com/261208/p32#a261208p32",
-      "ts": "2026-12-08T19:25:38Z",
-      "kind": "offered"
-    },
-    {
       "topic": "Google запускает Gemini agent для работы и позволяет создавать «mini» агенты",
       "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
       "ts": "2026-12-09T22:13:27Z",
@@ -201,6 +94,60 @@
       "topic": "Евросоюз готовит правило: HR-решения должны оставаться под контролем человека",
       "url": "https://www.techmeme.com/261210/p5#a261210p5",
       "ts": "2026-12-10T10:43:00Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "OpenAI выпустила GPT-6.3 Astra: флагман, который понимает видео и звук напрямую",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "ts": "2026-12-12T00:17:51Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Мэриленд объявил ЧП из-за кибератаки, которую губернатор назвал «AI-управляемой»",
+      "url": "https://www.techmeme.com/261211/p35#a261211p35",
+      "ts": "2026-12-12T00:17:51Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Утекли финансы OpenAI: в ноябре выручка отстала от плана почти по всем направлениям",
+      "url": "https://www.techmeme.com/261211/p38#a261211p38",
+      "ts": "2026-12-12T00:17:51Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Nvidia перестанет продавать мощные ИИ-системы напрямую некоторым клиентам",
+      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "ts": "2026-12-12T00:17:51Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "OpenAI, по слухам, метит на биржу в первой половине 2027 года",
+      "url": "https://www.techmeme.com/261211/p33#a261211p33",
+      "ts": "2026-12-12T00:17:51Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Белый дом изучает план: техкомпании оплатят институт стандартов безопасности ИИ",
+      "url": "https://www.techmeme.com/261211/p36#a261211p36",
+      "ts": "2026-12-12T00:17:51Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Google обновила детектор SynthID: проверяет метки C2PA и запустила Verify AI API",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "ts": "2026-12-12T00:17:51Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Flora запустила агента Ivy: вместо чата цифровая доска, связанная с Photoshop и Figma",
+      "url": "https://www.wired.com/story/flora-ai-ivy-agent/",
+      "ts": "2026-12-12T00:17:51Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Anthropic обновила отчёт о рисках ИИ: поведение моделей и автоматизация исследований",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "ts": "2026-12-12T00:17:51Z",
       "kind": "offered"
     }
   ]

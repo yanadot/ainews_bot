@@ -1,266 +1,5 @@
 {
   "digests": {
-    "12072038": {
-      "created_at": "2026-12-07T20:38:26Z",
-      "message_id": 253,
-      "topics": [
-        {
-          "title": "Nvidia, OpenAI и Microsoft создали консорциум для интеграции AI-агентов",
-          "what": "Компании объявили инициативу для стандартизации обмена данными между AI-агентами через Interoperable Context стандарты.",
-          "why": "Упрощает интеграцию решений, снижает lock-in эффект и открывает рынок микро-интеграций между агентами разных производителей.",
-          "category": "big_news",
-          "score": 5,
-          "source_name": "The Verge / Bloomberg",
-          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-          "candidate_urls": [
-            "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
-            "https://www.techmeme.com/261207/p47#a261207p47"
-          ],
-          "n": 1,
-          "status": "written",
-          "focus_msg_id": 254,
-          "focus": ""
-        },
-        {
-          "title": "JPMorgan Chase обсуждает прямую интеграцию платежей с AI-агентами",
-          "what": "Банк переговаривает с AI-компаниями о прямой интеграции для того чтобы агенты совершали платежи и покупки через карты клиентов.",
-          "why": "Первая крупная финансовая институция встраивает AI-агентов в реальные платёжные сценарии, это де-факто стандартизирует интеграцию.",
-          "category": "big_news",
-          "score": 5,
-          "source_name": "The Information / Techmeme",
-          "source_url": "https://www.techmeme.com/261207/p50#a261207p50",
-          "candidate_urls": [
-            "https://www.techmeme.com/261207/p50#a261207p50"
-          ],
-          "n": 2,
-          "status": "offered"
-        },
-        {
-          "title": "Калифорния предложила закон на встроенный аудит AI-компаний",
-          "what": "Законопроект Assure Act предусматривает внедрение аудиторов прямо в AI-лабы и экстренные полномочия для остановки обучения моделей.",
-          "why": "Первый попыт встроить регуляторный надзор прямо в процесс разработки, может стать прототипом для других юрисдикций.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "Wall Street Journal / Techmeme",
-          "source_url": "https://www.techmeme.com/261207/p52#a261207p52",
-          "candidate_urls": [
-            "https://www.techmeme.com/261207/p52#a261207p52"
-          ],
-          "n": 3,
-          "status": "offered"
-        },
-        {
-          "title": "Cohere выпустила Transcribe 2 с версией Nano",
-          "what": "Обновлённая open-weight модель распознавания речи с режимом очистки речи, теперь доступна облегчённая версия Nano.",
-          "why": "Альтернатива закрытым решениям для локального развёртывания в продуктах, подходит для устройств с ограничениями.",
-          "category": "lab_launch",
-          "score": 4,
-          "source_name": "Cohere Blog",
-          "source_url": "https://cohere.com/blog/transcribe-2",
-          "candidate_urls": [
-            "https://cohere.com/blog/transcribe-2",
-            "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/"
-          ],
-          "n": 4,
-          "status": "offered"
-        },
-        {
-          "title": "MiniMax ограничила доступ к M4 из-за рисков криптографии",
-          "what": "Компания отложила публикацию весов моделей M4 и ограничила доступ некоторых возможностей после обнаружения способности ломать криптоалгоритмы.",
-          "why": "Показывает практический конфликт между открытостью и безопасностью, дилемму при масштабировании моделей для крупных сервис-провайдеров.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "MiniMax / South China Morning Post",
-          "source_url": "https://www.techmeme.com/261207/p54#a261207p54",
-          "candidate_urls": [
-            "https://www.techmeme.com/261207/p54#a261207p54"
-          ],
-          "n": 5,
-          "status": "offered"
-        },
-        {
-          "title": "Arondite привлекла $30M на управление дронами и роботами",
-          "what": "Британский AI-стартап получил Series A для платформы интеграции боевых дронов, наземных роботов и датчиков разных производителей.",
-          "why": "Пример узкой B2B-ниши где AI-координация создаёт ощутимую ценность и привлекает серьёзный капитал, показывает спрос в оборонном секторе.",
-          "category": "startup_launch",
-          "score": 3,
-          "source_name": "Tech.eu / Techmeme",
-          "source_url": "https://www.techmeme.com/261207/p49#a261207p49",
-          "candidate_urls": [
-            "https://www.techmeme.com/261207/p49#a261207p49"
-          ],
-          "n": 6,
-          "status": "offered"
-        },
-        {
-          "title": "Suno ввела новый лейбл для обозначения AI-музыки",
-          "what": "Компания представила новый ярлык для треков с участием AI вместо полного процентного указания степени участия.",
-          "why": "Попытка компромисса в войне вокруг AI-музыки: не скрывает AI, но и не требует полного раскрытия, может повлиять на то как платформы расчитываются.",
-          "category": "big_news",
-          "score": 3,
-          "source_name": "TechCrunch",
-          "source_url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
-          "candidate_urls": [
-            "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/"
-          ],
-          "n": 7,
-          "status": "offered"
-        },
-        {
-          "title": "Apple опубликовала метод self-distillation для обучения моделей",
-          "what": "Исследование методом on-policy self-distillation, где модель обучается сама с собой в разных контекстах, показало успехи на математических задачах.",
-          "why": "Альтернатива дорогостоящему synthetic data и дополнительному обучению, может упростить калибровку и улучшение собственных моделей.",
-          "category": "lab_launch",
-          "score": 3,
-          "source_name": "Apple Machine Learning Research",
-          "source_url": "https://machinelearning.apple.com/research/rubrics-privileged-information",
-          "candidate_urls": [
-            "https://machinelearning.apple.com/research/rubrics-privileged-information"
-          ],
-          "n": 8,
-          "status": "offered"
-        }
-      ]
-    },
-    "12081925": {
-      "created_at": "2026-12-08T19:25:38Z",
-      "message_id": 258,
-      "topics": [
-        {
-          "title": "Google Nano Banana 3 — новая модель для редактирования картинок",
-          "what": "Google выпустила модель Nano Banana 3 для генерации и редактирования картинок в поиске и Gemini с поддержкой послойного редактирования и точной работой с объектами.",
-          "why": "Инструмент для продактов, работающих с визуальным контентом; конкурирует с DALL-E и Midjourney, давит цены.",
-          "category": "lab_launch",
-          "score": 5,
-          "source_name": "Google Blog",
-          "source_url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-          "candidate_urls": [
-            "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-            "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
-            "https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/",
-            "https://www.theverge.com/tech/1051620/google-gemini-nano-banana-3-ai-image-generator"
-          ],
-          "n": 1,
-          "status": "offered"
-        },
-        {
-          "title": "Canva запустила Cora — ассистент для дизайна на всей платформе",
-          "what": "Canva представила Cora, AI-ассистента для генерации дизайна по всем инструментам платформы (презентации, доки, сайты, соцсети). Компания обещает снизить AI-затраты на 90%.",
-          "why": "Критично для конкурентов Canva и продуктов с дизайном: показывает, как встроить AI глубже и дешевле.",
-          "category": "startup_launch",
-          "score": 5,
-          "source_name": "TechCrunch",
-          "source_url": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
-          "candidate_urls": [
-            "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
-            "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch",
-            "https://www.techmeme.com/261208/p37#a261208p37"
-          ],
-          "n": 2,
-          "status": "offered"
-        },
-        {
-          "title": "New York Times подала иск к SpaceX за Grok — спор про авторское право",
-          "what": "New York Times в суде обвиняет SpaceX в незаконном использовании статей для обучения Grok. Это первый крупный судебный спор про контент и авторское право в AI.",
-          "why": "Важно для всех, кто работает с контентом и AI: может установить прецедент, как компенсировать создателей контента.",
-          "category": "big_news",
-          "score": 5,
-          "source_name": "The Verge",
-          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
-          "candidate_urls": [
-            "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright"
-          ],
-          "n": 3,
-          "status": "offered"
-        },
-        {
-          "title": "Microsoft: человечество потеряло контроль над AI",
-          "what": "Президент Microsoft Brad Smith на слушаниях в Вашингтоне назвал необходимость срочного законодательного регулирования AI, заявив о потере контроля.",
-          "why": "Сигнал о том, как крупные лабы видят будущее регулирования; влияет на стратегию корпоративных AI-проектов.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "Microsoft AI",
-          "source_url": "https://microsoft.ai/news/governments-must-now-define-the-safe-frontier-of-ai-development/",
-          "candidate_urls": [
-            "https://microsoft.ai/news/governments-must-now-define-the-safe-frontier-of-ai-development/",
-            "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"
-          ],
-          "n": 4,
-          "status": "offered"
-        },
-        {
-          "title": "Anthropic обновила политику: криптография теперь запрещена",
-          "what": "Anthropic запретила использование Claude для разработки методов взлома криптографии и решения математических задач, стоящих за криптографией.",
-          "why": "Показывает, как лабы адаптируют безопасность с ростом возможностей моделей; признак ужесточения политик.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "Anthropic",
-          "source_url": "https://www.techmeme.com/261208/p36#a261208p36",
-          "candidate_urls": [
-            "https://www.techmeme.com/261208/p36#a261208p36"
-          ],
-          "n": 5,
-          "status": "offered"
-        },
-        {
-          "title": "Niantic Spatial выпустила Vega — модель для 3D-карт реального мира",
-          "what": "Компания Niantic (создатель Pokémon Go) представила Vega, модель AI для быстрого создания точных 3D-карт из фото и датчиков сенсоров.",
-          "why": "Прорыв для robotics и автономных систем; важно для навигации и AR-продуктов.",
-          "category": "lab_launch",
-          "score": 4,
-          "source_name": "MIT Technology Review",
-          "source_url": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
-          "candidate_urls": [
-            "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/"
-          ],
-          "n": 6,
-          "status": "offered"
-        },
-        {
-          "title": "Overland AI привлекла $360M на robotics и автономные машины",
-          "what": "Оборонный стартап Overland AI, работающий на роботах и автономных машинах, закрыл Series B на $360M при оценке $1.5B.",
-          "why": "Показывает масштаб инвестиций в AI-robotics; сигнал интереса к оборонным и промышленным применениям AI.",
-          "category": "funding",
-          "score": 4,
-          "source_name": "Techmeme",
-          "source_url": "https://www.techmeme.com/261208/p38#a261208p38",
-          "candidate_urls": [
-            "https://www.techmeme.com/261208/p38#a261208p38"
-          ],
-          "n": 7,
-          "status": "offered"
-        },
-        {
-          "title": "Nothing Ear Note — наушники для записи встреч с AI за $199",
-          "what": "Nothing выпустила Ear Note, наушники с автоматической записью встреч и AI-расшифровкой разговоров. Первый потребительский AI-продукт компании.",
-          "why": "Тренд на встраивание AI в повседневные гаджеты; показывает, как AI становится частью железа, а не только сервисом.",
-          "category": "startup_launch",
-          "score": 4,
-          "source_name": "TechCrunch",
-          "source_url": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
-          "candidate_urls": [
-            "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-is-the-companys-first-bet-at-ai-productivity/",
-            "https://www.theverge.com/tech/1051816/nothing-ear-note-recorder-headphones"
-          ],
-          "n": 8,
-          "status": "offered"
-        },
-        {
-          "title": "Kimi K3.1 Pro впервые приравнял открытую модель к Claude",
-          "what": "Британский AISI опубликовал результаты: открытая модель Kimi K3.1 Pro впервые достигла уровня Claude Mythos 5 на cyber-диапазонах тестирования.",
-          "why": "Значимо для open-source сообщества: показывает, что открытые модели могут конкурировать с закрытыми лабами.",
-          "category": "lab_launch",
-          "score": 4,
-          "source_name": "AI Security Institute",
-          "source_url": "https://www.techmeme.com/261208/p32#a261208p32",
-          "candidate_urls": [
-            "https://www.techmeme.com/261208/p32#a261208p32"
-          ],
-          "n": 9,
-          "status": "offered"
-        }
-      ]
-    },
     "12092213": {
       "created_at": "2026-12-09T22:13:27Z",
       "message_id": 259,
@@ -494,6 +233,142 @@
           "source_url": "https://www.techmeme.com/261210/p5#a261210p5",
           "candidate_urls": [
             "https://www.techmeme.com/261210/p5#a261210p5"
+          ],
+          "n": 9,
+          "status": "offered"
+        }
+      ]
+    },
+    "12120017": {
+      "created_at": "2026-12-12T00:17:51Z",
+      "message_id": 261,
+      "topics": [
+        {
+          "title": "OpenAI выпустила GPT-6.3 Astra: флагман, который понимает видео и звук напрямую",
+          "what": "Новая флагманская модель OpenAI теперь воспринимает видео и аудио без промежуточного перевода в картинки и текст.",
+          "why": "Для продуктов, где нужен разбор видео и звонков, отпадает необходимость в обходных решениях.",
+          "category": "lab_launch",
+          "score": 5,
+          "source_name": "OpenAI",
+          "source_url": "https://openai.com/index/introducing-gpt-6-3-astra",
+          "candidate_urls": [
+            "https://openai.com/index/introducing-gpt-6-3-astra",
+            "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
+          ],
+          "n": 1,
+          "status": "offered"
+        },
+        {
+          "title": "Мэриленд объявил ЧП из-за кибератаки, которую губернатор назвал «AI-управляемой»",
+          "what": "Атака сбила систему пособий по безработице; по сообщениям, затронуты уже минимум 25 штатов.",
+          "why": "ИИ-атаки бьют по госсервисам, значит ждём больше требований к защите и отчётности для ИИ-продуктов.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "Techmeme (New York Times)",
+          "source_url": "https://www.techmeme.com/261211/p35#a261211p35",
+          "candidate_urls": [
+            "https://www.techmeme.com/261211/p35#a261211p35"
+          ],
+          "n": 2,
+          "status": "offered"
+        },
+        {
+          "title": "Утекли финансы OpenAI: в ноябре выручка отстала от плана почти по всем направлениям",
+          "what": "По данным WSJ, OpenAI не выполнила квартальные цели по выручке почти во всех сегментах, по бизнес-продукту отставание 42%.",
+          "why": "Руководство признаёт, что GPT-6.2 Astra приняли плохо и на новой модели ждут ускорения продаж; полезно видеть, как рынок реагирует на релизы.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "Techmeme (Wall Street Journal)",
+          "source_url": "https://www.techmeme.com/261211/p38#a261211p38",
+          "candidate_urls": [
+            "https://www.techmeme.com/261211/p38#a261211p38"
+          ],
+          "n": 3,
+          "status": "offered"
+        },
+        {
+          "title": "Nvidia перестанет продавать мощные ИИ-системы напрямую некоторым клиентам",
+          "what": "Хуанг сообщил Конгрессу, что Nvidia оставит за собой контроль над системами, которые поставляет в отдельные регионы, чтобы не допустить утечки чипов в Китай.",
+          "why": "Производитель переходит от продажи железа к контролю над его использованием, и это меняет бизнес-модель всей отрасли.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+          "candidate_urls": [
+            "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+            "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+            "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/"
+          ],
+          "n": 4,
+          "status": "offered"
+        },
+        {
+          "title": "OpenAI, по слухам, метит на биржу в первой половине 2027 года",
+          "what": "По Business Insider, OpenAI говорит инвесторам из IPO-индустрии, что надеется выйти на биржу в H1 2027, и ориентируется на рыночную стоимость Anthropic, которая недавно дебютировала на бирже.",
+          "why": "Оценка Anthropic теперь служит ориентиром для OpenAI, а значит задаёт ожидания по ценам на весь ИИ-рынок.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "Techmeme (Business Insider)",
+          "source_url": "https://www.techmeme.com/261211/p33#a261211p33",
+          "candidate_urls": [
+            "https://www.techmeme.com/261211/p33#a261211p33"
+          ],
+          "n": 5,
+          "status": "offered"
+        },
+        {
+          "title": "Белый дом изучает план: техкомпании оплатят институт стандартов безопасности ИИ",
+          "what": "По Politico, план пока на рассмотрении: компании финансируют независимый институт, который задаст правила безопасности ИИ и будет проверять практику компаний.",
+          "why": "Если план пойдёт, появятся внешние проверки ИИ-компаний, которые придётся закладывать в продукт и процессы.",
+          "category": "big_news",
+          "score": 3,
+          "source_name": "Techmeme (Politico)",
+          "source_url": "https://www.techmeme.com/261211/p36#a261211p36",
+          "candidate_urls": [
+            "https://www.techmeme.com/261211/p36#a261211p36"
+          ],
+          "n": 6,
+          "status": "offered"
+        },
+        {
+          "title": "Google обновила детектор SynthID: проверяет метки C2PA и запустила Verify AI API",
+          "what": "Детектор Google, который ищет водяные знаки SynthID в ИИ-картинках и видео, теперь также читает метаданные C2PA; вышел API для проверки.",
+          "why": "Если нужно помечать или проверять ИИ-контент в своём продукте, теперь есть готовый API от Google.",
+          "category": "lab_launch",
+          "score": 3,
+          "source_name": "Google Blog",
+          "source_url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+          "candidate_urls": [
+            "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+            "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
+          ],
+          "n": 7,
+          "status": "offered"
+        },
+        {
+          "title": "Flora запустила агента Ivy: вместо чата цифровая доска, связанная с Photoshop и Figma",
+          "what": "Агент Ivy работает на цифровой доске, а не в поле для промпта, и подключается к Photoshop и Figma.",
+          "why": "Видно, куда уходит интерфейс ИИ-инструментов для дизайнеров: от чатов к рабочему полотну внутри привычных программ.",
+          "category": "startup_launch",
+          "score": 3,
+          "source_name": "Wired",
+          "source_url": "https://www.wired.com/story/flora-ai-ivy-agent/",
+          "candidate_urls": [
+            "https://www.wired.com/story/flora-ai-ivy-agent/"
+          ],
+          "n": 8,
+          "status": "offered"
+        },
+        {
+          "title": "Anthropic обновила отчёт о рисках ИИ: поведение моделей и автоматизация исследований",
+          "what": "Два обновления к августовскому отчёту: про катастрофические риски, когда цели модели расходятся с целями людей, и про риски автоматизации самих ИИ-исследований.",
+          "why": "Это взгляд одного из главных игроков на риски, полезно знать, что именно они считают опасным для своих моделей.",
+          "category": "big_news",
+          "score": 3,
+          "source_name": "Anthropic",
+          "source_url": "https://www.anthropic.com/news/risk-report-updates",
+          "candidate_urls": [
+            "https://www.anthropic.com/news/risk-report-updates"
           ],
           "n": 9,
           "status": "offered"
