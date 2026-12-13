@@ -1,138 +1,5 @@
 {
   "digests": {
-    "12101043": {
-      "created_at": "2026-12-10T10:43:00Z",
-      "message_id": 260,
-      "topics": [
-        {
-          "title": "DeepSeek нацелилась на $250 млрд при IPO в Шанхае",
-          "what": "Китайский AI-стартап подаст документы на листинг к февралю 2027 года с оценкой в четверть триллиона долларов.",
-          "why": "Показывает, что AI стал центром внимания глобальных инвесторов; создаёт прямую конкуренцию OpenAI и Anthropic в оценках и капитализации.",
-          "category": "big_news",
-          "score": 5,
-          "source_name": "Reuters / Techmeme",
-          "source_url": "https://www.techmeme.com/261210/p9#a261210p9",
-          "candidate_urls": [
-            "https://www.techmeme.com/261210/p9#a261210p9"
-          ],
-          "n": 1,
-          "status": "offered"
-        },
-        {
-          "title": "Valkai привлекла $1.5 млрд для AI в разработке лекарств",
-          "what": "Стартап получил Series B от Sequoia, Index Ventures и a16z; оценка $1.5 млрд за два года работы.",
-          "why": "Инвесторы ставят крупные деньги на AI для критичных индустрий вроде фармы; сигнал, что это не мода, а реальный рынок.",
-          "category": "funding",
-          "score": 4,
-          "source_name": "TechCrunch",
-          "source_url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-          "candidate_urls": [
-            "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/"
-          ],
-          "n": 2,
-          "status": "offered"
-        },
-        {
-          "title": "Google запустила AI Ultra в кодовых помощниках разработчиков",
-          "what": "Новая версия Gemini появилась в IDE-плагинах Vercel, Replit, VSCode, Hermes Agent и других инструментах.",
-          "why": "Прямая конкуренция GitHub Copilot; Google теперь встраивает LLM прямо в рабочие инструменты, а не только в чаты.",
-          "category": "lab_launch",
-          "score": 4,
-          "source_name": "Google Blog",
-          "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-          "candidate_urls": [
-            "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
-          ],
-          "n": 3,
-          "status": "offered"
-        },
-        {
-          "title": "Black Forest Labs купила Mimic Robotics",
-          "what": "Компания, известная генеративными моделями для изображений, приобрела разработчика ПО для управления роботами.",
-          "why": "Генеративные модели переходят из экранов в реальный мир; европейский игрок пытается захватить долю в промышленной автоматизации и robotics.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "Wired",
-          "source_url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
-          "candidate_urls": [
-            "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/"
-          ],
-          "n": 4,
-          "status": "offered"
-        },
-        {
-          "title": "Nvidia раскрыла в 10-Q риски для бизнеса после инцидента с Jensen Huang",
-          "what": "В документе для инвесторов Nvidia предупредила о проблемах с экспортом в Китай, сложностях с облачными сервисами и политических рисках.",
-          "why": "Нестабильность в топ-компании; продуктовым командам и инвесторам нужно готовиться к альтернативам и диверсификации поставок чипов.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "TechCrunch / Wired",
-          "source_url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-          "candidate_urls": [
-            "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-            "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/"
-          ],
-          "n": 5,
-          "status": "offered"
-        },
-        {
-          "title": "QVAC выпустила TranscribePsy2 — речь, которая работает везде",
-          "what": "Многоязычная модель распознавания речи работает как на GPU, так и на мобильных телефонах без облака.",
-          "why": "Демократизация речевых моделей; интересно для продуктов, которые хотят добавить встроенное распознавание без зависимости от облачных API.",
-          "category": "lab_launch",
-          "score": 3,
-          "source_name": "Hugging Face",
-          "source_url": "https://huggingface.co/blog/qvac/transcribepsy2",
-          "candidate_urls": [
-            "https://huggingface.co/blog/qvac/transcribepsy2"
-          ],
-          "n": 6,
-          "status": "offered"
-        },
-        {
-          "title": "OpenAI добавила автоматические предупреждения в ChatGPT против насилия",
-          "what": "Система предупреждает пользователей при паттернах угроз и может паузировать аккаунт; тестирование показало 43% меньше проблемных запросов.",
-          "why": "Первый шаг в содержательной регуляции; важно для компаний, встраивающих LLM в свои продукты — нужны похожие механизмы безопасности.",
-          "category": "big_news",
-          "score": 3,
-          "source_name": "The Verge",
-          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-          "candidate_urls": [
-            "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations"
-          ],
-          "n": 7,
-          "status": "offered"
-        },
-        {
-          "title": "Amazon выпустила Bee Eclipse — устройство, которое слушало всех 4 дня подряд",
-          "what": "Розовый всегда включённый гаджет записывал разговоры пользователя и людей рядом; проблема обнаружилась при использовании.",
-          "why": "Острая дискуссия о приватности постоянно слушающих AI-девайсов; показывает, насколько сложно сделать «умное» устройство без паранойи и проблем.",
-          "category": "big_news",
-          "score": 3,
-          "source_name": "TechCrunch",
-          "source_url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
-          "candidate_urls": [
-            "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/"
-          ],
-          "n": 8,
-          "status": "offered"
-        },
-        {
-          "title": "Евросоюз готовит правило: HR-решения должны оставаться под контролем человека",
-          "what": "Комиссар ЕС по занятости заявила, что найм, увольнения и оценки нельзя полностью делегировать AI без надзора.",
-          "why": "Начало жёсткой регуляции AI в критичных сферах; европейские компании готовят себе ограничения, которые станут преимуществом для конкурентов.",
-          "category": "big_news",
-          "score": 3,
-          "source_name": "Financial Times / Techmeme",
-          "source_url": "https://www.techmeme.com/261210/p5#a261210p5",
-          "candidate_urls": [
-            "https://www.techmeme.com/261210/p5#a261210p5"
-          ],
-          "n": 9,
-          "status": "offered"
-        }
-      ]
-    },
     "12120017": {
       "created_at": "2026-12-12T00:17:51Z",
       "message_id": 261,
@@ -387,6 +254,110 @@
             "https://news.ycombinator.com/item?id=50855390"
           ],
           "n": 8,
+          "status": "offered"
+        }
+      ]
+    },
+    "12132242": {
+      "created_at": "2026-12-13T22:42:00Z",
+      "message_id": 263,
+      "topics": [
+        {
+          "title": "Google выпустила Nano Banana 3: правки картинок стали очень точными",
+          "what": "Google показала новую модель для картинок Nano Banana 3: она меняет свет, разделяет слои и правит текст на картинке.",
+          "why": "Подделать фото теперь проще, чем раньше, — и продуктам с картинками придётся думать о доверии пользователей.",
+          "category": "lab_launch",
+          "score": 4,
+          "source_name": "Wired AI",
+          "source_url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+          "candidate_urls": [
+            "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/"
+          ],
+          "n": 1,
+          "status": "offered"
+        },
+        {
+          "title": "Samsung может вложить ~$226 млн в чип-стартап Rebellions",
+          "what": "По данным источников, Samsung рассматривает инвестицию около 300 млрд вон и оценку Rebellions примерно в $3,8 млрд.",
+          "why": "Крупные корпорации всё активнее покупают доли в производителях ИИ-чипов: за железо для ИИ идёт борьба.",
+          "category": "funding",
+          "score": 4,
+          "source_name": "Techmeme",
+          "source_url": "https://www.techmeme.com/261213/p19#a261213p19",
+          "candidate_urls": [
+            "https://www.techmeme.com/261213/p19#a261213p19"
+          ],
+          "n": 2,
+          "status": "offered"
+        },
+        {
+          "title": "Переговоры США и Китая об ИИ перед G20 буксуют",
+          "what": "Переговоры по ИИ, запланированные на G20 в Майами, стопорятся: Пекин недоволен новыми правилами удалённого доступа к чипам, о которых его не предупредили.",
+          "why": "Правила доступа к мощным чипам могут поменять, где и на чём компании строят и запускают модели, — это риск для планов по инфраструктуре.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "Techmeme (Financial Times)",
+          "source_url": "https://www.techmeme.com/261213/p16#a261213p16",
+          "candidate_urls": [
+            "https://www.techmeme.com/261213/p16#a261213p16"
+          ],
+          "n": 3,
+          "status": "offered"
+        },
+        {
+          "title": "Скандал с перепродажей чипов Nvidia может быть «верхушкой айсберга»",
+          "what": "Нонпрофит C4ADS, помогавший NYT с расследованием про Megaspeed, говорит, что это лишь начало, и указывает на посредников, связанных с Foxconn.",
+          "why": "Если утечки чипов через посредников пойдут дальше, для всех, кто арендует вычисления, могут ввести новые ограничения.",
+          "category": "big_news",
+          "score": 3,
+          "source_name": "Techmeme (TechCrunch)",
+          "source_url": "https://www.techmeme.com/261213/p18#a261213p18",
+          "candidate_urls": [
+            "https://www.techmeme.com/261213/p18#a261213p18"
+          ],
+          "n": 4,
+          "status": "offered"
+        },
+        {
+          "title": "AI-агент взломал шифрование HDMI по ключам из 303 мониторов",
+          "what": "Агент на базе ИИ сумел взломать шифрование HDMI, используя ключи из 303 моделей мониторов.",
+          "why": "Видно, как ИИ-агенты ускоряют поиск уязвимостей: защита, которую считали надёжной, может сдаваться быстрее, чем ожидали.",
+          "category": "big_news",
+          "score": 3,
+          "source_name": "mlq.ai (через Hacker News)",
+          "source_url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+          "candidate_urls": [
+            "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/"
+          ],
+          "n": 5,
+          "status": "offered"
+        },
+        {
+          "title": "Китайские лидеры предупредили о риске «пузыря» в ИИ",
+          "what": "По данным Bloomberg, Си Цзиньпин и другие руководители Китая говорят о рисках пузыря: спад в США ударит по экспорту, а дата-центры простаивают.",
+          "why": "Если пузырь лопнет, вычисления подешевеют, но инвестиции в ИИ-продукты могут резко сократиться — стоит проверить план роста на таком сценарии.",
+          "category": "big_news",
+          "score": 3,
+          "source_name": "Techmeme (Bloomberg)",
+          "source_url": "https://www.techmeme.com/261213/p17#a261213p17",
+          "candidate_urls": [
+            "https://www.techmeme.com/261213/p17#a261213p17"
+          ],
+          "n": 6,
+          "status": "offered"
+        },
+        {
+          "title": "Акции кибербезопасности растут на страхе перед ИИ-атаками",
+          "what": "Индекс кибербезопасных акций Nasdaq вырос на 50% с начала года, а Palo Alto, CrowdStrike и Fortinet более чем удвоились.",
+          "why": "Рынок считает ИИ угрозой для безопасности: спрос на защиту растёт, и это окно возможностей для продуктов в этой сфере.",
+          "category": "big_news",
+          "score": 3,
+          "source_name": "Techmeme (Financial Times)",
+          "source_url": "https://www.techmeme.com/261213/p11#a261213p11",
+          "candidate_urls": [
+            "https://www.techmeme.com/261213/p11#a261213p11"
+          ],
+          "n": 7,
           "status": "offered"
         }
       ]

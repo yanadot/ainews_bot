@@ -1,54 +1,48 @@
 {
-  "run_at": "2026-12-12T22:58:48Z",
-  "candidates": 25,
+  "run_at": "2026-12-13T22:42:00Z",
+  "candidates": 17,
   "offered": [
     {
       "n": 1,
-      "title": "Character.AI собрал данные 190 млн пользователей, и 100+ млн могли быть младше 18",
+      "title": "Google выпустила Nano Banana 3: правки картинок стали очень точными",
       "score": 4,
-      "source_url": "https://www.techmeme.com/261212/p17#a261212p17"
+      "source_url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/"
     },
     {
       "n": 2,
-      "title": "Закон TRACE: новые правила для открытых весов моделей",
+      "title": "Samsung может вложить ~$226 млн в чип-стартап Rebellions",
       "score": 4,
-      "source_url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/"
+      "source_url": "https://www.techmeme.com/261213/p19#a261213p19"
     },
     {
       "n": 3,
-      "title": "OpenAI опубликовала препринт по гипотезе abc",
+      "title": "Переговоры США и Китая об ИИ перед G20 буксуют",
       "score": 4,
-      "source_url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"
+      "source_url": "https://www.techmeme.com/261213/p16#a261213p16"
     },
     {
       "n": 4,
-      "title": "Kaon поднял $265 млн на ИИ, который декодирует активность мозга",
-      "score": 4,
-      "source_url": "https://www.techmeme.com/261212/p12#a261212p12"
+      "title": "Скандал с перепродажей чипов Nvidia может быть «верхушкой айсберга»",
+      "score": 3,
+      "source_url": "https://www.techmeme.com/261213/p18#a261213p18"
     },
     {
       "n": 5,
-      "title": "Бывшие сотрудники OpenAI и Anthropic просят законодателей притормозить гонку",
+      "title": "AI-агент взломал шифрование HDMI по ключам из 303 мониторов",
       "score": 3,
-      "source_url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+      "source_url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/"
     },
     {
       "n": 6,
-      "title": "OpenAI раскрыла, сколько энергии тратит один запрос к ChatGPT",
+      "title": "Китайские лидеры предупредили о риске «пузыря» в ИИ",
       "score": 3,
-      "source_url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+      "source_url": "https://www.techmeme.com/261213/p17#a261213p17"
     },
     {
       "n": 7,
-      "title": "Chainalysis покупает Gen Labs примерно за $100 млн в акциях",
+      "title": "Акции кибербезопасности растут на страхе перед ИИ-атаками",
       "score": 3,
-      "source_url": "https://www.techmeme.com/261212/p8#a261212p8"
-    },
-    {
-      "n": 8,
-      "title": "Пользователь пишет, что Claude заподозрил снятие DRM и остановился",
-      "score": 3,
-      "source_url": "https://twitter.com/jcenters/status/2131159012800626885"
+      "source_url": "https://www.techmeme.com/261213/p11#a261213p11"
     }
   ]
 }

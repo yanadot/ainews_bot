@@ -1,60 +1,6 @@
 {
   "topics": [
     {
-      "topic": "DeepSeek нацелилась на $250 млрд при IPO в Шанхае",
-      "url": "https://www.techmeme.com/261210/p9#a261210p9",
-      "ts": "2026-12-10T10:43:00Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Valkai привлекла $1.5 млрд для AI в разработке лекарств",
-      "url": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
-      "ts": "2026-12-10T10:43:00Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Google запустила AI Ultra в кодовых помощниках разработчиков",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
-      "ts": "2026-12-10T10:43:00Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Black Forest Labs купила Mimic Robotics",
-      "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
-      "ts": "2026-12-10T10:43:00Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Nvidia раскрыла в 10-Q риски для бизнеса после инцидента с Jensen Huang",
-      "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-      "ts": "2026-12-10T10:43:00Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "QVAC выпустила TranscribePsy2 — речь, которая работает везде",
-      "url": "https://huggingface.co/blog/qvac/transcribepsy2",
-      "ts": "2026-12-10T10:43:00Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "OpenAI добавила автоматические предупреждения в ChatGPT против насилия",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-      "ts": "2026-12-10T10:43:00Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Amazon выпустила Bee Eclipse — устройство, которое слушало всех 4 дня подряд",
-      "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
-      "ts": "2026-12-10T10:43:00Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Евросоюз готовит правило: HR-решения должны оставаться под контролем человека",
-      "url": "https://www.techmeme.com/261210/p5#a261210p5",
-      "ts": "2026-12-10T10:43:00Z",
-      "kind": "offered"
-    },
-    {
       "topic": "OpenAI выпустила GPT-6.3 Astra: флагман, который понимает видео и звук напрямую",
       "url": "https://openai.com/index/introducing-gpt-6-3-astra",
       "ts": "2026-12-12T00:17:51Z",
@@ -154,6 +100,48 @@
       "topic": "Пользователь пишет, что Claude заподозрил снятие DRM и остановился",
       "url": "https://twitter.com/jcenters/status/2131159012800626885",
       "ts": "2026-12-12T22:58:48Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Google выпустила Nano Banana 3: правки картинок стали очень точными",
+      "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
+      "ts": "2026-12-13T22:42:00Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Samsung может вложить ~$226 млн в чип-стартап Rebellions",
+      "url": "https://www.techmeme.com/261213/p19#a261213p19",
+      "ts": "2026-12-13T22:42:00Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Переговоры США и Китая об ИИ перед G20 буксуют",
+      "url": "https://www.techmeme.com/261213/p16#a261213p16",
+      "ts": "2026-12-13T22:42:00Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Скандал с перепродажей чипов Nvidia может быть «верхушкой айсберга»",
+      "url": "https://www.techmeme.com/261213/p18#a261213p18",
+      "ts": "2026-12-13T22:42:00Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "AI-агент взломал шифрование HDMI по ключам из 303 мониторов",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "ts": "2026-12-13T22:42:00Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Китайские лидеры предупредили о риске «пузыря» в ИИ",
+      "url": "https://www.techmeme.com/261213/p17#a261213p17",
+      "ts": "2026-12-13T22:42:00Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Акции кибербезопасности растут на страхе перед ИИ-атаками",
+      "url": "https://www.techmeme.com/261213/p11#a261213p11",
+      "ts": "2026-12-13T22:42:00Z",
       "kind": "offered"
     }
   ]
