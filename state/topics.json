@@ -1,263 +1,5 @@
 {
   "digests": {
-    "12120017": {
-      "created_at": "2026-12-12T00:17:51Z",
-      "message_id": 261,
-      "topics": [
-        {
-          "title": "OpenAI выпустила GPT-6.3 Astra: флагман, который понимает видео и звук напрямую",
-          "what": "Новая флагманская модель OpenAI теперь воспринимает видео и аудио без промежуточного перевода в картинки и текст.",
-          "why": "Для продуктов, где нужен разбор видео и звонков, отпадает необходимость в обходных решениях.",
-          "category": "lab_launch",
-          "score": 5,
-          "source_name": "OpenAI",
-          "source_url": "https://openai.com/index/introducing-gpt-6-3-astra",
-          "candidate_urls": [
-            "https://openai.com/index/introducing-gpt-6-3-astra",
-            "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
-          ],
-          "n": 1,
-          "status": "offered"
-        },
-        {
-          "title": "Мэриленд объявил ЧП из-за кибератаки, которую губернатор назвал «AI-управляемой»",
-          "what": "Атака сбила систему пособий по безработице; по сообщениям, затронуты уже минимум 25 штатов.",
-          "why": "ИИ-атаки бьют по госсервисам, значит ждём больше требований к защите и отчётности для ИИ-продуктов.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "Techmeme (New York Times)",
-          "source_url": "https://www.techmeme.com/261211/p35#a261211p35",
-          "candidate_urls": [
-            "https://www.techmeme.com/261211/p35#a261211p35"
-          ],
-          "n": 2,
-          "status": "offered"
-        },
-        {
-          "title": "Утекли финансы OpenAI: в ноябре выручка отстала от плана почти по всем направлениям",
-          "what": "По данным WSJ, OpenAI не выполнила квартальные цели по выручке почти во всех сегментах, по бизнес-продукту отставание 42%.",
-          "why": "Руководство признаёт, что GPT-6.2 Astra приняли плохо и на новой модели ждут ускорения продаж; полезно видеть, как рынок реагирует на релизы.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "Techmeme (Wall Street Journal)",
-          "source_url": "https://www.techmeme.com/261211/p38#a261211p38",
-          "candidate_urls": [
-            "https://www.techmeme.com/261211/p38#a261211p38"
-          ],
-          "n": 3,
-          "status": "offered"
-        },
-        {
-          "title": "Nvidia перестанет продавать мощные ИИ-системы напрямую некоторым клиентам",
-          "what": "Хуанг сообщил Конгрессу, что Nvidia оставит за собой контроль над системами, которые поставляет в отдельные регионы, чтобы не допустить утечки чипов в Китай.",
-          "why": "Производитель переходит от продажи железа к контролю над его использованием, и это меняет бизнес-модель всей отрасли.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "TechCrunch",
-          "source_url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-          "candidate_urls": [
-            "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-            "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
-            "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/"
-          ],
-          "n": 4,
-          "status": "offered"
-        },
-        {
-          "title": "OpenAI, по слухам, метит на биржу в первой половине 2027 года",
-          "what": "По Business Insider, OpenAI говорит инвесторам из IPO-индустрии, что надеется выйти на биржу в H1 2027, и ориентируется на рыночную стоимость Anthropic, которая недавно дебютировала на бирже.",
-          "why": "Оценка Anthropic теперь служит ориентиром для OpenAI, а значит задаёт ожидания по ценам на весь ИИ-рынок.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "Techmeme (Business Insider)",
-          "source_url": "https://www.techmeme.com/261211/p33#a261211p33",
-          "candidate_urls": [
-            "https://www.techmeme.com/261211/p33#a261211p33"
-          ],
-          "n": 5,
-          "status": "offered"
-        },
-        {
-          "title": "Белый дом изучает план: техкомпании оплатят институт стандартов безопасности ИИ",
-          "what": "По Politico, план пока на рассмотрении: компании финансируют независимый институт, который задаст правила безопасности ИИ и будет проверять практику компаний.",
-          "why": "Если план пойдёт, появятся внешние проверки ИИ-компаний, которые придётся закладывать в продукт и процессы.",
-          "category": "big_news",
-          "score": 3,
-          "source_name": "Techmeme (Politico)",
-          "source_url": "https://www.techmeme.com/261211/p36#a261211p36",
-          "candidate_urls": [
-            "https://www.techmeme.com/261211/p36#a261211p36"
-          ],
-          "n": 6,
-          "status": "offered"
-        },
-        {
-          "title": "Google обновила детектор SynthID: проверяет метки C2PA и запустила Verify AI API",
-          "what": "Детектор Google, который ищет водяные знаки SynthID в ИИ-картинках и видео, теперь также читает метаданные C2PA; вышел API для проверки.",
-          "why": "Если нужно помечать или проверять ИИ-контент в своём продукте, теперь есть готовый API от Google.",
-          "category": "lab_launch",
-          "score": 3,
-          "source_name": "Google Blog",
-          "source_url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-          "candidate_urls": [
-            "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-            "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video"
-          ],
-          "n": 7,
-          "status": "offered"
-        },
-        {
-          "title": "Flora запустила агента Ivy: вместо чата цифровая доска, связанная с Photoshop и Figma",
-          "what": "Агент Ivy работает на цифровой доске, а не в поле для промпта, и подключается к Photoshop и Figma.",
-          "why": "Видно, куда уходит интерфейс ИИ-инструментов для дизайнеров: от чатов к рабочему полотну внутри привычных программ.",
-          "category": "startup_launch",
-          "score": 3,
-          "source_name": "Wired",
-          "source_url": "https://www.wired.com/story/flora-ai-ivy-agent/",
-          "candidate_urls": [
-            "https://www.wired.com/story/flora-ai-ivy-agent/"
-          ],
-          "n": 8,
-          "status": "offered"
-        },
-        {
-          "title": "Anthropic обновила отчёт о рисках ИИ: поведение моделей и автоматизация исследований",
-          "what": "Два обновления к августовскому отчёту: про катастрофические риски, когда цели модели расходятся с целями людей, и про риски автоматизации самих ИИ-исследований.",
-          "why": "Это взгляд одного из главных игроков на риски, полезно знать, что именно они считают опасным для своих моделей.",
-          "category": "big_news",
-          "score": 3,
-          "source_name": "Anthropic",
-          "source_url": "https://www.anthropic.com/news/risk-report-updates",
-          "candidate_urls": [
-            "https://www.anthropic.com/news/risk-report-updates"
-          ],
-          "n": 9,
-          "status": "offered"
-        }
-      ]
-    },
-    "12122258": {
-      "created_at": "2026-12-12T22:58:48Z",
-      "message_id": 262,
-      "topics": [
-        {
-          "title": "Character.AI собрал данные 190 млн пользователей, и 100+ млн могли быть младше 18",
-          "what": "Защитник приватности, которого назначил суд в деле о банкротстве Character.AI, выяснил, что компания собирала данные о 190 млн пользователей с 2021 года.",
-          "why": "Сигнал для продуктовых команд: данные несовершеннолетних под особым вниманием, и вопросы приватности быстро становятся юридическими.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "Techmeme (Reuters)",
-          "source_url": "https://www.techmeme.com/261212/p17#a261212p17",
-          "candidate_urls": [
-            "https://www.techmeme.com/261212/p17#a261212p17"
-          ],
-          "n": 1,
-          "status": "offered"
-        },
-        {
-          "title": "Закон TRACE: новые правила для открытых весов моделей",
-          "what": "Законопроект TRACE по-разному регулирует тех, кто выкладывает веса модели, и тех, кто их скачивает.",
-          "why": "Если закон примут, компании, которые строят продукты на открытых моделях, получат новые правила; тема на HN набрала более 2000 баллов.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "Latent Space",
-          "source_url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
-          "candidate_urls": [
-            "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
-            "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-            "https://news.ycombinator.com/item?id=50852005"
-          ],
-          "n": 2,
-          "status": "offered"
-        },
-        {
-          "title": "OpenAI опубликовала препринт по гипотезе abc",
-          "what": "OpenAI выложила на GitHub препринт по гипотезе abc, одной из известных задач теории чисел.",
-          "why": "Новость про ИИ в науке, а не про продукт: пример того, как лаборатории выходят за рамки чат-бота. Тема на HN собрала 400+ баллов.",
-          "category": "lab_launch",
-          "score": 4,
-          "source_name": "OpenAI (GitHub)",
-          "source_url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-          "candidate_urls": [
-            "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-            "https://news.ycombinator.com/item?id=50867875"
-          ],
-          "n": 3,
-          "status": "offered"
-        },
-        {
-          "title": "Kaon поднял $265 млн на ИИ, который декодирует активность мозга",
-          "what": "Стартап Kaon запустился с $265 млн от Andreessen Horowitz и UC Investments; он разрабатывает модели, которые читают работу мозга.",
-          "why": "Крупный раунд в нишевом направлении: инвесторы ставят на ИИ, который работает не только с текстом и кодом, а с сигналами тела.",
-          "category": "funding",
-          "score": 4,
-          "source_name": "Techmeme (Axios)",
-          "source_url": "https://www.techmeme.com/261212/p12#a261212p12",
-          "candidate_urls": [
-            "https://www.techmeme.com/261212/p12#a261212p12"
-          ],
-          "n": 4,
-          "status": "offered"
-        },
-        {
-          "title": "Бывшие сотрудники OpenAI и Anthropic просят законодателей притормозить гонку",
-          "what": "Бывшие сотрудники отделов безопасности OpenAI и Anthropic продвигают законы, которые замедлят разработку передовых моделей.",
-          "why": "Спор о регулировании выходит изнутри лабораторий, и это может повлиять на правила, которые затронут всех, кто разрабатывает ИИ.",
-          "category": "big_news",
-          "score": 3,
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-          "candidate_urls": [
-            "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
-          ],
-          "n": 5,
-          "status": "offered"
-        },
-        {
-          "title": "OpenAI раскрыла, сколько энергии тратит один запрос к ChatGPT",
-          "what": "В новом техотчёте OpenAI указала, что один запрос к ChatGPT в медиане тратит 0,33 Вт·ч энергии.",
-          "why": "Цифра пригодится в разговорах об экологичности ИИ-функций, но, как пишет The Verge, без данных о нагрузке на дата-центры картина неполная.",
-          "category": "big_news",
-          "score": 3,
-          "source_name": "The Verge AI",
-          "source_url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-          "candidate_urls": [
-            "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
-          ],
-          "n": 6,
-          "status": "offered"
-        },
-        {
-          "title": "Chainalysis покупает Gen Labs примерно за $100 млн в акциях",
-          "what": "По данным источников, Chainalysis приобретает израильский стартап Gen Labs, который делает блокчейн-платежи для AI-агентов.",
-          "why": "Сигнал: платежи для AI-агентов становятся отдельным рынком, и крупные игры инфраструктуры их уже покупают.",
-          "category": "funding",
-          "score": 3,
-          "source_name": "Techmeme (CTech)",
-          "source_url": "https://www.techmeme.com/261212/p8#a261212p8",
-          "candidate_urls": [
-            "https://www.techmeme.com/261212/p8#a261212p8"
-          ],
-          "n": 7,
-          "status": "offered"
-        },
-        {
-          "title": "Пользователь пишет, что Claude заподозрил снятие DRM и остановился",
-          "what": "По словам автора поста в X, Claude отказался помогать с купленными им книгами Kindle и сам себя остановил; тема на HN набрала 500+ баллов.",
-          "why": "Пример того, как автоматические защитные фильтры могут ошибочно блокировать законные задачи пользователей, а это риск для любого продукта с ИИ.",
-          "category": "big_news",
-          "score": 3,
-          "source_name": "X (пост автора)",
-          "source_url": "https://twitter.com/jcenters/status/2131159012800626885",
-          "candidate_urls": [
-            "https://twitter.com/jcenters/status/2131159012800626885",
-            "https://news.ycombinator.com/item?id=50855390"
-          ],
-          "n": 8,
-          "status": "offered"
-        }
-      ]
-    },
     "12132242": {
       "created_at": "2026-12-13T22:42:00Z",
       "message_id": 263,
@@ -358,6 +100,142 @@
             "https://www.techmeme.com/261213/p11#a261213p11"
           ],
           "n": 7,
+          "status": "offered"
+        }
+      ]
+    },
+    "12160251": {
+      "created_at": "2026-12-16T02:51:49Z",
+      "message_id": 264,
+      "topics": [
+        {
+          "title": "Google запустила бесплатного агента Gemini с постоянной лентой чата",
+          "what": "Gemini Agent бесплатный, работает в одной непрерывной переписке и сам напоминает о себе, не дожидаясь вопроса.",
+          "why": "Это ответ на агента Meta Muse: конкуренция идёт уже не за чат-бота, а за помощника, который начинает работу сам.",
+          "category": "lab_launch",
+          "score": 5,
+          "source_name": "Google Gemini",
+          "source_url": "https://gemini.google/overview/agent/",
+          "candidate_urls": [
+            "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/",
+            "https://news.ycombinator.com/item?id=50893169"
+          ],
+          "n": 1,
+          "status": "offered"
+        },
+        {
+          "title": "OpenAI выпустила Skydive: ChatGPT видит экран Mac и управляет им",
+          "what": "Skydive позволяет ChatGPT видеть ваш Mac в реальном времени и выполнять действия по текстовой или голосовой команде.",
+          "why": "Ещё один шаг к ассистентам, которые работают на компьютере вместо человека; Google на этой неделе сделала похожую функцию в Gemini для Mac бесплатной.",
+          "category": "lab_launch",
+          "score": 4,
+          "source_name": "OpenAI",
+          "source_url": "https://openai.com/index/meet-skydive",
+          "candidate_urls": [
+            "https://openai.com/index/meet-skydive",
+            "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free"
+          ],
+          "n": 2,
+          "status": "offered"
+        },
+        {
+          "title": "DeepSeek выложила V4.1 Flash: модель понимает картинки и текст",
+          "what": "Новая модель DeepSeek V4.1 Flash на 763 млрд параметров опубликована на Hugging Face и работает с картинками и текстом.",
+          "why": "Крупная модель в открытом доступе, которую можно развернуть у себя; интересна командам, которые считают расходы на свои ИИ-сервисы.",
+          "category": "lab_launch",
+          "score": 4,
+          "source_name": "DeepSeek",
+          "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "candidate_urls": [
+            "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+            "https://api-docs.deepseek.com/news/news261214/"
+          ],
+          "n": 3,
+          "status": "offered"
+        },
+        {
+          "title": "Anthropic предложила семь принципов законов о независимых проверяющих в ИИ-компаниях",
+          "what": "Anthropic описала, как могли бы выглядеть законы, по которым независимые эксперты работают внутри разработчиков ИИ: доступ, независимость, публичные отчёты.",
+          "why": "Это предложения для регуляторов, а не закон; но они показывают, куда движется разговор о контроле над мощными моделями.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "Anthropic",
+          "source_url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+          "candidate_urls": [
+            "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+            "https://www.techmeme.com/261215/p44#a261215p44"
+          ],
+          "n": 4,
+          "status": "offered"
+        },
+        {
+          "title": "В США обсуждают проект SAFE AI Act: разработчиков сделают ответственными за вред",
+          "what": "В черновике разработчики мощных моделей отвечали бы за предсказуемый вред, а госорган мог бы запретить публикацию открытых моделей из-за рисков.",
+          "why": "Если закон примут, выкладывать открытые модели станет сложнее; это прямой риск для стартапов, которые строят продукты на открытых моделях.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "Tom's Hardware (через Techmeme)",
+          "source_url": "https://www.techmeme.com/261215/p46#a261215p46",
+          "candidate_urls": [
+            "https://www.techmeme.com/261215/p46#a261215p46"
+          ],
+          "n": 5,
+          "status": "offered"
+        },
+        {
+          "title": "Nvidia приостановила поставки части ИИ-чипов в Китай",
+          "what": "По сообщениям, Nvidia останавливает отгрузку нескольких ИИ-чипов в Китай, хотя по действующим правилам США их разрешено продавать.",
+          "why": "Это новый виток истории с перепродажей чипов; для рынка это сигнал, что доступ к вычислениям может стать дефицитнее и дороже.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+          "candidate_urls": [
+            "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+          ],
+          "n": 6,
+          "status": "offered"
+        },
+        {
+          "title": "Goodfire, аудитор безопасности OpenAI, привлекла $200 млн при оценке $2,1 млрд",
+          "what": "Стартап Goodfire, которого OpenAI наняла для проверки своих моделей, привлёк $200 млн при оценке $2,1 млрд.",
+          "why": "Проверка и контроль ИИ становятся отдельным рынком с большими деньгами; для продуктовых команд это сигнал, что безопасность можно покупать как услугу.",
+          "category": "funding",
+          "score": 4,
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+          "candidate_urls": [
+            "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
+          ],
+          "n": 7,
+          "status": "offered"
+        },
+        {
+          "title": "New York Times заключила лицензионную сделку с Google на использование статей для ИИ",
+          "what": "Google получила право обучать свои модели на статьях NYT и показывать их пересказы и цитаты в ИИ-продуктах; договор многолетний.",
+          "why": "Медиа начинают продавать доступ к контенту, а не только судиться; такие сделки могут стать образцом для всех, кто строит ответы на базе новостей.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "The Verge",
+          "source_url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+          "candidate_urls": [
+            "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
+          ],
+          "n": 8,
+          "status": "offered"
+        },
+        {
+          "title": "Исследование Anthropic: ИИ добавил к росту производительности США 0,3–1 п.п. в год",
+          "what": "По оценке Anthropic, с 2025 года ИИ добавляет экономике США 0,3–1 процентного пункта к годовому росту производительности, но заметно не влияет на безработицу и зарплаты.",
+          "why": "Цифры скромнее громких обещаний; полезно тем, кто обещает клиентам и инвесторам быстрый эффект от ИИ.",
+          "category": "big_news",
+          "score": 3,
+          "source_name": "Anthropic (через Techmeme)",
+          "source_url": "https://www.techmeme.com/261215/p52#a261215p52",
+          "candidate_urls": [
+            "https://www.techmeme.com/261215/p52#a261215p52"
+          ],
+          "n": 9,
           "status": "offered"
         }
       ]

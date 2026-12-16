@@ -1,108 +1,6 @@
 {
   "topics": [
     {
-      "topic": "OpenAI выпустила GPT-6.3 Astra: флагман, который понимает видео и звук напрямую",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-      "ts": "2026-12-12T00:17:51Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Мэриленд объявил ЧП из-за кибератаки, которую губернатор назвал «AI-управляемой»",
-      "url": "https://www.techmeme.com/261211/p35#a261211p35",
-      "ts": "2026-12-12T00:17:51Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Утекли финансы OpenAI: в ноябре выручка отстала от плана почти по всем направлениям",
-      "url": "https://www.techmeme.com/261211/p38#a261211p38",
-      "ts": "2026-12-12T00:17:51Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Nvidia перестанет продавать мощные ИИ-системы напрямую некоторым клиентам",
-      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
-      "ts": "2026-12-12T00:17:51Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "OpenAI, по слухам, метит на биржу в первой половине 2027 года",
-      "url": "https://www.techmeme.com/261211/p33#a261211p33",
-      "ts": "2026-12-12T00:17:51Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Белый дом изучает план: техкомпании оплатят институт стандартов безопасности ИИ",
-      "url": "https://www.techmeme.com/261211/p36#a261211p36",
-      "ts": "2026-12-12T00:17:51Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Google обновила детектор SynthID: проверяет метки C2PA и запустила Verify AI API",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-      "ts": "2026-12-12T00:17:51Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Flora запустила агента Ivy: вместо чата цифровая доска, связанная с Photoshop и Figma",
-      "url": "https://www.wired.com/story/flora-ai-ivy-agent/",
-      "ts": "2026-12-12T00:17:51Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Anthropic обновила отчёт о рисках ИИ: поведение моделей и автоматизация исследований",
-      "url": "https://www.anthropic.com/news/risk-report-updates",
-      "ts": "2026-12-12T00:17:51Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Character.AI собрал данные 190 млн пользователей, и 100+ млн могли быть младше 18",
-      "url": "https://www.techmeme.com/261212/p17#a261212p17",
-      "ts": "2026-12-12T22:58:48Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Закон TRACE: новые правила для открытых весов моделей",
-      "url": "https://latent.space/p/ainews-template-substack-style-02ee96225573512b/",
-      "ts": "2026-12-12T22:58:48Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "OpenAI опубликовала препринт по гипотезе abc",
-      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-      "ts": "2026-12-12T22:58:48Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Kaon поднял $265 млн на ИИ, который декодирует активность мозга",
-      "url": "https://www.techmeme.com/261212/p12#a261212p12",
-      "ts": "2026-12-12T22:58:48Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Бывшие сотрудники OpenAI и Anthropic просят законодателей притормозить гонку",
-      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "ts": "2026-12-12T22:58:48Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "OpenAI раскрыла, сколько энергии тратит один запрос к ChatGPT",
-      "url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
-      "ts": "2026-12-12T22:58:48Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Chainalysis покупает Gen Labs примерно за $100 млн в акциях",
-      "url": "https://www.techmeme.com/261212/p8#a261212p8",
-      "ts": "2026-12-12T22:58:48Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Пользователь пишет, что Claude заподозрил снятие DRM и остановился",
-      "url": "https://twitter.com/jcenters/status/2131159012800626885",
-      "ts": "2026-12-12T22:58:48Z",
-      "kind": "offered"
-    },
-    {
       "topic": "Google выпустила Nano Banana 3: правки картинок стали очень точными",
       "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
       "ts": "2026-12-13T22:42:00Z",
@@ -142,6 +40,60 @@
       "topic": "Акции кибербезопасности растут на страхе перед ИИ-атаками",
       "url": "https://www.techmeme.com/261213/p11#a261213p11",
       "ts": "2026-12-13T22:42:00Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Google запустила бесплатного агента Gemini с постоянной лентой чата",
+      "url": "https://gemini.google/overview/agent/",
+      "ts": "2026-12-16T02:51:49Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "OpenAI выпустила Skydive: ChatGPT видит экран Mac и управляет им",
+      "url": "https://openai.com/index/meet-skydive",
+      "ts": "2026-12-16T02:51:49Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "DeepSeek выложила V4.1 Flash: модель понимает картинки и текст",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "ts": "2026-12-16T02:51:49Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Anthropic предложила семь принципов законов о независимых проверяющих в ИИ-компаниях",
+      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
+      "ts": "2026-12-16T02:51:49Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "В США обсуждают проект SAFE AI Act: разработчиков сделают ответственными за вред",
+      "url": "https://www.techmeme.com/261215/p46#a261215p46",
+      "ts": "2026-12-16T02:51:49Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Nvidia приостановила поставки части ИИ-чипов в Китай",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+      "ts": "2026-12-16T02:51:49Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Goodfire, аудитор безопасности OpenAI, привлекла $200 млн при оценке $2,1 млрд",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "ts": "2026-12-16T02:51:49Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "New York Times заключила лицензионную сделку с Google на использование статей для ИИ",
+      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
+      "ts": "2026-12-16T02:51:49Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Исследование Anthropic: ИИ добавил к росту производительности США 0,3–1 п.п. в год",
+      "url": "https://www.techmeme.com/261215/p52#a261215p52",
+      "ts": "2026-12-16T02:51:49Z",
       "kind": "offered"
     }
   ]
