@@ -1,60 +1,54 @@
 {
-  "run_at": "2026-12-16T02:51:49Z",
-  "candidates": 60,
+  "run_at": "2026-12-16T17:51:14Z",
+  "candidates": 36,
   "offered": [
     {
       "n": 1,
-      "title": "Google запустила бесплатного агента Gemini с постоянной лентой чата",
-      "score": 5,
-      "source_url": "https://gemini.google/overview/agent/"
+      "title": "Anthropic и Arm делают стандарт, чтобы ИИ-агенты управляли физическими устройствами",
+      "score": 4,
+      "source_url": "https://www.anthropic.com/news/model-hardware-standard-arm"
     },
     {
       "n": 2,
-      "title": "OpenAI выпустила Skydive: ChatGPT видит экран Mac и управляет им",
+      "title": "Google заплатит $1 млрд и даст школам отключить ИИ в поиске",
       "score": 4,
-      "source_url": "https://openai.com/index/meet-skydive"
+      "source_url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
     },
     {
       "n": 3,
-      "title": "DeepSeek выложила V4.1 Flash: модель понимает картинки и текст",
+      "title": "Четыре штата подали в суд на ИИ-гигантов, чтобы остановить опасную разработку",
       "score": 4,
-      "source_url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity"
     },
     {
       "n": 4,
-      "title": "Anthropic предложила семь принципов законов о независимых проверяющих в ИИ-компаниях",
+      "title": "OpenAI может обнародовать заявку на выход на биржу уже в конце февраля",
       "score": 4,
-      "source_url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
+      "source_url": "https://www.techmeme.com/261216/p56#a261216p56"
     },
     {
       "n": 5,
-      "title": "В США обсуждают проект SAFE AI Act: разработчиков сделают ответственными за вред",
+      "title": "Anthropic ведёт переговоры о займе $17 млрд на покупку чипов Nvidia",
       "score": 4,
-      "source_url": "https://www.techmeme.com/261215/p46#a261215p46"
+      "source_url": "https://www.techmeme.com/261216/p53#a261216p53"
     },
     {
       "n": 6,
-      "title": "Nvidia приостановила поставки части ИИ-чипов в Китай",
+      "title": "Adobe даст отключить генеративный ИИ в Photoshop и Lightroom",
       "score": 4,
-      "source_url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
+      "source_url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"
     },
     {
       "n": 7,
-      "title": "Goodfire, аудитор безопасности OpenAI, привлекла $200 млн при оценке $2,1 млрд",
+      "title": "Physical Intelligence выпустила π1, базовую модель для роботов",
       "score": 4,
-      "source_url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/"
+      "source_url": "https://www.techmeme.com/261216/p57#a261216p57"
     },
     {
       "n": 8,
-      "title": "New York Times заключила лицензионную сделку с Google на использование статей для ИИ",
+      "title": "Британский регулятор обязал WhatsApp пускать других ИИ-агентов",
       "score": 4,
-      "source_url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal"
-    },
-    {
-      "n": 9,
-      "title": "Исследование Anthropic: ИИ добавил к росту производительности США 0,3–1 п.п. в год",
-      "score": 3,
-      "source_url": "https://www.techmeme.com/261215/p52#a261215p52"
+      "source_url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
     }
   ]
 }
