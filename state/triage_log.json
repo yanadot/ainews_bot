@@ -1,54 +1,54 @@
 {
-  "run_at": "2026-12-17T14:02:31Z",
-  "candidates": 28,
+  "run_at": "2026-12-17T18:55:18Z",
+  "candidates": 34,
   "offered": [
     {
       "n": 1,
-      "title": "Google выпустила Titanium, первую модель специально для кибербезопасности",
+      "title": "Mistral выпустила две компактные открытые модели, которые спорят с китайскими",
       "score": 4,
-      "source_url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+      "source_url": "https://mistral.ai/news/mistral-5/"
     },
     {
       "n": 2,
-      "title": "Cyera подняла $1 млрд при оценке $20 млрд",
+      "title": "Anthropic открыла каталог биоидей, найденных Claude, и дала $100 млн на исследования",
       "score": 4,
-      "source_url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
+      "source_url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/"
     },
     {
       "n": 3,
-      "title": "Meta научила Muse создавать картинки и видео",
+      "title": "Pocket продала 600 тысяч устройств для заметок и готовит агента для работы",
       "score": 4,
-      "source_url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
+      "source_url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/"
     },
     {
       "n": 4,
-      "title": "Бывшие исследователи: OpenAI и Anthropic ослабили стандарты безопасности",
+      "title": "Lovable научил создавать нативные приложения для iOS и Android без кода",
       "score": 4,
-      "source_url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+      "source_url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/"
     },
     {
       "n": 5,
-      "title": "Около 100 чипов Nvidia украли с завода Foxconn и вывезли в Китай",
+      "title": "Минторг США на слушаниях по чипам Nvidia: кто и когда знал о поставках в Китай",
       "score": 4,
-      "source_url": "https://www.techmeme.com/261217/p25#a261217p25"
+      "source_url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/"
     },
     {
       "n": 6,
-      "title": "Cohere выпустила North Code, ИИ-платформу для кода в компаниях",
+      "title": "Ellipsis Health собрала $70 млн на голосового ИИ-агента для пациентов",
       "score": 3,
-      "source_url": "https://cohere.com/blog/introducing-north-code"
+      "source_url": "https://techmeme.com/261217/p43"
     },
     {
       "n": 7,
-      "title": "Кто отвечает, если ИИ-агент потратит ваши деньги? Пока никто",
+      "title": "Crux привлекла $100 млн на ИИ-агентов для финансовых расчётов в энергетике",
       "score": 3,
-      "source_url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law"
+      "source_url": "https://techmeme.com/261217/p36"
     },
     {
       "n": 8,
-      "title": "В США 16+ человек ошибочно арестовали из-за распознавания лиц на ИИ",
+      "title": "Claude получил голосовые функции: диктовка в любых программах и задачи голосом",
       "score": 3,
-      "source_url": "https://www.techmeme.com/261217/p30#a261217p30"
+      "source_url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/"
     }
   ]
 }

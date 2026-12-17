@@ -149,6 +149,54 @@
       "url": "https://www.techmeme.com/261217/p30#a261217p30",
       "ts": "2026-12-17T14:02:31Z",
       "kind": "offered"
+    },
+    {
+      "topic": "Mistral выпустила две компактные открытые модели, которые спорят с китайскими",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "ts": "2026-12-17T18:55:18Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Anthropic открыла каталог биоидей, найденных Claude, и дала $100 млн на исследования",
+      "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "ts": "2026-12-17T18:55:18Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Pocket продала 600 тысяч устройств для заметок и готовит агента для работы",
+      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+      "ts": "2026-12-17T18:55:18Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Lovable научил создавать нативные приложения для iOS и Android без кода",
+      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "ts": "2026-12-17T18:55:18Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Минторг США на слушаниях по чипам Nvidia: кто и когда знал о поставках в Китай",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+      "ts": "2026-12-17T18:55:18Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Ellipsis Health собрала $70 млн на голосового ИИ-агента для пациентов",
+      "url": "https://techmeme.com/261217/p43",
+      "ts": "2026-12-17T18:55:18Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Crux привлекла $100 млн на ИИ-агентов для финансовых расчётов в энергетике",
+      "url": "https://techmeme.com/261217/p36",
+      "ts": "2026-12-17T18:55:18Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Claude получил голосовые функции: диктовка в любых программах и задачи голосом",
+      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "ts": "2026-12-17T18:55:18Z",
+      "kind": "offered"
     }
   ]
 }

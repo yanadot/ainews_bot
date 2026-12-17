@@ -378,6 +378,132 @@
           "status": "offered"
         }
       ]
+    },
+    "12171855": {
+      "created_at": "2026-12-17T18:55:18Z",
+      "message_id": 267,
+      "topics": [
+        {
+          "title": "Mistral выпустила две компактные открытые модели, которые спорят с китайскими",
+          "what": "Mistral 5 Nano и Flash — две небольшие модели с открытыми весами, выпущенные французской лабораторией.",
+          "why": "Дешёвые открытые модели дают продуктовым командам альтернативу китайским моделям и снижают зависимость от одного поставщика.",
+          "category": "lab_launch",
+          "score": 4,
+          "source_name": "Mistral",
+          "source_url": "https://mistral.ai/news/mistral-5/",
+          "candidate_urls": [
+            "https://mistral.ai/news/mistral-5/",
+            "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+            "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/"
+          ],
+          "n": 1,
+          "status": "offered"
+        },
+        {
+          "title": "Anthropic открыла каталог биоидей, найденных Claude, и дала $100 млн на исследования",
+          "what": "Claude Conjectures: открытый каталог сотен биологических гипотез, которые нашли ИИ-агенты Claude, и гранты до $100 млн учёным.",
+          "why": "Лаборатории выходят из чат-ботов в науку и сами задают направление работы учёных, что уже вызывает споры.",
+          "category": "lab_launch",
+          "score": 4,
+          "source_name": "Wired AI",
+          "source_url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+          "candidate_urls": [
+            "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+            "https://techmeme.com/261217/p45"
+          ],
+          "n": 2,
+          "status": "offered"
+        },
+        {
+          "title": "Pocket продала 600 тысяч устройств для заметок и готовит агента для работы",
+          "what": "Pocket заявила о 600 тысячах проданных ИИ-устройств для заметок и годовой выручке $200 млн, которая выросла с $100 млн в начале года.",
+          "why": "Железо с ИИ может приносить серьёзные деньги, но рынок быстро заполняют Nothing и Amazon, так что конкуренция растёт.",
+          "category": "startup_launch",
+          "score": 4,
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+          "candidate_urls": [
+            "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+            "https://techmeme.com/261217/p48"
+          ],
+          "n": 3,
+          "status": "offered"
+        },
+        {
+          "title": "Lovable научил создавать нативные приложения для iOS и Android без кода",
+          "what": "Сервис для сборки приложений через ИИ теперь делает нативные мобильные приложения и помогает отправить их в App Store и Google Play.",
+          "why": "Порог входа в мобильную разработку падает: прототип можно выпустить в магазины без отдельной команды программистов.",
+          "category": "startup_launch",
+          "score": 4,
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+          "candidate_urls": [
+            "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/"
+          ],
+          "n": 4,
+          "status": "offered"
+        },
+        {
+          "title": "Минторг США на слушаниях по чипам Nvidia: кто и когда знал о поставках в Китай",
+          "what": "Министр торговли Лютник давал показания в Сенате; совет директоров Nvidia обяжут публично выступить в следующем году.",
+          "why": "Контроль за экспортом чипов становится предметом политики, и компаниям, которые работают с железом и Китаем, стоит ждать новых ограничений.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+          "candidate_urls": [
+            "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+            "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+            "https://techmeme.com/261217/p40",
+            "https://techmeme.com/261217/p42"
+          ],
+          "n": 5,
+          "status": "offered"
+        },
+        {
+          "title": "Ellipsis Health собрала $70 млн на голосового ИИ-агента для пациентов",
+          "what": "Агент Sage проверяет самочувствие пациентов между визитами к врачу; Series B ведут CVS Health Ventures и Salesforce.",
+          "why": "Голосовые агенты выходят в медицину, а крупные корпорации заходят в такие раунды вместе с платформами, это сигнал для B2B-продуктов в здоровье.",
+          "category": "funding",
+          "score": 3,
+          "source_name": "Axios (через Techmeme)",
+          "source_url": "https://techmeme.com/261217/p43",
+          "candidate_urls": [
+            "https://techmeme.com/261217/p43"
+          ],
+          "n": 6,
+          "status": "offered"
+        },
+        {
+          "title": "Crux привлекла $100 млн на ИИ-агентов для финансовых расчётов в энергетике",
+          "what": "Платформа финансирования энергетических проектов поднимает Series C на $100 млн; компания заявляет, что её агенты точнее frontier-моделей в финмоделях.",
+          "why": "Узкие отраслевые ИИ-сервисы с экспертизой получают крупные раунды, и ниша вроде энергетики оказывается большим рынком.",
+          "category": "funding",
+          "score": 3,
+          "source_name": "TechCrunch (через Techmeme)",
+          "source_url": "https://techmeme.com/261217/p36",
+          "candidate_urls": [
+            "https://techmeme.com/261217/p36"
+          ],
+          "n": 7,
+          "status": "offered"
+        },
+        {
+          "title": "Claude получил голосовые функции: диктовка в любых программах и задачи голосом",
+          "what": "В приложении Claude появилась бета: диктовка прямо в других программах и сайтах, запуск задач и письма голосом, а также живой перевод разговора.",
+          "why": "Голос становится обычным способом работать с ИИ, и сервисы диктовки получают прямого конкурента внутри привычного ПО.",
+          "category": "lab_launch",
+          "score": 3,
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+          "candidate_urls": [
+            "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+            "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation"
+          ],
+          "n": 8,
+          "status": "offered"
+        }
+      ]
     }
   }
 }
