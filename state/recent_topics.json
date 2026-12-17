@@ -1,48 +1,6 @@
 {
   "topics": [
     {
-      "topic": "Google выпустила Nano Banana 3: правки картинок стали очень точными",
-      "url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
-      "ts": "2026-12-13T22:42:00Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Samsung может вложить ~$226 млн в чип-стартап Rebellions",
-      "url": "https://www.techmeme.com/261213/p19#a261213p19",
-      "ts": "2026-12-13T22:42:00Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Переговоры США и Китая об ИИ перед G20 буксуют",
-      "url": "https://www.techmeme.com/261213/p16#a261213p16",
-      "ts": "2026-12-13T22:42:00Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Скандал с перепродажей чипов Nvidia может быть «верхушкой айсберга»",
-      "url": "https://www.techmeme.com/261213/p18#a261213p18",
-      "ts": "2026-12-13T22:42:00Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "AI-агент взломал шифрование HDMI по ключам из 303 мониторов",
-      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-      "ts": "2026-12-13T22:42:00Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Китайские лидеры предупредили о риске «пузыря» в ИИ",
-      "url": "https://www.techmeme.com/261213/p17#a261213p17",
-      "ts": "2026-12-13T22:42:00Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Акции кибербезопасности растут на страхе перед ИИ-атаками",
-      "url": "https://www.techmeme.com/261213/p11#a261213p11",
-      "ts": "2026-12-13T22:42:00Z",
-      "kind": "offered"
-    },
-    {
       "topic": "Google запустила бесплатного агента Gemini с постоянной лентой чата",
       "url": "https://gemini.google/overview/agent/",
       "ts": "2026-12-16T02:51:49Z",
@@ -142,6 +100,54 @@
       "topic": "Британский регулятор обязал WhatsApp пускать других ИИ-агентов",
       "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
       "ts": "2026-12-16T17:51:14Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Google выпустила Titanium, первую модель специально для кибербезопасности",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "ts": "2026-12-17T14:02:31Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Cyera подняла $1 млрд при оценке $20 млрд",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "ts": "2026-12-17T14:02:31Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Meta научила Muse создавать картинки и видео",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "ts": "2026-12-17T14:02:31Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Бывшие исследователи: OpenAI и Anthropic ослабили стандарты безопасности",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "ts": "2026-12-17T14:02:31Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Около 100 чипов Nvidia украли с завода Foxconn и вывезли в Китай",
+      "url": "https://www.techmeme.com/261217/p25#a261217p25",
+      "ts": "2026-12-17T14:02:31Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Cohere выпустила North Code, ИИ-платформу для кода в компаниях",
+      "url": "https://cohere.com/blog/introducing-north-code",
+      "ts": "2026-12-17T14:02:31Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Кто отвечает, если ИИ-агент потратит ваши деньги? Пока никто",
+      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "ts": "2026-12-17T14:02:31Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "В США 16+ человек ошибочно арестовали из-за распознавания лиц на ИИ",
+      "url": "https://www.techmeme.com/261217/p30#a261217p30",
+      "ts": "2026-12-17T14:02:31Z",
       "kind": "offered"
     }
   ]

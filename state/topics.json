@@ -1,109 +1,5 @@
 {
   "digests": {
-    "12132242": {
-      "created_at": "2026-12-13T22:42:00Z",
-      "message_id": 263,
-      "topics": [
-        {
-          "title": "Google выпустила Nano Banana 3: правки картинок стали очень точными",
-          "what": "Google показала новую модель для картинок Nano Banana 3: она меняет свет, разделяет слои и правит текст на картинке.",
-          "why": "Подделать фото теперь проще, чем раньше, — и продуктам с картинками придётся думать о доверии пользователей.",
-          "category": "lab_launch",
-          "score": 4,
-          "source_name": "Wired AI",
-          "source_url": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
-          "candidate_urls": [
-            "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/"
-          ],
-          "n": 1,
-          "status": "offered"
-        },
-        {
-          "title": "Samsung может вложить ~$226 млн в чип-стартап Rebellions",
-          "what": "По данным источников, Samsung рассматривает инвестицию около 300 млрд вон и оценку Rebellions примерно в $3,8 млрд.",
-          "why": "Крупные корпорации всё активнее покупают доли в производителях ИИ-чипов: за железо для ИИ идёт борьба.",
-          "category": "funding",
-          "score": 4,
-          "source_name": "Techmeme",
-          "source_url": "https://www.techmeme.com/261213/p19#a261213p19",
-          "candidate_urls": [
-            "https://www.techmeme.com/261213/p19#a261213p19"
-          ],
-          "n": 2,
-          "status": "offered"
-        },
-        {
-          "title": "Переговоры США и Китая об ИИ перед G20 буксуют",
-          "what": "Переговоры по ИИ, запланированные на G20 в Майами, стопорятся: Пекин недоволен новыми правилами удалённого доступа к чипам, о которых его не предупредили.",
-          "why": "Правила доступа к мощным чипам могут поменять, где и на чём компании строят и запускают модели, — это риск для планов по инфраструктуре.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "Techmeme (Financial Times)",
-          "source_url": "https://www.techmeme.com/261213/p16#a261213p16",
-          "candidate_urls": [
-            "https://www.techmeme.com/261213/p16#a261213p16"
-          ],
-          "n": 3,
-          "status": "offered"
-        },
-        {
-          "title": "Скандал с перепродажей чипов Nvidia может быть «верхушкой айсберга»",
-          "what": "Нонпрофит C4ADS, помогавший NYT с расследованием про Megaspeed, говорит, что это лишь начало, и указывает на посредников, связанных с Foxconn.",
-          "why": "Если утечки чипов через посредников пойдут дальше, для всех, кто арендует вычисления, могут ввести новые ограничения.",
-          "category": "big_news",
-          "score": 3,
-          "source_name": "Techmeme (TechCrunch)",
-          "source_url": "https://www.techmeme.com/261213/p18#a261213p18",
-          "candidate_urls": [
-            "https://www.techmeme.com/261213/p18#a261213p18"
-          ],
-          "n": 4,
-          "status": "offered"
-        },
-        {
-          "title": "AI-агент взломал шифрование HDMI по ключам из 303 мониторов",
-          "what": "Агент на базе ИИ сумел взломать шифрование HDMI, используя ключи из 303 моделей мониторов.",
-          "why": "Видно, как ИИ-агенты ускоряют поиск уязвимостей: защита, которую считали надёжной, может сдаваться быстрее, чем ожидали.",
-          "category": "big_news",
-          "score": 3,
-          "source_name": "mlq.ai (через Hacker News)",
-          "source_url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-          "candidate_urls": [
-            "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/"
-          ],
-          "n": 5,
-          "status": "offered"
-        },
-        {
-          "title": "Китайские лидеры предупредили о риске «пузыря» в ИИ",
-          "what": "По данным Bloomberg, Си Цзиньпин и другие руководители Китая говорят о рисках пузыря: спад в США ударит по экспорту, а дата-центры простаивают.",
-          "why": "Если пузырь лопнет, вычисления подешевеют, но инвестиции в ИИ-продукты могут резко сократиться — стоит проверить план роста на таком сценарии.",
-          "category": "big_news",
-          "score": 3,
-          "source_name": "Techmeme (Bloomberg)",
-          "source_url": "https://www.techmeme.com/261213/p17#a261213p17",
-          "candidate_urls": [
-            "https://www.techmeme.com/261213/p17#a261213p17"
-          ],
-          "n": 6,
-          "status": "offered"
-        },
-        {
-          "title": "Акции кибербезопасности растут на страхе перед ИИ-атаками",
-          "what": "Индекс кибербезопасных акций Nasdaq вырос на 50% с начала года, а Palo Alto, CrowdStrike и Fortinet более чем удвоились.",
-          "why": "Рынок считает ИИ угрозой для безопасности: спрос на защиту растёт, и это окно возможностей для продуктов в этой сфере.",
-          "category": "big_news",
-          "score": 3,
-          "source_name": "Techmeme (Financial Times)",
-          "source_url": "https://www.techmeme.com/261213/p11#a261213p11",
-          "candidate_urls": [
-            "https://www.techmeme.com/261213/p11#a261213p11"
-          ],
-          "n": 7,
-          "status": "offered"
-        }
-      ]
-    },
     "12160251": {
       "created_at": "2026-12-16T02:51:49Z",
       "message_id": 264,
@@ -355,6 +251,128 @@
           "source_url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
           "candidate_urls": [
             "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
+          ],
+          "n": 8,
+          "status": "offered"
+        }
+      ]
+    },
+    "12171402": {
+      "created_at": "2026-12-17T14:02:31Z",
+      "message_id": 266,
+      "topics": [
+        {
+          "title": "Google выпустила Titanium, первую модель специально для кибербезопасности",
+          "what": "Модель помогла исследователям найти 140 ранее неизвестных уязвимостей в Chromium; доступ пока только у партнёров.",
+          "why": "Узкие модели под конкретные задачи становятся новым классом продуктов, а закрытый доступ показывает, что крупные игроки пока осторожничают.",
+          "category": "lab_launch",
+          "score": 4,
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+          "candidate_urls": [
+            "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+            "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/"
+          ],
+          "n": 1,
+          "status": "offered"
+        },
+        {
+          "title": "Cyera подняла $1 млрд при оценке $20 млрд",
+          "what": "Стартап Cyera продаёт софт, с помощью которого компании следят за действиями ИИ-агентов и подтверждают их.",
+          "why": "Контроль над агентами становится отдельным рынком: инвесторы платят за безопасность агентов, а не только за сами модели.",
+          "category": "funding",
+          "score": 4,
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+          "candidate_urls": [
+            "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
+          ],
+          "n": 2,
+          "status": "offered"
+        },
+        {
+          "title": "Meta научила Muse создавать картинки и видео",
+          "what": "Ассистент Muse от Meta теперь генерирует картинки и видео и доступен на умных очках Meta в США.",
+          "why": "Генерация прямо внутри соцсетей и очков означает больше ИИ-контента в лентах, а значит растёт спрос на маркировку и модерацию.",
+          "category": "lab_launch",
+          "score": 4,
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+          "candidate_urls": [
+            "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+            "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+            "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
+          ],
+          "n": 3,
+          "status": "offered"
+        },
+        {
+          "title": "Бывшие исследователи: OpenAI и Anthropic ослабили стандарты безопасности",
+          "what": "В показаниях под присягой бывшие сотрудники обеих компаний заявили, что коммерческое давление и конкуренция мешают им проверять собственную безопасность.",
+          "why": "Доверие к внутренним проверкам лабораторий падает; для продуктовых команд это риск регулирования и репутации при работе с их API.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+          "candidate_urls": [
+            "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
+          ],
+          "n": 4,
+          "status": "offered"
+        },
+        {
+          "title": "Около 100 чипов Nvidia украли с завода Foxconn и вывезли в Китай",
+          "what": "По данным тайваньских СМИ и Reuters, чипы Nvidia продали в Китай и Гонконг; Foxconn уволил всех сотрудников дочерней компании.",
+          "why": "Обход экспортных ограничений бьёт по поставкам и ценам для всех, кто строит ИИ-инфраструктуру.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "Reuters через Techmeme",
+          "source_url": "https://www.techmeme.com/261217/p25#a261217p25",
+          "candidate_urls": [
+            "https://www.techmeme.com/261217/p25#a261217p25",
+            "https://www.techmeme.com/261217/p24#a261217p24"
+          ],
+          "n": 5,
+          "status": "offered"
+        },
+        {
+          "title": "Cohere выпустила North Code, ИИ-платформу для кода в компаниях",
+          "what": "Агенты пишут и проверяют код, ищут уязвимости и работают на тех моделях, которые выбирает сама компания.",
+          "why": "Корпоративным клиентам важны контроль над данными и выбор моделей; это прямая конкуренция ИИ-помощникам для разработчиков.",
+          "category": "lab_launch",
+          "score": 3,
+          "source_name": "Cohere Blog",
+          "source_url": "https://cohere.com/blog/introducing-north-code",
+          "candidate_urls": [
+            "https://cohere.com/blog/introducing-north-code"
+          ],
+          "n": 6,
+          "status": "offered"
+        },
+        {
+          "title": "Кто отвечает, если ИИ-агент потратит ваши деньги? Пока никто",
+          "what": "Citibank, Bank of America и JPMorgan предупреждают клиентов: если дать ИИ-агенту доступ к счёту, банк не будет отвечать за его действия.",
+          "why": "Ответственность за действия агентов не прописана; продукты с платежами и покупками агентом сами должны ограничивать и подтверждать его действия.",
+          "category": "big_news",
+          "score": 3,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+          "candidate_urls": [
+            "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law"
+          ],
+          "n": 7,
+          "status": "offered"
+        },
+        {
+          "title": "В США 16+ человек ошибочно арестовали из-за распознавания лиц на ИИ",
+          "what": "Правозащитники насчитали больше 16 американцев, задержанных из-за ошибочных совпадений в системах распознавания лиц (WSJ).",
+          "why": "Ошибки ИИ в полиции уже стоят людям свободы; для продуктовых команд это аргумент за строгие проверки и прозрачность в чувствительных сферах.",
+          "category": "big_news",
+          "score": 3,
+          "source_name": "WSJ через Techmeme",
+          "source_url": "https://www.techmeme.com/261217/p30#a261217p30",
+          "candidate_urls": [
+            "https://www.techmeme.com/261217/p30#a261217p30"
           ],
           "n": 8,
           "status": "offered"

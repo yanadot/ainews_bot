@@ -1,54 +1,54 @@
 {
-  "run_at": "2026-12-16T17:51:14Z",
-  "candidates": 36,
+  "run_at": "2026-12-17T14:02:31Z",
+  "candidates": 28,
   "offered": [
     {
       "n": 1,
-      "title": "Anthropic и Arm делают стандарт, чтобы ИИ-агенты управляли физическими устройствами",
+      "title": "Google выпустила Titanium, первую модель специально для кибербезопасности",
       "score": 4,
-      "source_url": "https://www.anthropic.com/news/model-hardware-standard-arm"
+      "source_url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
     },
     {
       "n": 2,
-      "title": "Google заплатит $1 млрд и даст школам отключить ИИ в поиске",
+      "title": "Cyera подняла $1 млрд при оценке $20 млрд",
       "score": 4,
-      "source_url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/"
+      "source_url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
     },
     {
       "n": 3,
-      "title": "Четыре штата подали в суд на ИИ-гигантов, чтобы остановить опасную разработку",
+      "title": "Meta научила Muse создавать картинки и видео",
       "score": 4,
-      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity"
+      "source_url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
     },
     {
       "n": 4,
-      "title": "OpenAI может обнародовать заявку на выход на биржу уже в конце февраля",
+      "title": "Бывшие исследователи: OpenAI и Anthropic ослабили стандарты безопасности",
       "score": 4,
-      "source_url": "https://www.techmeme.com/261216/p56#a261216p56"
+      "source_url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
     },
     {
       "n": 5,
-      "title": "Anthropic ведёт переговоры о займе $17 млрд на покупку чипов Nvidia",
+      "title": "Около 100 чипов Nvidia украли с завода Foxconn и вывезли в Китай",
       "score": 4,
-      "source_url": "https://www.techmeme.com/261216/p53#a261216p53"
+      "source_url": "https://www.techmeme.com/261217/p25#a261217p25"
     },
     {
       "n": 6,
-      "title": "Adobe даст отключить генеративный ИИ в Photoshop и Lightroom",
-      "score": 4,
-      "source_url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/"
+      "title": "Cohere выпустила North Code, ИИ-платформу для кода в компаниях",
+      "score": 3,
+      "source_url": "https://cohere.com/blog/introducing-north-code"
     },
     {
       "n": 7,
-      "title": "Physical Intelligence выпустила π1, базовую модель для роботов",
-      "score": 4,
-      "source_url": "https://www.techmeme.com/261216/p57#a261216p57"
+      "title": "Кто отвечает, если ИИ-агент потратит ваши деньги? Пока никто",
+      "score": 3,
+      "source_url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law"
     },
     {
       "n": 8,
-      "title": "Британский регулятор обязал WhatsApp пускать других ИИ-агентов",
-      "score": 4,
-      "source_url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
+      "title": "В США 16+ человек ошибочно арестовали из-за распознавания лиц на ИИ",
+      "score": 3,
+      "source_url": "https://www.techmeme.com/261217/p30#a261217p30"
     }
   ]
 }
