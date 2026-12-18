@@ -239,6 +239,24 @@
       "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
       "ts": "2026-12-18T13:42:32Z",
       "kind": "offered"
+    },
+    {
+      "topic": "OpenAI выпустила GPT-Live-1.2: модель видит видео и говорит одновременно",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "ts": "2026-12-18T18:41:44Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Google выпустила Gemini Helium: по этому рейтингу не хуже Claude Opus 5.5",
+      "url": "https://www.techmeme.com/261218/p18#a261218p18",
+      "ts": "2026-12-18T18:41:44Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Совет директоров Nvidia вернул Хуанга после его ухода",
+      "url": "https://www.techmeme.com/261218/p23#a261218p23",
+      "ts": "2026-12-18T18:41:44Z",
+      "kind": "offered"
     }
   ]
 }

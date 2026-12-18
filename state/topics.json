@@ -609,6 +609,59 @@
           "status": "offered"
         }
       ]
+    },
+    "12181841": {
+      "created_at": "2026-12-18T18:41:44Z",
+      "message_id": 269,
+      "topics": [
+        {
+          "title": "OpenAI выпустила GPT-Live-1.2: модель видит видео и говорит одновременно",
+          "what": "Новая голосовая модель OpenAI слушает, говорит и видит видео или экран одновременно; доступна в ChatGPT и API.",
+          "why": "Разговор с ИИ становится похож на звонок с камерой: продуктовым командам стоит пересмотреть, какие сценарии можно вести голосом и видео.",
+          "category": "lab_launch",
+          "score": 5,
+          "source_name": "OpenAI",
+          "source_url": "https://openai.com/index/introducing-gpt-live-1-2",
+          "candidate_urls": [
+            "https://openai.com/index/introducing-gpt-live-1-2",
+            "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+            "https://www.techmeme.com/261218/p19#a261218p19",
+            "https://www.techmeme.com/261218/p22#a261218p22"
+          ],
+          "n": 1,
+          "status": "offered"
+        },
+        {
+          "title": "Google выпустила Gemini Helium: по этому рейтингу не хуже Claude Opus 5.5",
+          "what": "По оценке Artificial Analysis новая модель Google догоняет Claude Opus 5.5 в общем рейтинге, а стоимость одной задачи около трети от Opus.",
+          "why": "Для продуктов, где важна цена каждого запроса, это повод проверить модели заново: качество близкое, расходы заметно ниже.",
+          "category": "lab_launch",
+          "score": 4,
+          "source_name": "Google (через Techmeme и CNBC)",
+          "source_url": "https://www.techmeme.com/261218/p18#a261218p18",
+          "candidate_urls": [
+            "https://www.techmeme.com/261218/p18#a261218p18",
+            "https://www.techmeme.com/261218/p20#a261218p20",
+            "https://www.techmeme.com/261218/p24#a261218p24"
+          ],
+          "n": 2,
+          "status": "offered"
+        },
+        {
+          "title": "Совет директоров Nvidia вернул Хуанга после его ухода",
+          "what": "В письме сенатору Буккеру Nvidia написала, что сразу после ухода Хуанга совет говорил с представителями Трампа, а потом вернул его, так как замены не нашлось.",
+          "why": "Смена руководства у главного производителя чипов для ИИ влияет на поставки и регулирование; для рынка это напоминание, как сильно всё держится на одном человеке.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "New York Times (через Techmeme)",
+          "source_url": "https://www.techmeme.com/261218/p23#a261218p23",
+          "candidate_urls": [
+            "https://www.techmeme.com/261218/p23#a261218p23"
+          ],
+          "n": 3,
+          "status": "offered"
+        }
+      ]
     }
   }
 }

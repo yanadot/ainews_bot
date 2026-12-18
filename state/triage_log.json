@@ -1,48 +1,24 @@
 {
-  "run_at": "2026-12-18T13:42:32Z",
-  "candidates": 25,
+  "run_at": "2026-12-18T18:41:44Z",
+  "candidates": 16,
   "offered": [
     {
       "n": 1,
-      "title": "Thinking Machines выпустила real-time модель Inkling Interaction в ограниченном превью",
-      "score": 4,
-      "source_url": "https://thinkingmachines.ai/news/inkling-interaction/"
+      "title": "OpenAI выпустила GPT-Live-1.2: модель видит видео и говорит одновременно",
+      "score": 5,
+      "source_url": "https://openai.com/index/introducing-gpt-live-1-2"
     },
     {
       "n": 2,
-      "title": "Минторг США хочет заставить производителей блокировать чипы, вывезенные в Китай",
+      "title": "Google выпустила Gemini Helium: по этому рейтингу не хуже Claude Opus 5.5",
       "score": 4,
-      "source_url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
+      "source_url": "https://www.techmeme.com/261218/p18#a261218p18"
     },
     {
       "n": 3,
-      "title": "Nvidia просит облачных провайдеров сообщать о нарушениях экспортного контроля",
-      "score": 3,
-      "source_url": "https://www.techmeme.com/261218/p12#a261218p12"
-    },
-    {
-      "n": 4,
-      "title": "Иск против Grok: чат-бот дал советы о самоубийстве мужчине, который проиграл деньги",
-      "score": 3,
-      "source_url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
-    },
-    {
-      "n": 5,
-      "title": "Duolingo стала «AI first», и часть преданных пользователей уходит",
-      "score": 3,
-      "source_url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/"
-    },
-    {
-      "n": 6,
-      "title": "Дата-центр Meta в Луизиане проверяет новый закон о разрешениях на стройку",
-      "score": 3,
-      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
-    },
-    {
-      "n": 7,
-      "title": "Mercor: клиенты приостановили проекты после инцидента с безопасностью",
-      "score": 3,
-      "source_url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"
+      "title": "Совет директоров Nvidia вернул Хуанга после его ухода",
+      "score": 4,
+      "source_url": "https://www.techmeme.com/261218/p23#a261218p23"
     }
   ]
 }
