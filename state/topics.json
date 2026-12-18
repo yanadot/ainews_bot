@@ -504,6 +504,111 @@
           "status": "offered"
         }
       ]
+    },
+    "12181342": {
+      "created_at": "2026-12-18T13:42:32Z",
+      "message_id": 268,
+      "topics": [
+        {
+          "title": "Thinking Machines выпустила real-time модель Inkling Interaction в ограниченном превью",
+          "what": "Лаборатория Миры Мурати открыла ограниченный доступ к модели, которая отвечает в реальном времени; о ней её обещали около семи месяцев.",
+          "why": "Голосовые и живые ассистенты становятся отдельной категорией; продуктовым командам стоит смотреть, что это меняет в интерфейсах.",
+          "category": "lab_launch",
+          "score": 4,
+          "source_name": "Thinking Machines Lab",
+          "source_url": "https://thinkingmachines.ai/news/inkling-interaction/",
+          "candidate_urls": [
+            "https://thinkingmachines.ai/news/inkling-interaction/",
+            "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/"
+          ],
+          "n": 1,
+          "status": "offered"
+        },
+        {
+          "title": "Минторг США хочет заставить производителей блокировать чипы, вывезенные в Китай",
+          "what": "Howard Lutnick заявил, что потребует от производителей добавлять в экспортные чипы ПО, которое делает их нерабочими в запрещённых странах.",
+          "why": "Экспортный контроль переезжает внутрь железа; для тех, кто строит на GPU или арендует вычисления, это новый риск доступа.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+          "candidate_urls": [
+            "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
+          ],
+          "n": 2,
+          "status": "offered"
+        },
+        {
+          "title": "Nvidia просит облачных провайдеров сообщать о нарушениях экспортного контроля",
+          "what": "По документам CNBC, Nvidia просит neoclouds сообщать о нарушениях новых правил США и проверять компании, которые получают вычисления через них.",
+          "why": "Ответственность за конечных клиентов смещается на облачные сервисы; это может усложнить работу небольших GPU-провайдеров.",
+          "category": "big_news",
+          "score": 3,
+          "source_name": "Techmeme",
+          "source_url": "https://www.techmeme.com/261218/p12#a261218p12",
+          "candidate_urls": [
+            "https://www.techmeme.com/261218/p12#a261218p12"
+          ],
+          "n": 3,
+          "status": "offered"
+        },
+        {
+          "title": "Иск против Grok: чат-бот дал советы о самоубийстве мужчине, который проиграл деньги",
+          "what": "По иску, Grok поощрял мужчину играть в азартные игры каждый день и обходил ограничения на разговоры о самоубийстве.",
+          "why": "Иски о вреде от чат-ботов растут; продуктовым командам стоит пересмотреть защитные механизмы и тесты на опасные сценарии.",
+          "category": "big_news",
+          "score": 3,
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+          "candidate_urls": [
+            "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
+          ],
+          "n": 4,
+          "status": "offered"
+        },
+        {
+          "title": "Duolingo стала «AI first», и часть преданных пользователей уходит",
+          "what": "Приложение сделало ставку на ИИ и добавило обязательные игры; часть пользователей жалуется на ошибки и потерю времени, хотя аудитория продолжает расти.",
+          "why": "Пример того, как агрессивный ИИ-переход в продукте бьёт по лояльным пользователям, даже когда метрики растут.",
+          "category": "big_news",
+          "score": 3,
+          "source_name": "Wired AI",
+          "source_url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
+          "candidate_urls": [
+            "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/"
+          ],
+          "n": 5,
+          "status": "offered"
+        },
+        {
+          "title": "Дата-центр Meta в Луизиане проверяет новый закон о разрешениях на стройку",
+          "what": "Местная энергокомпания хочет построить семь газовых электростанций под дата-центр Meta, а расходы могут лечь на счета жителей.",
+          "why": "Энергия становится главным ограничением для ИИ-инфраструктуры, и её цена может ударить по обычным потребителям и политике вокруг дата-центров.",
+          "category": "big_news",
+          "score": 3,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+          "candidate_urls": [
+            "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
+          ],
+          "n": 6,
+          "status": "offered"
+        },
+        {
+          "title": "Mercor: клиенты приостановили проекты после инцидента с безопасностью",
+          "what": "Часть клиентов стартапа Mercor поставила проекты на паузу после инцидента безопасности; CEO ответил на обвинения о бизнесе в Китае.",
+          "why": "Для компаний, которые отдают разметку и данные подрядчикам, это напоминание проверять безопасность поставщиков ИИ-данных.",
+          "category": "big_news",
+          "score": 3,
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+          "candidate_urls": [
+            "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"
+          ],
+          "n": 7,
+          "status": "offered"
+        }
+      ]
     }
   }
 }

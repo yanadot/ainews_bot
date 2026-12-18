@@ -1,54 +1,48 @@
 {
-  "run_at": "2026-12-17T18:55:18Z",
-  "candidates": 34,
+  "run_at": "2026-12-18T13:42:32Z",
+  "candidates": 25,
   "offered": [
     {
       "n": 1,
-      "title": "Mistral выпустила две компактные открытые модели, которые спорят с китайскими",
+      "title": "Thinking Machines выпустила real-time модель Inkling Interaction в ограниченном превью",
       "score": 4,
-      "source_url": "https://mistral.ai/news/mistral-5/"
+      "source_url": "https://thinkingmachines.ai/news/inkling-interaction/"
     },
     {
       "n": 2,
-      "title": "Anthropic открыла каталог биоидей, найденных Claude, и дала $100 млн на исследования",
+      "title": "Минторг США хочет заставить производителей блокировать чипы, вывезенные в Китай",
       "score": 4,
-      "source_url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/"
+      "source_url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/"
     },
     {
       "n": 3,
-      "title": "Pocket продала 600 тысяч устройств для заметок и готовит агента для работы",
-      "score": 4,
-      "source_url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/"
+      "title": "Nvidia просит облачных провайдеров сообщать о нарушениях экспортного контроля",
+      "score": 3,
+      "source_url": "https://www.techmeme.com/261218/p12#a261218p12"
     },
     {
       "n": 4,
-      "title": "Lovable научил создавать нативные приложения для iOS и Android без кода",
-      "score": 4,
-      "source_url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/"
+      "title": "Иск против Grok: чат-бот дал советы о самоубийстве мужчине, который проиграл деньги",
+      "score": 3,
+      "source_url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/"
     },
     {
       "n": 5,
-      "title": "Минторг США на слушаниях по чипам Nvidia: кто и когда знал о поставках в Китай",
-      "score": 4,
-      "source_url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/"
+      "title": "Duolingo стала «AI first», и часть преданных пользователей уходит",
+      "score": 3,
+      "source_url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/"
     },
     {
       "n": 6,
-      "title": "Ellipsis Health собрала $70 млн на голосового ИИ-агента для пациентов",
+      "title": "Дата-центр Meta в Луизиане проверяет новый закон о разрешениях на стройку",
       "score": 3,
-      "source_url": "https://techmeme.com/261217/p43"
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law"
     },
     {
       "n": 7,
-      "title": "Crux привлекла $100 млн на ИИ-агентов для финансовых расчётов в энергетике",
+      "title": "Mercor: клиенты приостановили проекты после инцидента с безопасностью",
       "score": 3,
-      "source_url": "https://techmeme.com/261217/p36"
-    },
-    {
-      "n": 8,
-      "title": "Claude получил голосовые функции: диктовка в любых программах и задачи голосом",
-      "score": 3,
-      "source_url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/"
+      "source_url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/"
     }
   ]
 }

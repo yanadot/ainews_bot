@@ -197,6 +197,48 @@
       "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
       "ts": "2026-12-17T18:55:18Z",
       "kind": "offered"
+    },
+    {
+      "topic": "Thinking Machines выпустила real-time модель Inkling Interaction в ограниченном превью",
+      "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+      "ts": "2026-12-18T13:42:32Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Минторг США хочет заставить производителей блокировать чипы, вывезенные в Китай",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "ts": "2026-12-18T13:42:32Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Nvidia просит облачных провайдеров сообщать о нарушениях экспортного контроля",
+      "url": "https://www.techmeme.com/261218/p12#a261218p12",
+      "ts": "2026-12-18T13:42:32Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Иск против Grok: чат-бот дал советы о самоубийстве мужчине, который проиграл деньги",
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "ts": "2026-12-18T13:42:32Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Duolingo стала «AI first», и часть преданных пользователей уходит",
+      "url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
+      "ts": "2026-12-18T13:42:32Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Дата-центр Meta в Луизиане проверяет новый закон о разрешениях на стройку",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "ts": "2026-12-18T13:42:32Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Mercor: клиенты приостановили проекты после инцидента с безопасностью",
+      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
+      "ts": "2026-12-18T13:42:32Z",
+      "kind": "offered"
     }
   ]
 }
