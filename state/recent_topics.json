@@ -1,60 +1,6 @@
 {
   "topics": [
     {
-      "topic": "Google запустила бесплатного агента Gemini с постоянной лентой чата",
-      "url": "https://gemini.google/overview/agent/",
-      "ts": "2026-12-16T02:51:49Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "OpenAI выпустила Skydive: ChatGPT видит экран Mac и управляет им",
-      "url": "https://openai.com/index/meet-skydive",
-      "ts": "2026-12-16T02:51:49Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "DeepSeek выложила V4.1 Flash: модель понимает картинки и текст",
-      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-      "ts": "2026-12-16T02:51:49Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Anthropic предложила семь принципов законов о независимых проверяющих в ИИ-компаниях",
-      "url": "https://www.anthropic.com/news/policy-principles-embedded-evaluators",
-      "ts": "2026-12-16T02:51:49Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "В США обсуждают проект SAFE AI Act: разработчиков сделают ответственными за вред",
-      "url": "https://www.techmeme.com/261215/p46#a261215p46",
-      "ts": "2026-12-16T02:51:49Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Nvidia приостановила поставки части ИИ-чипов в Китай",
-      "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-      "ts": "2026-12-16T02:51:49Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Goodfire, аудитор безопасности OpenAI, привлекла $200 млн при оценке $2,1 млрд",
-      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
-      "ts": "2026-12-16T02:51:49Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "New York Times заключила лицензионную сделку с Google на использование статей для ИИ",
-      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
-      "ts": "2026-12-16T02:51:49Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Исследование Anthropic: ИИ добавил к росту производительности США 0,3–1 п.п. в год",
-      "url": "https://www.techmeme.com/261215/p52#a261215p52",
-      "ts": "2026-12-16T02:51:49Z",
-      "kind": "offered"
-    },
-    {
       "topic": "Anthropic и Arm делают стандарт, чтобы ИИ-агенты управляли физическими устройствами",
       "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
       "ts": "2026-12-16T17:51:14Z",
@@ -256,6 +202,42 @@
       "topic": "Совет директоров Nvidia вернул Хуанга после его ухода",
       "url": "https://www.techmeme.com/261218/p23#a261218p23",
       "ts": "2026-12-18T18:41:44Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Anthropic закроет исследования предобучения следующей Opus ради замедления",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "ts": "2026-12-19T13:00:02Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "FTC и Минюст: «обратные поглощения» талантов пойдут через антимонопольную проверку",
+      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "ts": "2026-12-19T13:00:02Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "ChatGPT Skydive с голосовым управлением компьютером пришёл на Windows",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "ts": "2026-12-19T13:00:02Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Alibaba: годовая выручка от ИИ-моделей превысила $4,47 млрд",
+      "url": "https://www.techmeme.com/261219/p4#a261219p4",
+      "ts": "2026-12-19T13:00:02Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "ИИ-атаки растут: страховщики завалены заявками, CEO нанимают переговорщиков",
+      "url": "https://www.techmeme.com/261219/p2#a261219p2",
+      "ts": "2026-12-19T13:00:02Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "FAA обсуждает, чтобы ИИ управлял частью воздушного движения",
+      "url": "https://www.techmeme.com/261218/p48#a261218p48",
+      "ts": "2026-12-19T13:00:02Z",
       "kind": "offered"
     }
   ]

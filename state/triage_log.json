@@ -1,24 +1,42 @@
 {
-  "run_at": "2026-12-18T18:41:44Z",
-  "candidates": 16,
+  "run_at": "2026-12-19T13:00:02Z",
+  "candidates": 18,
   "offered": [
     {
       "n": 1,
-      "title": "OpenAI выпустила GPT-Live-1.2: модель видит видео и говорит одновременно",
+      "title": "Anthropic закроет исследования предобучения следующей Opus ради замедления",
       "score": 5,
-      "source_url": "https://openai.com/index/introducing-gpt-live-1-2"
+      "source_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
     },
     {
       "n": 2,
-      "title": "Google выпустила Gemini Helium: по этому рейтингу не хуже Claude Opus 5.5",
+      "title": "FTC и Минюст: «обратные поглощения» талантов пойдут через антимонопольную проверку",
       "score": 4,
-      "source_url": "https://www.techmeme.com/261218/p18#a261218p18"
+      "source_url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
     },
     {
       "n": 3,
-      "title": "Совет директоров Nvidia вернул Хуанга после его ухода",
-      "score": 4,
-      "source_url": "https://www.techmeme.com/261218/p23#a261218p23"
+      "title": "ChatGPT Skydive с голосовым управлением компьютером пришёл на Windows",
+      "score": 3,
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
+    },
+    {
+      "n": 4,
+      "title": "Alibaba: годовая выручка от ИИ-моделей превысила $4,47 млрд",
+      "score": 3,
+      "source_url": "https://www.techmeme.com/261219/p4#a261219p4"
+    },
+    {
+      "n": 5,
+      "title": "ИИ-атаки растут: страховщики завалены заявками, CEO нанимают переговорщиков",
+      "score": 3,
+      "source_url": "https://www.techmeme.com/261219/p2#a261219p2"
+    },
+    {
+      "n": 6,
+      "title": "FAA обсуждает, чтобы ИИ управлял частью воздушного движения",
+      "score": 3,
+      "source_url": "https://www.techmeme.com/261218/p48#a261218p48"
     }
   ]
 }
