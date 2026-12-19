@@ -618,6 +618,41 @@
           "status": "offered"
         }
       ]
+    },
+    "12191729": {
+      "created_at": "2026-12-19T17:29:45Z",
+      "message_id": 271,
+      "topics": [
+        {
+          "title": "Исследователи OpenAI не всегда понимают, что делал их ИИ-агент Codex",
+          "what": "Решения по дизайну исследований, принятые Codex, выросли в 16 раз с апреля по ноябрь; в 43% случаев сотрудники не знали, что делал агент.",
+          "why": "Если команда не видит, что сделал ИИ-агент, контроль держится на доверии. Это вопрос к любой продуктовой команде, которая даёт агентам доступ к работе.",
+          "category": "big_news",
+          "score": 3,
+          "source_name": "OpenAI (через Techmeme)",
+          "source_url": "https://techmeme.com/261218/p47",
+          "candidate_urls": [
+            "https://www.techmeme.com/261218/p47#a261218p47"
+          ],
+          "n": 1,
+          "status": "offered"
+        },
+        {
+          "title": "Anthropic опубликовала Rattle, язык с проверенным парсером",
+          "what": "Anthropic выложила на GitHub проект Rattle; в отдельном разборе описаны три бага в его проверенном парсере.",
+          "why": "Даже формально проверенный код ломается. Полезно помнить, когда вендоры обещают надёжность «по умолчанию».",
+          "category": "lab_launch",
+          "score": 3,
+          "source_name": "Anthropic",
+          "source_url": "https://github.com/anthropics/rattle",
+          "candidate_urls": [
+            "https://github.com/anthropics/rattle",
+            "https://modulovalue.com/blog/bugs-in-a-verified-parser/"
+          ],
+          "n": 2,
+          "status": "offered"
+        }
+      ]
     }
   }
 }

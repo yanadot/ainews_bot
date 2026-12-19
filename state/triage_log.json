@@ -1,42 +1,18 @@
 {
-  "run_at": "2026-12-19T13:00:02Z",
-  "candidates": 18,
+  "run_at": "2026-12-19T17:29:45Z",
+  "candidates": 16,
   "offered": [
     {
       "n": 1,
-      "title": "Anthropic закроет исследования предобучения следующей Opus ради замедления",
-      "score": 5,
-      "source_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+      "title": "Исследователи OpenAI не всегда понимают, что делал их ИИ-агент Codex",
+      "score": 3,
+      "source_url": "https://techmeme.com/261218/p47"
     },
     {
       "n": 2,
-      "title": "FTC и Минюст: «обратные поглощения» талантов пойдут через антимонопольную проверку",
-      "score": 4,
-      "source_url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
-    },
-    {
-      "n": 3,
-      "title": "ChatGPT Skydive с голосовым управлением компьютером пришёл на Windows",
+      "title": "Anthropic опубликовала Rattle, язык с проверенным парсером",
       "score": 3,
-      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
-    },
-    {
-      "n": 4,
-      "title": "Alibaba: годовая выручка от ИИ-моделей превысила $4,47 млрд",
-      "score": 3,
-      "source_url": "https://www.techmeme.com/261219/p4#a261219p4"
-    },
-    {
-      "n": 5,
-      "title": "ИИ-атаки растут: страховщики завалены заявками, CEO нанимают переговорщиков",
-      "score": 3,
-      "source_url": "https://www.techmeme.com/261219/p2#a261219p2"
-    },
-    {
-      "n": 6,
-      "title": "FAA обсуждает, чтобы ИИ управлял частью воздушного движения",
-      "score": 3,
-      "source_url": "https://www.techmeme.com/261218/p48#a261218p48"
+      "source_url": "https://github.com/anthropics/rattle"
     }
   ]
 }
