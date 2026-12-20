@@ -1,54 +1,6 @@
 {
   "topics": [
     {
-      "topic": "Google выпустила Titanium, первую модель специально для кибербезопасности",
-      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-      "ts": "2026-12-17T14:02:31Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Cyera подняла $1 млрд при оценке $20 млрд",
-      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-      "ts": "2026-12-17T14:02:31Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Meta научила Muse создавать картинки и видео",
-      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-      "ts": "2026-12-17T14:02:31Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Бывшие исследователи: OpenAI и Anthropic ослабили стандарты безопасности",
-      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "ts": "2026-12-17T14:02:31Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Около 100 чипов Nvidia украли с завода Foxconn и вывезли в Китай",
-      "url": "https://www.techmeme.com/261217/p25#a261217p25",
-      "ts": "2026-12-17T14:02:31Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Cohere выпустила North Code, ИИ-платформу для кода в компаниях",
-      "url": "https://cohere.com/blog/introducing-north-code",
-      "ts": "2026-12-17T14:02:31Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Кто отвечает, если ИИ-агент потратит ваши деньги? Пока никто",
-      "url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-      "ts": "2026-12-17T14:02:31Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "В США 16+ человек ошибочно арестовали из-за распознавания лиц на ИИ",
-      "url": "https://www.techmeme.com/261217/p30#a261217p30",
-      "ts": "2026-12-17T14:02:31Z",
-      "kind": "offered"
-    },
-    {
       "topic": "Mistral выпустила две компактные открытые модели, которые спорят с китайскими",
       "url": "https://mistral.ai/news/mistral-5/",
       "ts": "2026-12-17T18:55:18Z",
@@ -238,6 +190,24 @@
       "topic": "Сотрудник FAA: спешка с ИИ-системой запутала авиадиспетчеров",
       "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
       "ts": "2026-12-20T13:07:19Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Сенат США одобрил пакет законов об экспорте чипов для ИИ",
+      "url": "https://www.techmeme.com/261220/p14#a261220p14",
+      "ts": "2026-12-20T17:54:13Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Кредиторы требуют более жёстких условий по долгу OpenAI под чипы",
+      "url": "https://www.techmeme.com/261220/p13#a261220p13",
+      "ts": "2026-12-20T17:54:13Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Минобороны Великобритании строит защищённую систему с ИИ-стартапом Valarian",
+      "url": "https://www.techmeme.com/261220/p2#a261220p2",
+      "ts": "2026-12-20T17:54:13Z",
       "kind": "offered"
     }
   ]

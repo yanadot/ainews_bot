@@ -1,127 +1,5 @@
 {
   "digests": {
-    "12171402": {
-      "created_at": "2026-12-17T14:02:31Z",
-      "message_id": 266,
-      "topics": [
-        {
-          "title": "Google выпустила Titanium, первую модель специально для кибербезопасности",
-          "what": "Модель помогла исследователям найти 140 ранее неизвестных уязвимостей в Chromium; доступ пока только у партнёров.",
-          "why": "Узкие модели под конкретные задачи становятся новым классом продуктов, а закрытый доступ показывает, что крупные игроки пока осторожничают.",
-          "category": "lab_launch",
-          "score": 4,
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-          "candidate_urls": [
-            "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-            "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/"
-          ],
-          "n": 1,
-          "status": "offered"
-        },
-        {
-          "title": "Cyera подняла $1 млрд при оценке $20 млрд",
-          "what": "Стартап Cyera продаёт софт, с помощью которого компании следят за действиями ИИ-агентов и подтверждают их.",
-          "why": "Контроль над агентами становится отдельным рынком: инвесторы платят за безопасность агентов, а не только за сами модели.",
-          "category": "funding",
-          "score": 4,
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-          "candidate_urls": [
-            "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
-          ],
-          "n": 2,
-          "status": "offered"
-        },
-        {
-          "title": "Meta научила Muse создавать картинки и видео",
-          "what": "Ассистент Muse от Meta теперь генерирует картинки и видео и доступен на умных очках Meta в США.",
-          "why": "Генерация прямо внутри соцсетей и очков означает больше ИИ-контента в лентах, а значит растёт спрос на маркировку и модерацию.",
-          "category": "lab_launch",
-          "score": 4,
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-          "candidate_urls": [
-            "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-            "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
-            "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse"
-          ],
-          "n": 3,
-          "status": "offered"
-        },
-        {
-          "title": "Бывшие исследователи: OpenAI и Anthropic ослабили стандарты безопасности",
-          "what": "В показаниях под присягой бывшие сотрудники обеих компаний заявили, что коммерческое давление и конкуренция мешают им проверять собственную безопасность.",
-          "why": "Доверие к внутренним проверкам лабораторий падает; для продуктовых команд это риск регулирования и репутации при работе с их API.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-          "candidate_urls": [
-            "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
-          ],
-          "n": 4,
-          "status": "offered"
-        },
-        {
-          "title": "Около 100 чипов Nvidia украли с завода Foxconn и вывезли в Китай",
-          "what": "По данным тайваньских СМИ и Reuters, чипы Nvidia продали в Китай и Гонконг; Foxconn уволил всех сотрудников дочерней компании.",
-          "why": "Обход экспортных ограничений бьёт по поставкам и ценам для всех, кто строит ИИ-инфраструктуру.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "Reuters через Techmeme",
-          "source_url": "https://www.techmeme.com/261217/p25#a261217p25",
-          "candidate_urls": [
-            "https://www.techmeme.com/261217/p25#a261217p25",
-            "https://www.techmeme.com/261217/p24#a261217p24"
-          ],
-          "n": 5,
-          "status": "offered"
-        },
-        {
-          "title": "Cohere выпустила North Code, ИИ-платформу для кода в компаниях",
-          "what": "Агенты пишут и проверяют код, ищут уязвимости и работают на тех моделях, которые выбирает сама компания.",
-          "why": "Корпоративным клиентам важны контроль над данными и выбор моделей; это прямая конкуренция ИИ-помощникам для разработчиков.",
-          "category": "lab_launch",
-          "score": 3,
-          "source_name": "Cohere Blog",
-          "source_url": "https://cohere.com/blog/introducing-north-code",
-          "candidate_urls": [
-            "https://cohere.com/blog/introducing-north-code"
-          ],
-          "n": 6,
-          "status": "offered"
-        },
-        {
-          "title": "Кто отвечает, если ИИ-агент потратит ваши деньги? Пока никто",
-          "what": "Citibank, Bank of America и JPMorgan предупреждают клиентов: если дать ИИ-агенту доступ к счёту, банк не будет отвечать за его действия.",
-          "why": "Ответственность за действия агентов не прописана; продукты с платежами и покупками агентом сами должны ограничивать и подтверждать его действия.",
-          "category": "big_news",
-          "score": 3,
-          "source_name": "The Verge AI",
-          "source_url": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
-          "candidate_urls": [
-            "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law"
-          ],
-          "n": 7,
-          "status": "offered"
-        },
-        {
-          "title": "В США 16+ человек ошибочно арестовали из-за распознавания лиц на ИИ",
-          "what": "Правозащитники насчитали больше 16 американцев, задержанных из-за ошибочных совпадений в системах распознавания лиц (WSJ).",
-          "why": "Ошибки ИИ в полиции уже стоят людям свободы; для продуктовых команд это аргумент за строгие проверки и прозрачность в чувствительных сферах.",
-          "category": "big_news",
-          "score": 3,
-          "source_name": "WSJ через Techmeme",
-          "source_url": "https://www.techmeme.com/261217/p30#a261217p30",
-          "candidate_urls": [
-            "https://www.techmeme.com/261217/p30#a261217p30"
-          ],
-          "n": 8,
-          "status": "offered"
-        }
-      ]
-    },
     "12171855": {
       "created_at": "2026-12-17T18:55:18Z",
       "message_id": 267,
@@ -619,6 +497,54 @@
             "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
           ],
           "n": 6,
+          "status": "offered"
+        }
+      ]
+    },
+    "12201754": {
+      "created_at": "2026-12-20T17:54:13Z",
+      "message_id": 273,
+      "topics": [
+        {
+          "title": "Сенат США одобрил пакет законов об экспорте чипов для ИИ",
+          "what": "Сенат проголосовал за пакет законов об экспортном контроле чипов (AI OVERWATCH, MATCH, Chip Security); дальше вопрос в Палате представителей, голосование ожидают в понедельник.",
+          "why": "Ужесточение правил продажи ИИ-чипов за рубеж может задеть поставки и планы компаний, которые строят продукты на этом железе.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "Techmeme (Yahoo Finance)",
+          "source_url": "https://www.techmeme.com/261220/p14#a261220p14",
+          "candidate_urls": [
+            "https://www.techmeme.com/261220/p14#a261220p14"
+          ],
+          "n": 1,
+          "status": "offered"
+        },
+        {
+          "title": "Кредиторы требуют более жёстких условий по долгу OpenAI под чипы",
+          "what": "По данным FT, кредиторы хотят срок займа три года вместо пяти, потому что убытки и расходы OpenAI растут.",
+          "why": "Если даже OpenAI получает деньги на худших условиях, это сигнал, что ИИ-инфраструктура дорожает и для всей отрасли.",
+          "category": "funding",
+          "score": 3,
+          "source_name": "Techmeme (Financial Times)",
+          "source_url": "https://www.techmeme.com/261220/p13#a261220p13",
+          "candidate_urls": [
+            "https://www.techmeme.com/261220/p13#a261220p13"
+          ],
+          "n": 2,
+          "status": "offered"
+        },
+        {
+          "title": "Минобороны Великобритании строит защищённую систему с ИИ-стартапом Valarian",
+          "what": "Минобороны Британии заключило с лондонским стартапом Valarian сделку на систему хранения и обмена секретной военной информацией.",
+          "why": "Госзаказы на безопасные ИИ-системы растут, и для стартапов это шанс получить стабильного крупного клиента, особенно на фоне опасений из-за зависимости от иностранных поставщиков.",
+          "category": "big_news",
+          "score": 3,
+          "source_name": "Techmeme (Financial Times)",
+          "source_url": "https://www.techmeme.com/261220/p2#a261220p2",
+          "candidate_urls": [
+            "https://www.techmeme.com/261220/p2#a261220p2"
+          ],
+          "n": 3,
           "status": "offered"
         }
       ]

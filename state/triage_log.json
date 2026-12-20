@@ -1,42 +1,24 @@
 {
-  "run_at": "2026-12-20T13:07:19Z",
-  "candidates": 12,
+  "run_at": "2026-12-20T17:54:13Z",
+  "candidates": 6,
   "offered": [
     {
       "n": 1,
-      "title": "OpenAI заявила, что решила ещё одну задачу тысячелетия по математике",
+      "title": "Сенат США одобрил пакет законов об экспорте чипов для ИИ",
       "score": 4,
-      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+      "source_url": "https://www.techmeme.com/261220/p14#a261220p14"
     },
     {
       "n": 2,
-      "title": "Palo Alto Networks покупает Clutch Security примерно за $500 млн",
-      "score": 4,
-      "source_url": "https://techmeme.com/261220/p3#a261220p3"
+      "title": "Кредиторы требуют более жёстких условий по долгу OpenAI под чипы",
+      "score": 3,
+      "source_url": "https://www.techmeme.com/261220/p13#a261220p13"
     },
     {
       "n": 3,
-      "title": "Японский консорциум Noetra выпустил модели для роботов и заявил, что они лучше Qwen3",
+      "title": "Минобороны Великобритании строит защищённую систему с ИИ-стартапом Valarian",
       "score": 3,
-      "source_url": "https://techmeme.com/261220/p6#a261220p6"
-    },
-    {
-      "n": 4,
-      "title": "Terray Therapeutics подняла $157 млн на ИИ для создания лекарств",
-      "score": 3,
-      "source_url": "https://techmeme.com/261220/p8#a261220p8"
-    },
-    {
-      "n": 5,
-      "title": "Sterling поднял $30 млн на ИИ-разбор акций для частных инвесторов",
-      "score": 3,
-      "source_url": "https://techmeme.com/261220/p5#a261220p5"
-    },
-    {
-      "n": 6,
-      "title": "Сотрудник FAA: спешка с ИИ-системой запутала авиадиспетчеров",
-      "score": 3,
-      "source_url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+      "source_url": "https://www.techmeme.com/261220/p2#a261220p2"
     }
   ]
 }
