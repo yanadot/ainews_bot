@@ -1,54 +1,6 @@
 {
   "topics": [
     {
-      "topic": "Anthropic и Arm делают стандарт, чтобы ИИ-агенты управляли физическими устройствами",
-      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
-      "ts": "2026-12-16T17:51:14Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Google заплатит $1 млрд и даст школам отключить ИИ в поиске",
-      "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-      "ts": "2026-12-16T17:51:14Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Четыре штата подали в суд на ИИ-гигантов, чтобы остановить опасную разработку",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-      "ts": "2026-12-16T17:51:14Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "OpenAI может обнародовать заявку на выход на биржу уже в конце февраля",
-      "url": "https://www.techmeme.com/261216/p56#a261216p56",
-      "ts": "2026-12-16T17:51:14Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Anthropic ведёт переговоры о займе $17 млрд на покупку чипов Nvidia",
-      "url": "https://www.techmeme.com/261216/p53#a261216p53",
-      "ts": "2026-12-16T17:51:14Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Adobe даст отключить генеративный ИИ в Photoshop и Lightroom",
-      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-      "ts": "2026-12-16T17:51:14Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Physical Intelligence выпустила π1, базовую модель для роботов",
-      "url": "https://www.techmeme.com/261216/p57#a261216p57",
-      "ts": "2026-12-16T17:51:14Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Британский регулятор обязал WhatsApp пускать других ИИ-агентов",
-      "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-      "ts": "2026-12-16T17:51:14Z",
-      "kind": "offered"
-    },
-    {
       "topic": "Google выпустила Titanium, первую модель специально для кибербезопасности",
       "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
       "ts": "2026-12-17T14:02:31Z",
@@ -250,6 +202,42 @@
       "topic": "Anthropic опубликовала Rattle, язык с проверенным парсером",
       "url": "https://github.com/anthropics/rattle",
       "ts": "2026-12-19T17:29:45Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "OpenAI заявила, что решила ещё одну задачу тысячелетия по математике",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "ts": "2026-12-20T13:07:19Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Palo Alto Networks покупает Clutch Security примерно за $500 млн",
+      "url": "https://techmeme.com/261220/p3#a261220p3",
+      "ts": "2026-12-20T13:07:19Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Японский консорциум Noetra выпустил модели для роботов и заявил, что они лучше Qwen3",
+      "url": "https://techmeme.com/261220/p6#a261220p6",
+      "ts": "2026-12-20T13:07:19Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Terray Therapeutics подняла $157 млн на ИИ для создания лекарств",
+      "url": "https://techmeme.com/261220/p8#a261220p8",
+      "ts": "2026-12-20T13:07:19Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Sterling поднял $30 млн на ИИ-разбор акций для частных инвесторов",
+      "url": "https://techmeme.com/261220/p5#a261220p5",
+      "ts": "2026-12-20T13:07:19Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Сотрудник FAA: спешка с ИИ-системой запутала авиадиспетчеров",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "ts": "2026-12-20T13:07:19Z",
       "kind": "offered"
     }
   ]

@@ -1,126 +1,5 @@
 {
   "digests": {
-    "12161751": {
-      "created_at": "2026-12-16T17:51:14Z",
-      "message_id": 265,
-      "topics": [
-        {
-          "title": "Anthropic и Arm делают стандарт, чтобы ИИ-агенты управляли физическими устройствами",
-          "what": "Anthropic вместе с Arm разрабатывает программный стандарт Model Hardware Standard, который позволяет ИИ-агентам безопасно управлять оборудованием.",
-          "why": "Агенты выходят за пределы экрана: для продуктовых команд это сигнал, что следующая волна автоматизации будет связана с устройствами.",
-          "category": "lab_launch",
-          "score": 4,
-          "source_name": "Anthropic",
-          "source_url": "https://www.anthropic.com/news/model-hardware-standard-arm",
-          "candidate_urls": [
-            "https://www.anthropic.com/news/model-hardware-standard-arm",
-            "https://www.techmeme.com/261216/p52#a261216p52"
-          ],
-          "n": 1,
-          "status": "offered"
-        },
-        {
-          "title": "Google заплатит $1 млрд и даст школам отключить ИИ в поиске",
-          "what": "По соглашению с Федеральной торговой комиссией США родители и школы смогут пользоваться поиском Google без ИИ-режима; это рекордный штраф по детской приватности.",
-          "why": "Регуляторы требуют выбора, как ИИ встроен в продукты по умолчанию; продуктовым командам стоит предусмотреть переключатель ИИ-функций.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-          "candidate_urls": [
-            "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
-            "https://www.techmeme.com/261216/p51#a261216p51"
-          ],
-          "n": 2,
-          "status": "offered"
-        },
-        {
-          "title": "Четыре штата подали в суд на ИИ-гигантов, чтобы остановить опасную разработку",
-          "what": "Четыре штата судятся с OpenAI, Anthropic, Google, Meta и SpaceX, требуя остановить создание всё более мощных моделей из-за угрозы безопасности.",
-          "why": "Юридический риск для крупнейших игроков может повлиять на доступность новых моделей и на тех, кто строит продукты на их основе.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "The Verge AI",
-          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-          "candidate_urls": [
-            "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity"
-          ],
-          "n": 3,
-          "status": "offered"
-        },
-        {
-          "title": "OpenAI может обнародовать заявку на выход на биржу уже в конце февраля",
-          "what": "По данным The Information, в OpenAI обсуждают публичное раскрытие документов для IPO уже в конце февраля, а само размещение — весной.",
-          "why": "Публичная отчётность OpenAI станет ориентиром для оценки всей отрасли и для конкурентов, которые пока закрыты.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "Techmeme (The Information)",
-          "source_url": "https://www.techmeme.com/261216/p56#a261216p56",
-          "candidate_urls": [
-            "https://www.techmeme.com/261216/p56#a261216p56"
-          ],
-          "n": 4,
-          "status": "offered"
-        },
-        {
-          "title": "Anthropic ведёт переговоры о займе $17 млрд на покупку чипов Nvidia",
-          "what": "По данным Bloomberg, Anthropic договаривается с кредиторами о займе около $17 млрд, чтобы купить чипы Nvidia; это первая сделка в рамках партнёрства на $500 млрд.",
-          "why": "Гонка за вычислительными мощностями уходит в долговое финансирование; для стартапов это сигнал, что доступ к мощностям будет дорожать.",
-          "category": "funding",
-          "score": 4,
-          "source_name": "Techmeme (Bloomberg)",
-          "source_url": "https://www.techmeme.com/261216/p53#a261216p53",
-          "candidate_urls": [
-            "https://www.techmeme.com/261216/p53#a261216p53"
-          ],
-          "n": 5,
-          "status": "offered"
-        },
-        {
-          "title": "Adobe даст отключить генеративный ИИ в Photoshop и Lightroom",
-          "what": "Новая настройка выключит все функции генеративного ИИ в Creative Cloud, начиная с Photoshop и Lightroom, после жалоб фотографов.",
-          "why": "Пример, когда пользователи требуют выбора: ИИ, включённый по умолчанию, может стать минусом для аудитории, которой важна подлинность снимков.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-          "candidate_urls": [
-            "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-            "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai"
-          ],
-          "n": 6,
-          "status": "offered"
-        },
-        {
-          "title": "Physical Intelligence выпустила π1, базовую модель для роботов",
-          "what": "Модель обучена на действиях роботов наравне с картинками, видео и текстом, то есть это универсальная основа для управления роботами.",
-          "why": "Роботы получают общую базу, как языковые модели для текста; для продактов это шанс на новые продукты в физическом мире.",
-          "category": "startup_launch",
-          "score": 4,
-          "source_name": "Techmeme (Physical Intelligence)",
-          "source_url": "https://www.techmeme.com/261216/p57#a261216p57",
-          "candidate_urls": [
-            "https://www.techmeme.com/261216/p57#a261216p57"
-          ],
-          "n": 7,
-          "status": "offered"
-        },
-        {
-          "title": "Британский регулятор обязал WhatsApp пускать других ИИ-агентов",
-          "what": "Регулятор требует от Meta разрешить конкурирующих ИИ-агентов в WhatsApp, пока идёт расследование; до этого Meta заблокировала агента Instinct.",
-          "why": "Мессенджеры — главный канал для ИИ-ассистентов, и доступ к такой платформе станет решающим для продуктов-агентов.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
-          "candidate_urls": [
-            "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
-          ],
-          "n": 8,
-          "status": "offered"
-        }
-      ]
-    },
     "12171402": {
       "created_at": "2026-12-17T14:02:31Z",
       "message_id": 266,
@@ -650,6 +529,96 @@
             "https://modulovalue.com/blog/bugs-in-a-verified-parser/"
           ],
           "n": 2,
+          "status": "offered"
+        }
+      ]
+    },
+    "12201307": {
+      "created_at": "2026-12-20T13:07:19Z",
+      "message_id": 272,
+      "topics": [
+        {
+          "title": "OpenAI заявила, что решила ещё одну задачу тысячелетия по математике",
+          "what": "OpenAI говорит, что решила одну из известнейших открытых задач математики; пока это только заявление, его ещё нужно проверить.",
+          "why": "Если подтвердят, это усилит гонку лабораторий за научные прорывы; до проверки математиками громко писать об этом рано.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "The Verge",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+          "candidate_urls": [
+            "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+          ],
+          "n": 1,
+          "status": "offered"
+        },
+        {
+          "title": "Palo Alto Networks покупает Clutch Security примерно за $500 млн",
+          "what": "Palo Alto Networks договорилась купить израильский стартап Clutch Security, который управляет доступами и учётными данными ИИ-агентов; по сообщениям, сделка около $500 млн.",
+          "why": "Безопасность ИИ-агентов становится отдельным бизнесом: крупные игроки покупают нишевые стартапы, и продуктовым командам с агентами пора продумывать доступы заранее.",
+          "category": "funding",
+          "score": 4,
+          "source_name": "CTech",
+          "source_url": "https://techmeme.com/261220/p3#a261220p3",
+          "candidate_urls": [
+            "https://techmeme.com/261220/p3#a261220p3"
+          ],
+          "n": 2,
+          "status": "offered"
+        },
+        {
+          "title": "Японский консорциум Noetra выпустил модели для роботов и заявил, что они лучше Qwen3",
+          "what": "Консорциум SoftBank, Sony и Honda выпустил две базовые модели для роботов и других устройств и заявил, что они лучше Qwen3.",
+          "why": "Сигнал, что ИИ для физических устройств становится отдельной гонкой и что Япония строит свои модели; сравнение с Qwen3 пока на словах компании.",
+          "category": "lab_launch",
+          "score": 3,
+          "source_name": "Nikkei Asia",
+          "source_url": "https://techmeme.com/261220/p6#a261220p6",
+          "candidate_urls": [
+            "https://techmeme.com/261220/p6#a261220p6"
+          ],
+          "n": 3,
+          "status": "offered"
+        },
+        {
+          "title": "Terray Therapeutics подняла $157 млн на ИИ для создания лекарств",
+          "what": "Стартап, который использует ИИ для ускорения разработки лекарств-молекул, собрал серию C на $157 млн; в раунде участвует Nvidia.",
+          "why": "Деньги идут в вертикальный ИИ для фармы, где проверка гипотез долгая и дорогая; для продактов это пример ИИ с понятной ценностью для бизнеса.",
+          "category": "funding",
+          "score": 3,
+          "source_name": "Fierce Biotech",
+          "source_url": "https://techmeme.com/261220/p8#a261220p8",
+          "candidate_urls": [
+            "https://techmeme.com/261220/p8#a261220p8"
+          ],
+          "n": 4,
+          "status": "offered"
+        },
+        {
+          "title": "Sterling поднял $30 млн на ИИ-разбор акций для частных инвесторов",
+          "what": "Стартап продаёт ИИ-исследования акций по $30 в месяц и поднял $30 млн seed при оценке $125 млн; лидировали Lightspeed и Ribbit.",
+          "why": "Люди готовы платить за подписку на ИИ-аналитику личных финансов; вопрос в том, как продукт будет удерживать пользователей при бесплатных конкурентах.",
+          "category": "funding",
+          "score": 3,
+          "source_name": "Axios",
+          "source_url": "https://techmeme.com/261220/p5#a261220p5",
+          "candidate_urls": [
+            "https://techmeme.com/261220/p5#a261220p5"
+          ],
+          "n": 5,
+          "status": "offered"
+        },
+        {
+          "title": "Сотрудник FAA: спешка с ИИ-системой запутала авиадиспетчеров",
+          "what": "Диспетчер FAA, выступивший как информатор, говорит, что поспешное внедрение ИИ-системы SMART сбивает коллег с толку и раздражает их.",
+          "why": "Пример того, как спешка с ИИ в критичной сфере ведёт к недовольству; без обучения людей и обратной связи внедрение рискует провалиться.",
+          "category": "big_news",
+          "score": 3,
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+          "candidate_urls": [
+            "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+          ],
+          "n": 6,
           "status": "offered"
         }
       ]
