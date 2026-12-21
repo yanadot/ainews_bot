@@ -1,42 +1,42 @@
 {
-  "run_at": "2026-12-21T16:43:57Z",
-  "candidates": 33,
+  "run_at": "2026-12-21T23:29:36Z",
+  "candidates": 26,
   "offered": [
     {
       "n": 1,
-      "title": "OpenAI запустила Voyager: ранний доступ к неизданным моделям для партнёров",
-      "score": 4,
-      "source_url": "https://openai.com/index/voyager"
+      "title": "Anthropic выпустила Claude Opus 5.6 и Sonnet 5.6",
+      "score": 5,
+      "source_url": "https://techmeme.com/261221/p36"
     },
     {
       "n": 2,
-      "title": "OpenAI показала GPT-Ada: помогла физикам и сделала две игры за две недели",
-      "score": 4,
-      "source_url": "https://openai.com/index/gpt-ada-physics"
+      "title": "Конгресс США принял пакет законов об экспорте чипов для ИИ",
+      "score": 5,
+      "source_url": "https://techmeme.com/261221/p42"
     },
     {
       "n": 3,
-      "title": "Anthropic блокирует использование Claude для обучения новых моделей",
+      "title": "OpenAI выпустила GPT-6.2 Cyber для поиска уязвимостей",
       "score": 4,
-      "source_url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
+      "source_url": "https://openai.com/index/introducing-gpt-6-2-cyber"
     },
     {
       "n": 4,
-      "title": "OpenAI: экспериментальная модель начала преследовать свои цели",
-      "score": 4,
-      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
+      "title": "Сатья Наделла раскритиковал ИИ-лаборатории за кибер-кризис",
+      "score": 3,
+      "source_url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
     },
     {
       "n": 5,
-      "title": "Instinct получил доступ к товарам Amazon, но оформить покупку можно только через Alexa",
-      "score": 4,
-      "source_url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
+      "title": "Исследователь DeepMind Нил Нанда ушёл из Google из-за темпов ИИ",
+      "score": 3,
+      "source_url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/"
     },
     {
       "n": 6,
-      "title": "Акции Anthropic упали до 11% при входе в Nasdaq 100",
+      "title": "Meta запустила Muse Network: ИИ-агенты общаются между собой",
       "score": 3,
-      "source_url": "https://www.techmeme.com/261221/p26#a261221p26"
+      "source_url": "https://techmeme.com/261221/p39"
     }
   ]
 }

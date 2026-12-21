@@ -1,24 +1,6 @@
 {
   "topics": [
     {
-      "topic": "OpenAI выпустила GPT-Live-1.2: модель видит видео и говорит одновременно",
-      "url": "https://openai.com/index/introducing-gpt-live-1-2",
-      "ts": "2026-12-18T18:41:44Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Google выпустила Gemini Helium: по этому рейтингу не хуже Claude Opus 5.5",
-      "url": "https://www.techmeme.com/261218/p18#a261218p18",
-      "ts": "2026-12-18T18:41:44Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Совет директоров Nvidia вернул Хуанга после его ухода",
-      "url": "https://www.techmeme.com/261218/p23#a261218p23",
-      "ts": "2026-12-18T18:41:44Z",
-      "kind": "offered"
-    },
-    {
       "topic": "Anthropic закроет исследования предобучения следующей Opus ради замедления",
       "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "ts": "2026-12-19T13:00:02Z",
@@ -154,6 +136,42 @@
       "topic": "Акции Anthropic упали до 11% при входе в Nasdaq 100",
       "url": "https://www.techmeme.com/261221/p26#a261221p26",
       "ts": "2026-12-21T16:43:57Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Anthropic выпустила Claude Opus 5.6 и Sonnet 5.6",
+      "url": "https://techmeme.com/261221/p36",
+      "ts": "2026-12-21T23:29:36Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Конгресс США принял пакет законов об экспорте чипов для ИИ",
+      "url": "https://techmeme.com/261221/p42",
+      "ts": "2026-12-21T23:29:36Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "OpenAI выпустила GPT-6.2 Cyber для поиска уязвимостей",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "ts": "2026-12-21T23:29:36Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Сатья Наделла раскритиковал ИИ-лаборатории за кибер-кризис",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "ts": "2026-12-21T23:29:36Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Исследователь DeepMind Нил Нанда ушёл из Google из-за темпов ИИ",
+      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "ts": "2026-12-21T23:29:36Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Meta запустила Muse Network: ИИ-агенты общаются между собой",
+      "url": "https://techmeme.com/261221/p39",
+      "ts": "2026-12-21T23:29:36Z",
       "kind": "offered"
     }
   ]
