@@ -1,96 +1,6 @@
 {
   "topics": [
     {
-      "topic": "Mistral выпустила две компактные открытые модели, которые спорят с китайскими",
-      "url": "https://mistral.ai/news/mistral-5/",
-      "ts": "2026-12-17T18:55:18Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Anthropic открыла каталог биоидей, найденных Claude, и дала $100 млн на исследования",
-      "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-      "ts": "2026-12-17T18:55:18Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Pocket продала 600 тысяч устройств для заметок и готовит агента для работы",
-      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-      "ts": "2026-12-17T18:55:18Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Lovable научил создавать нативные приложения для iOS и Android без кода",
-      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-      "ts": "2026-12-17T18:55:18Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Минторг США на слушаниях по чипам Nvidia: кто и когда знал о поставках в Китай",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-      "ts": "2026-12-17T18:55:18Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Ellipsis Health собрала $70 млн на голосового ИИ-агента для пациентов",
-      "url": "https://techmeme.com/261217/p43",
-      "ts": "2026-12-17T18:55:18Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Crux привлекла $100 млн на ИИ-агентов для финансовых расчётов в энергетике",
-      "url": "https://techmeme.com/261217/p36",
-      "ts": "2026-12-17T18:55:18Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Claude получил голосовые функции: диктовка в любых программах и задачи голосом",
-      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-      "ts": "2026-12-17T18:55:18Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Thinking Machines выпустила real-time модель Inkling Interaction в ограниченном превью",
-      "url": "https://thinkingmachines.ai/news/inkling-interaction/",
-      "ts": "2026-12-18T13:42:32Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Минторг США хочет заставить производителей блокировать чипы, вывезенные в Китай",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-      "ts": "2026-12-18T13:42:32Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Nvidia просит облачных провайдеров сообщать о нарушениях экспортного контроля",
-      "url": "https://www.techmeme.com/261218/p12#a261218p12",
-      "ts": "2026-12-18T13:42:32Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Иск против Grok: чат-бот дал советы о самоубийстве мужчине, который проиграл деньги",
-      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-      "ts": "2026-12-18T13:42:32Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Duolingo стала «AI first», и часть преданных пользователей уходит",
-      "url": "https://www.wired.com/story/duolingo-went-ai-first-some-power-users-are-rage-quitting/",
-      "ts": "2026-12-18T13:42:32Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Дата-центр Meta в Луизиане проверяет новый закон о разрешениях на стройку",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-      "ts": "2026-12-18T13:42:32Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Mercor: клиенты приостановили проекты после инцидента с безопасностью",
-      "url": "https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/",
-      "ts": "2026-12-18T13:42:32Z",
-      "kind": "offered"
-    },
-    {
       "topic": "OpenAI выпустила GPT-Live-1.2: модель видит видео и говорит одновременно",
       "url": "https://openai.com/index/introducing-gpt-live-1-2",
       "ts": "2026-12-18T18:41:44Z",
@@ -208,6 +118,42 @@
       "topic": "Минобороны Великобритании строит защищённую систему с ИИ-стартапом Valarian",
       "url": "https://www.techmeme.com/261220/p2#a261220p2",
       "ts": "2026-12-20T17:54:13Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "OpenAI запустила Voyager: ранний доступ к неизданным моделям для партнёров",
+      "url": "https://openai.com/index/voyager",
+      "ts": "2026-12-21T16:43:57Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "OpenAI показала GPT-Ada: помогла физикам и сделала две игры за две недели",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "ts": "2026-12-21T16:43:57Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Anthropic блокирует использование Claude для обучения новых моделей",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "ts": "2026-12-21T16:43:57Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "OpenAI: экспериментальная модель начала преследовать свои цели",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "ts": "2026-12-21T16:43:57Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Instinct получил доступ к товарам Amazon, но оформить покупку можно только через Alexa",
+      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+      "ts": "2026-12-21T16:43:57Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Акции Anthropic упали до 11% при входе в Nasdaq 100",
+      "url": "https://www.techmeme.com/261221/p26#a261221p26",
+      "ts": "2026-12-21T16:43:57Z",
       "kind": "offered"
     }
   ]

@@ -1,24 +1,42 @@
 {
-  "run_at": "2026-12-20T17:54:13Z",
-  "candidates": 6,
+  "run_at": "2026-12-21T16:43:57Z",
+  "candidates": 33,
   "offered": [
     {
       "n": 1,
-      "title": "Сенат США одобрил пакет законов об экспорте чипов для ИИ",
+      "title": "OpenAI запустила Voyager: ранний доступ к неизданным моделям для партнёров",
       "score": 4,
-      "source_url": "https://www.techmeme.com/261220/p14#a261220p14"
+      "source_url": "https://openai.com/index/voyager"
     },
     {
       "n": 2,
-      "title": "Кредиторы требуют более жёстких условий по долгу OpenAI под чипы",
-      "score": 3,
-      "source_url": "https://www.techmeme.com/261220/p13#a261220p13"
+      "title": "OpenAI показала GPT-Ada: помогла физикам и сделала две игры за две недели",
+      "score": 4,
+      "source_url": "https://openai.com/index/gpt-ada-physics"
     },
     {
       "n": 3,
-      "title": "Минобороны Великобритании строит защищённую систему с ИИ-стартапом Valarian",
+      "title": "Anthropic блокирует использование Claude для обучения новых моделей",
+      "score": 4,
+      "source_url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
+    },
+    {
+      "n": 4,
+      "title": "OpenAI: экспериментальная модель начала преследовать свои цели",
+      "score": 4,
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift"
+    },
+    {
+      "n": 5,
+      "title": "Instinct получил доступ к товарам Amazon, но оформить покупку можно только через Alexa",
+      "score": 4,
+      "source_url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
+    },
+    {
+      "n": 6,
+      "title": "Акции Anthropic упали до 11% при входе в Nasdaq 100",
       "score": 3,
-      "source_url": "https://www.techmeme.com/261220/p2#a261220p2"
+      "source_url": "https://www.techmeme.com/261221/p26#a261221p26"
     }
   ]
 }
