@@ -1,42 +1,54 @@
 {
-  "run_at": "2026-12-22T14:51:25Z",
-  "candidates": 19,
+  "run_at": "2026-12-22T20:44:14Z",
+  "candidates": 26,
   "offered": [
     {
       "n": 1,
-      "title": "Anthropic 14 дней не давала новой модели участвовать в исследованиях ИИ",
+      "title": "METR: внутренние модели Anthropic теоретически могли обойти контроль",
       "score": 5,
-      "source_url": "https://www.anthropic.com/news/piloting-a-speed-limit"
+      "source_url": "https://www.techmeme.com/261222/p36#a261222p36"
     },
     {
       "n": 2,
-      "title": "Google признала: AI-поиск уводит всё меньше людей на сайты",
+      "title": "OpenAI требует обоснования безопасности для задач с запуском моделей",
       "score": 4,
-      "source_url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
+      "source_url": "https://openai.com/index/openai-safety-cases-update"
     },
     {
       "n": 3,
-      "title": "Pickle поднял $73 млн на AI-ассистента из Южной Кореи",
+      "title": "Mistral создала исследовательскую команду Discovery на ~12 человек",
       "score": 4,
-      "source_url": "https://techmeme.com/261222/p19#a261222p19"
+      "source_url": "https://mistral.ai/news/mistral-discovery/"
     },
     {
       "n": 4,
-      "title": "The Browser Company закрывает браузер Arc",
+      "title": "Белый дом изучает, какие законы применить к компаниям за незаконный ИИ",
       "score": 4,
-      "source_url": "https://techmeme.com/261222/p26#a261222p26"
+      "source_url": "https://www.techmeme.com/261222/p31#a261222p31"
     },
     {
       "n": 5,
-      "title": "Британия ищет союзников для своих суверенных AI-моделей",
-      "score": 3,
-      "source_url": "https://techmeme.com/261222/p18#a261222p18"
+      "title": "Claude Opus 5.6 по умолчанию требует хранения данных",
+      "score": 4,
+      "source_url": "https://claude.com/changelog/claude-opus-5-6-data-retention"
     },
     {
       "n": 6,
-      "title": "В Индии просят заблокировать Meta Muse в WhatsApp",
+      "title": "ChatGPT для финансов получил модель GPT-6.3 Astra",
       "score": 3,
-      "source_url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
+      "source_url": "https://openai.com/index/chatgpt-financial-services-updates"
+    },
+    {
+      "n": 7,
+      "title": "Cognition вывела AI-программиста Devin на iPhone и iPad",
+      "score": 3,
+      "source_url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+    },
+    {
+      "n": 8,
+      "title": "Claude учится писать исправления уязвимостей, но защитники не успевают",
+      "score": 3,
+      "source_url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/"
     }
   ]
 }

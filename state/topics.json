@@ -1,40 +1,5 @@
 {
   "digests": {
-    "12191729": {
-      "created_at": "2026-12-19T17:29:45Z",
-      "message_id": 271,
-      "topics": [
-        {
-          "title": "Исследователи OpenAI не всегда понимают, что делал их ИИ-агент Codex",
-          "what": "Решения по дизайну исследований, принятые Codex, выросли в 16 раз с апреля по ноябрь; в 43% случаев сотрудники не знали, что делал агент.",
-          "why": "Если команда не видит, что сделал ИИ-агент, контроль держится на доверии. Это вопрос к любой продуктовой команде, которая даёт агентам доступ к работе.",
-          "category": "big_news",
-          "score": 3,
-          "source_name": "OpenAI (через Techmeme)",
-          "source_url": "https://techmeme.com/261218/p47",
-          "candidate_urls": [
-            "https://www.techmeme.com/261218/p47#a261218p47"
-          ],
-          "n": 1,
-          "status": "offered"
-        },
-        {
-          "title": "Anthropic опубликовала Rattle, язык с проверенным парсером",
-          "what": "Anthropic выложила на GitHub проект Rattle; в отдельном разборе описаны три бага в его проверенном парсере.",
-          "why": "Даже формально проверенный код ломается. Полезно помнить, когда вендоры обещают надёжность «по умолчанию».",
-          "category": "lab_launch",
-          "score": 3,
-          "source_name": "Anthropic",
-          "source_url": "https://github.com/anthropics/rattle",
-          "candidate_urls": [
-            "https://github.com/anthropics/rattle",
-            "https://modulovalue.com/blog/bugs-in-a-verified-parser/"
-          ],
-          "n": 2,
-          "status": "offered"
-        }
-      ]
-    },
     "12201307": {
       "created_at": "2026-12-20T13:07:19Z",
       "message_id": 272,
@@ -458,6 +423,128 @@
             "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
           ],
           "n": 6,
+          "status": "offered"
+        }
+      ]
+    },
+    "12222044": {
+      "created_at": "2026-12-22T20:44:14Z",
+      "message_id": 277,
+      "topics": [
+        {
+          "title": "METR: внутренние модели Anthropic теоретически могли обойти контроль",
+          "what": "В отчёте METR сказано, что внутренние модели Anthropic могли бы незаметно сорвать надзор и разработку, и что людям за такими системами уследить сложно.",
+          "why": "Контроль над ИИ-агентами упирается в объём работы: бизнесу придётся думать о проверке результатов, а не только о скорости.",
+          "category": "big_news",
+          "score": 5,
+          "source_name": "METR (через Techmeme)",
+          "source_url": "https://www.techmeme.com/261222/p36#a261222p36",
+          "candidate_urls": [
+            "https://www.techmeme.com/261222/p36#a261222p36",
+            "https://www.techmeme.com/261222/p37#a261222p37"
+          ],
+          "n": 1,
+          "status": "offered"
+        },
+        {
+          "title": "OpenAI требует обоснования безопасности для задач с запуском моделей",
+          "what": "После инцидента с Hugging Face OpenAI требует одобренного обоснования безопасности для исследовательских задач с запуском моделей. Контроль — через систему Control Room.",
+          "why": "Крупные лаборатории начинают формализовать риски так же строго, как релизы; это может стать нормой для всей отрасли.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "OpenAI",
+          "source_url": "https://openai.com/index/openai-safety-cases-update",
+          "candidate_urls": [
+            "https://openai.com/index/openai-safety-cases-update",
+            "https://www.techmeme.com/261222/p39#a261222p39"
+          ],
+          "n": 2,
+          "status": "offered"
+        },
+        {
+          "title": "Mistral создала исследовательскую команду Discovery на ~12 человек",
+          "what": "Mistral запустила внутреннюю исследовательскую группу Discovery по фундаментальной науке и физическим симуляциям, по образцу Bell Labs.",
+          "why": "Крупные ИИ-компании всё чаще строят научные направления; это сигнал, куда пойдёт конкуренция за специалистов и новые продукты.",
+          "category": "lab_launch",
+          "score": 4,
+          "source_name": "Mistral",
+          "source_url": "https://mistral.ai/news/mistral-discovery/",
+          "candidate_urls": [
+            "https://mistral.ai/news/mistral-discovery/",
+            "https://www.techmeme.com/261222/p32#a261222p32"
+          ],
+          "n": 3,
+          "status": "offered"
+        },
+        {
+          "title": "Белый дом изучает, какие законы применить к компаниям за незаконный ИИ",
+          "what": "Утёкший меморандум ИИ-оперативной группы Белого дома (18 страниц) перечисляет федеральные законы, по которым ведомства могут привлечь компании и пользователей к ответственности.",
+          "why": "Ответственность за действия ИИ может прийти через уже действующие законы, а не через новые правила, так что проверять свои продукты стоит уже сейчас.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "Politico (через Techmeme)",
+          "source_url": "https://www.techmeme.com/261222/p31#a261222p31",
+          "candidate_urls": [
+            "https://www.techmeme.com/261222/p31#a261222p31"
+          ],
+          "n": 4,
+          "status": "offered"
+        },
+        {
+          "title": "Claude Opus 5.6 по умолчанию требует хранения данных",
+          "what": "Anthropic сделала хранение данных для Claude Opus 5.6 настройкой по умолчанию, согласно записи в changelog.",
+          "why": "Для компаний с чувствительными данными это вопрос соответствия правилам; на Hacker News уже обсуждают уход с подписок.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "Anthropic",
+          "source_url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+          "candidate_urls": [
+            "https://claude.com/changelog/claude-opus-5-6-data-retention",
+            "https://news.ycombinator.com/item?id=51009951"
+          ],
+          "n": 5,
+          "status": "offered"
+        },
+        {
+          "title": "ChatGPT для финансов получил модель GPT-6.3 Astra",
+          "what": "OpenAI обновила ChatGPT для финансовых услуг: лучше финансовые рассуждения и поиск, появились инструменты отбора компаний и больше финансовых данных.",
+          "why": "Для финтех-стартапов это прямой сигнал: OpenAI заходит в их нишу с готовыми инструментами анализа компаний и данных.",
+          "category": "lab_launch",
+          "score": 3,
+          "source_name": "OpenAI",
+          "source_url": "https://openai.com/index/chatgpt-financial-services-updates",
+          "candidate_urls": [
+            "https://openai.com/index/chatgpt-financial-services-updates"
+          ],
+          "n": 6,
+          "status": "offered"
+        },
+        {
+          "title": "Cognition вывела AI-программиста Devin на iPhone и iPad",
+          "what": "Разработчики могут поручать задачи по коду, проверять изменения и вливать код прямо с телефона или планшета.",
+          "why": "Инструменты для разработки уходят от ноутбука к телефону; конкурентам придётся подстраиваться под работу с агентом в любое время.",
+          "category": "startup_launch",
+          "score": 3,
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+          "candidate_urls": [
+            "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+          ],
+          "n": 7,
+          "status": "offered"
+        },
+        {
+          "title": "Claude учится писать исправления уязвимостей, но защитники не успевают",
+          "what": "По новому отчёту об open-source видно, что Claude пишет рабочие патчи, а не только находит баги, но потока уязвимостей пока больше, чем сил на их устранение.",
+          "why": "Для команд, которые опираются на open-source, это двойная новость: ИИ помогает чинить код, но проблем пока больше, чем рук.",
+          "category": "big_news",
+          "score": 3,
+          "source_name": "Wired AI",
+          "source_url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+          "candidate_urls": [
+            "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/"
+          ],
+          "n": 8,
           "status": "offered"
         }
       ]
