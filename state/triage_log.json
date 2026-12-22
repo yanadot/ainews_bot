@@ -1,42 +1,42 @@
 {
-  "run_at": "2026-12-21T23:29:36Z",
-  "candidates": 26,
+  "run_at": "2026-12-22T14:51:25Z",
+  "candidates": 19,
   "offered": [
     {
       "n": 1,
-      "title": "Anthropic выпустила Claude Opus 5.6 и Sonnet 5.6",
+      "title": "Anthropic 14 дней не давала новой модели участвовать в исследованиях ИИ",
       "score": 5,
-      "source_url": "https://techmeme.com/261221/p36"
+      "source_url": "https://www.anthropic.com/news/piloting-a-speed-limit"
     },
     {
       "n": 2,
-      "title": "Конгресс США принял пакет законов об экспорте чипов для ИИ",
-      "score": 5,
-      "source_url": "https://techmeme.com/261221/p42"
+      "title": "Google признала: AI-поиск уводит всё меньше людей на сайты",
+      "score": 4,
+      "source_url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
     },
     {
       "n": 3,
-      "title": "OpenAI выпустила GPT-6.2 Cyber для поиска уязвимостей",
+      "title": "Pickle поднял $73 млн на AI-ассистента из Южной Кореи",
       "score": 4,
-      "source_url": "https://openai.com/index/introducing-gpt-6-2-cyber"
+      "source_url": "https://techmeme.com/261222/p19#a261222p19"
     },
     {
       "n": 4,
-      "title": "Сатья Наделла раскритиковал ИИ-лаборатории за кибер-кризис",
-      "score": 3,
-      "source_url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
+      "title": "The Browser Company закрывает браузер Arc",
+      "score": 4,
+      "source_url": "https://techmeme.com/261222/p26#a261222p26"
     },
     {
       "n": 5,
-      "title": "Исследователь DeepMind Нил Нанда ушёл из Google из-за темпов ИИ",
+      "title": "Британия ищет союзников для своих суверенных AI-моделей",
       "score": 3,
-      "source_url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/"
+      "source_url": "https://techmeme.com/261222/p18#a261222p18"
     },
     {
       "n": 6,
-      "title": "Meta запустила Muse Network: ИИ-агенты общаются между собой",
+      "title": "В Индии просят заблокировать Meta Muse в WhatsApp",
       "score": 3,
-      "source_url": "https://techmeme.com/261221/p39"
+      "source_url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
     }
   ]
 }

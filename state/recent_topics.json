@@ -1,42 +1,6 @@
 {
   "topics": [
     {
-      "topic": "Anthropic закроет исследования предобучения следующей Opus ради замедления",
-      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "ts": "2026-12-19T13:00:02Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "FTC и Минюст: «обратные поглощения» талантов пойдут через антимонопольную проверку",
-      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-      "ts": "2026-12-19T13:00:02Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "ChatGPT Skydive с голосовым управлением компьютером пришёл на Windows",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "ts": "2026-12-19T13:00:02Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Alibaba: годовая выручка от ИИ-моделей превысила $4,47 млрд",
-      "url": "https://www.techmeme.com/261219/p4#a261219p4",
-      "ts": "2026-12-19T13:00:02Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "ИИ-атаки растут: страховщики завалены заявками, CEO нанимают переговорщиков",
-      "url": "https://www.techmeme.com/261219/p2#a261219p2",
-      "ts": "2026-12-19T13:00:02Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "FAA обсуждает, чтобы ИИ управлял частью воздушного движения",
-      "url": "https://www.techmeme.com/261218/p48#a261218p48",
-      "ts": "2026-12-19T13:00:02Z",
-      "kind": "offered"
-    },
-    {
       "topic": "Исследователи OpenAI не всегда понимают, что делал их ИИ-агент Codex",
       "url": "https://techmeme.com/261218/p47",
       "ts": "2026-12-19T17:29:45Z",
@@ -172,6 +136,42 @@
       "topic": "Meta запустила Muse Network: ИИ-агенты общаются между собой",
       "url": "https://techmeme.com/261221/p39",
       "ts": "2026-12-21T23:29:36Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Anthropic 14 дней не давала новой модели участвовать в исследованиях ИИ",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "ts": "2026-12-22T14:51:25Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Google признала: AI-поиск уводит всё меньше людей на сайты",
+      "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "ts": "2026-12-22T14:51:25Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Pickle поднял $73 млн на AI-ассистента из Южной Кореи",
+      "url": "https://techmeme.com/261222/p19#a261222p19",
+      "ts": "2026-12-22T14:51:25Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "The Browser Company закрывает браузер Arc",
+      "url": "https://techmeme.com/261222/p26#a261222p26",
+      "ts": "2026-12-22T14:51:25Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Британия ищет союзников для своих суверенных AI-моделей",
+      "url": "https://techmeme.com/261222/p18#a261222p18",
+      "ts": "2026-12-22T14:51:25Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "В Индии просят заблокировать Meta Muse в WhatsApp",
+      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "ts": "2026-12-22T14:51:25Z",
       "kind": "offered"
     }
   ]

@@ -1,97 +1,5 @@
 {
   "digests": {
-    "12191300": {
-      "created_at": "2026-12-19T13:00:02Z",
-      "message_id": 270,
-      "topics": [
-        {
-          "title": "Anthropic закроет исследования предобучения следующей Opus ради замедления",
-          "what": "Anthropic заявила, что не будет проводить исследования предобучения для следующей модели Opus и замедлит, как Claude улучшается в исследованиях ИИ.",
-          "why": "Редкий случай, когда лаба сама тормозит свою разработку; для продуктовых команд это сигнал, что темп выхода новых моделей может меняться.",
-          "category": "big_news",
-          "score": 5,
-          "source_name": "Anthropic",
-          "source_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-          "candidate_urls": [
-            "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-            "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
-          ],
-          "n": 1,
-          "status": "offered"
-        },
-        {
-          "title": "FTC и Минюст: «обратные поглощения» талантов пойдут через антимонопольную проверку",
-          "what": "Регуляторы выпустили заявление: сделки, где крупная компания забирает и команду, и технологии стартапа, нужно проверять на монополию.",
-          "why": "Меняет расчёт для стартапов, которые рассчитывают продаться большой компании через найм всей команды.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "The Verge",
-          "source_url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-          "candidate_urls": [
-            "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust"
-          ],
-          "n": 2,
-          "status": "offered"
-        },
-        {
-          "title": "ChatGPT Skydive с голосовым управлением компьютером пришёл на Windows",
-          "what": "OpenAI запустила голосовой режим управления компьютером Skydive на macOS, теперь он доступен и в приложении для Windows, а на более дешёвых тарифах временно открыт доступ.",
-          "why": "Голосовое управление ПК выходит к массовой аудитории, и цена доступа становится ориентиром для конкурентов.",
-          "category": "lab_launch",
-          "score": 3,
-          "source_name": "The Verge",
-          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-          "candidate_urls": [
-            "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control"
-          ],
-          "n": 3,
-          "status": "offered"
-        },
-        {
-          "title": "Alibaba: годовая выручка от ИИ-моделей превысила $4,47 млрд",
-          "what": "По данным SCMP, ИИ-направление Alibaba вышло на годовой целевой показатель на три месяца раньше срока, в основном за счёт видеомодели HappyWan.",
-          "why": "Видно, что ИИ-продукты приносят реальные деньги, и видеомодели становятся коммерческим драйвером, а не только демо.",
-          "category": "big_news",
-          "score": 3,
-          "source_name": "South China Morning Post (через Techmeme)",
-          "source_url": "https://www.techmeme.com/261219/p4#a261219p4",
-          "candidate_urls": [
-            "https://www.techmeme.com/261219/p4#a261219p4"
-          ],
-          "n": 4,
-          "status": "offered"
-        },
-        {
-          "title": "ИИ-атаки растут: страховщики завалены заявками, CEO нанимают переговорщиков",
-          "what": "Marsh получила за неделю 141 заявку по кибер-страхованию, а CrowdStrike говорит, что атаки с помощью ИИ выросли в 91 раз с июля по ноябрь.",
-          "why": "Риск для бизнеса становится осязаемым: кибер-страховка и защита данных уходят в число приоритетов для продуктовых команд.",
-          "category": "big_news",
-          "score": 3,
-          "source_name": "Wall Street Journal (через Techmeme)",
-          "source_url": "https://www.techmeme.com/261219/p2#a261219p2",
-          "candidate_urls": [
-            "https://www.techmeme.com/261219/p2#a261219p2",
-            "https://www.techmeme.com/261219/p1#a261219p1"
-          ],
-          "n": 5,
-          "status": "offered"
-        },
-        {
-          "title": "FAA обсуждает, чтобы ИИ управлял частью воздушного движения",
-          "what": "По данным NYT, в FAA хотят передать ИИ часть задач диспетчеров, включая управление самолётами на больших высотах.",
-          "why": "Пример выхода ИИ в критичные системы, где цена ошибки высокая; вопрос доверия и контроля здесь важнее скорости.",
-          "category": "big_news",
-          "score": 3,
-          "source_name": "New York Times (через Techmeme)",
-          "source_url": "https://www.techmeme.com/261218/p48#a261218p48",
-          "candidate_urls": [
-            "https://www.techmeme.com/261218/p48#a261218p48"
-          ],
-          "n": 6,
-          "status": "offered"
-        }
-      ]
-    },
     "12191729": {
       "created_at": "2026-12-19T17:29:45Z",
       "message_id": 271,
@@ -457,6 +365,97 @@
           "source_url": "https://techmeme.com/261221/p39",
           "candidate_urls": [
             "https://techmeme.com/261221/p39"
+          ],
+          "n": 6,
+          "status": "offered"
+        }
+      ]
+    },
+    "12221451": {
+      "created_at": "2026-12-22T14:51:25Z",
+      "message_id": 276,
+      "topics": [
+        {
+          "title": "Anthropic 14 дней не давала новой модели участвовать в исследованиях ИИ",
+          "what": "Anthropic держала новую мощную модель вдали от исследований, которые делают ИИ умнее, и поделилась выводами.",
+          "why": "Axios пишет, что обещание «притормозить» гонку выглядит пустым, пока собственная работа продолжается: вопрос доверия к обещаниям лаб.",
+          "category": "big_news",
+          "score": 5,
+          "source_name": "Anthropic",
+          "source_url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+          "candidate_urls": [
+            "https://www.anthropic.com/news/piloting-a-speed-limit",
+            "https://techmeme.com/261222/p20"
+          ],
+          "n": 1,
+          "status": "offered"
+        },
+        {
+          "title": "Google признала: AI-поиск уводит всё меньше людей на сайты",
+          "what": "Google призналась, что AI-ответы в поиске заметно снижают трафик на сайты-источники; пост с этим в блоге потом удалили.",
+          "why": "Если продукт живёт на поисковом трафике, модель привлечения пользователей меняется уже сейчас.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "The Verge",
+          "source_url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+          "candidate_urls": [
+            "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
+          ],
+          "n": 2,
+          "status": "offered"
+        },
+        {
+          "title": "Pickle поднял $73 млн на AI-ассистента из Южной Кореи",
+          "what": "Команда Pickle из шести человек привлекла Series A; их ассистент стал самым популярным в Корее: 1 млн пользователей за два месяца.",
+          "why": "Небольшая команда с быстрым ростом: пример того, как продукт может набрать массовую аудиторию за короткое время.",
+          "category": "funding",
+          "score": 4,
+          "source_name": "Bloomberg",
+          "source_url": "https://techmeme.com/261222/p19#a261222p19",
+          "candidate_urls": [
+            "https://techmeme.com/261222/p19"
+          ],
+          "n": 3,
+          "status": "offered"
+        },
+        {
+          "title": "The Browser Company закрывает браузер Arc",
+          "what": "Компания, которая сделала Arc, останавливает браузер после более чем пяти лет разработки.",
+          "why": "Компания называет причиной гонку ИИ-безопасности: из-за AI-атак выросло число багфиксов, и поддерживать продукт стало тяжелее.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "The Verge",
+          "source_url": "https://techmeme.com/261222/p26#a261222p26",
+          "candidate_urls": [
+            "https://techmeme.com/261222/p26"
+          ],
+          "n": 4,
+          "status": "offered"
+        },
+        {
+          "title": "Британия ищет союзников для своих суверенных AI-моделей",
+          "what": "По данным FT, чиновники обсуждают совместную разработку ИИ-моделей с другими странами: одной Британии не хватит денег.",
+          "why": "Госзаказ на ИИ смещается к «суверенным» моделям: важный сигнал для продуктов, которые работают с государством.",
+          "category": "big_news",
+          "score": 3,
+          "source_name": "Financial Times",
+          "source_url": "https://techmeme.com/261222/p18#a261222p18",
+          "candidate_urls": [
+            "https://techmeme.com/261222/p18"
+          ],
+          "n": 5,
+          "status": "offered"
+        },
+        {
+          "title": "В Индии просят заблокировать Meta Muse в WhatsApp",
+          "what": "Некоммерческая организация просит регулятора запретить Muse в WhatsApp, если не откроют доступ другим AI-ассистентам.",
+          "why": "Для продуктов, которые встраиваются в мессенджеры, доступ к каналам может стать предметом антимонопольных споров.",
+          "category": "big_news",
+          "score": 3,
+          "source_name": "TechCrunch",
+          "source_url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+          "candidate_urls": [
+            "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
           ],
           "n": 6,
           "status": "offered"
