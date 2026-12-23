@@ -1,95 +1,5 @@
 {
   "digests": {
-    "12201307": {
-      "created_at": "2026-12-20T13:07:19Z",
-      "message_id": 272,
-      "topics": [
-        {
-          "title": "OpenAI заявила, что решила ещё одну задачу тысячелетия по математике",
-          "what": "OpenAI говорит, что решила одну из известнейших открытых задач математики; пока это только заявление, его ещё нужно проверить.",
-          "why": "Если подтвердят, это усилит гонку лабораторий за научные прорывы; до проверки математиками громко писать об этом рано.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "The Verge",
-          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
-          "candidate_urls": [
-            "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
-          ],
-          "n": 1,
-          "status": "offered"
-        },
-        {
-          "title": "Palo Alto Networks покупает Clutch Security примерно за $500 млн",
-          "what": "Palo Alto Networks договорилась купить израильский стартап Clutch Security, который управляет доступами и учётными данными ИИ-агентов; по сообщениям, сделка около $500 млн.",
-          "why": "Безопасность ИИ-агентов становится отдельным бизнесом: крупные игроки покупают нишевые стартапы, и продуктовым командам с агентами пора продумывать доступы заранее.",
-          "category": "funding",
-          "score": 4,
-          "source_name": "CTech",
-          "source_url": "https://techmeme.com/261220/p3#a261220p3",
-          "candidate_urls": [
-            "https://techmeme.com/261220/p3#a261220p3"
-          ],
-          "n": 2,
-          "status": "offered"
-        },
-        {
-          "title": "Японский консорциум Noetra выпустил модели для роботов и заявил, что они лучше Qwen3",
-          "what": "Консорциум SoftBank, Sony и Honda выпустил две базовые модели для роботов и других устройств и заявил, что они лучше Qwen3.",
-          "why": "Сигнал, что ИИ для физических устройств становится отдельной гонкой и что Япония строит свои модели; сравнение с Qwen3 пока на словах компании.",
-          "category": "lab_launch",
-          "score": 3,
-          "source_name": "Nikkei Asia",
-          "source_url": "https://techmeme.com/261220/p6#a261220p6",
-          "candidate_urls": [
-            "https://techmeme.com/261220/p6#a261220p6"
-          ],
-          "n": 3,
-          "status": "offered"
-        },
-        {
-          "title": "Terray Therapeutics подняла $157 млн на ИИ для создания лекарств",
-          "what": "Стартап, который использует ИИ для ускорения разработки лекарств-молекул, собрал серию C на $157 млн; в раунде участвует Nvidia.",
-          "why": "Деньги идут в вертикальный ИИ для фармы, где проверка гипотез долгая и дорогая; для продактов это пример ИИ с понятной ценностью для бизнеса.",
-          "category": "funding",
-          "score": 3,
-          "source_name": "Fierce Biotech",
-          "source_url": "https://techmeme.com/261220/p8#a261220p8",
-          "candidate_urls": [
-            "https://techmeme.com/261220/p8#a261220p8"
-          ],
-          "n": 4,
-          "status": "offered"
-        },
-        {
-          "title": "Sterling поднял $30 млн на ИИ-разбор акций для частных инвесторов",
-          "what": "Стартап продаёт ИИ-исследования акций по $30 в месяц и поднял $30 млн seed при оценке $125 млн; лидировали Lightspeed и Ribbit.",
-          "why": "Люди готовы платить за подписку на ИИ-аналитику личных финансов; вопрос в том, как продукт будет удерживать пользователей при бесплатных конкурентах.",
-          "category": "funding",
-          "score": 3,
-          "source_name": "Axios",
-          "source_url": "https://techmeme.com/261220/p5#a261220p5",
-          "candidate_urls": [
-            "https://techmeme.com/261220/p5#a261220p5"
-          ],
-          "n": 5,
-          "status": "offered"
-        },
-        {
-          "title": "Сотрудник FAA: спешка с ИИ-системой запутала авиадиспетчеров",
-          "what": "Диспетчер FAA, выступивший как информатор, говорит, что поспешное внедрение ИИ-системы SMART сбивает коллег с толку и раздражает их.",
-          "why": "Пример того, как спешка с ИИ в критичной сфере ведёт к недовольству; без обучения людей и обратной связи внедрение рискует провалиться.",
-          "category": "big_news",
-          "score": 3,
-          "source_name": "TechCrunch",
-          "source_url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-          "candidate_urls": [
-            "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
-          ],
-          "n": 6,
-          "status": "offered"
-        }
-      ]
-    },
     "12201754": {
       "created_at": "2026-12-20T17:54:13Z",
       "message_id": 273,
@@ -543,6 +453,127 @@
           "source_url": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
           "candidate_urls": [
             "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/"
+          ],
+          "n": 8,
+          "status": "offered"
+        }
+      ]
+    },
+    "12231443": {
+      "created_at": "2026-12-23T14:43:14Z",
+      "message_id": 278,
+      "topics": [
+        {
+          "title": "Cohere и Aleph Alpha завершили объединение",
+          "what": "Канадская Cohere и немецкая Aleph Alpha завершили объединение бизнесов в одну компанию.",
+          "why": "Появился крупный игрок «суверенного» ИИ в Европе и Канаде: вариант для компаний, которым важно хранить данные в своей стране.",
+          "category": "funding",
+          "score": 4,
+          "source_name": "Cohere Blog",
+          "source_url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
+          "candidate_urls": [
+            "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination"
+          ],
+          "n": 1,
+          "status": "offered"
+        },
+        {
+          "title": "Moonshot выпустила модель Kimi 3.2 Flash",
+          "what": "Китайская компания Moonshot выпустила новую модель Kimi 3.2 Flash и опубликовала инструкцию для разработчиков.",
+          "why": "Ещё одна заметная китайская модель: продуктовым командам стоит сравнить её цену и качество с текущими вариантами.",
+          "category": "lab_launch",
+          "score": 4,
+          "source_name": "Moonshot (Kimi)",
+          "source_url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+          "candidate_urls": [
+            "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+            "https://news.ycombinator.com/item?id=51019176"
+          ],
+          "n": 2,
+          "status": "offered"
+        },
+        {
+          "title": "Nvidia в 2026 году вложила больше $70 млрд",
+          "what": "По данным Dealroom, инвестиции Nvidia в 2026 году превысили $70 млрд в 148 раундах (в 2025-м было 97 раундов).",
+          "why": "Nvidia всё чаще сама финансирует стартапы, а значит, влияет на то, кто получит деньги и вычислительные мощности.",
+          "category": "funding",
+          "score": 4,
+          "source_name": "CNBC (через Techmeme)",
+          "source_url": "https://techmeme.com/261223/p9#a261223p9",
+          "candidate_urls": [
+            "https://techmeme.com/261223/p9#a261223p9"
+          ],
+          "n": 3,
+          "status": "offered"
+        },
+        {
+          "title": "Friend поднял цену своего ИИ-кулона до $999 в месяц",
+          "what": "AI-компаньон Friend добавил просмотр веб-страниц и покупки и перешёл на премиум-подписку за $999 в месяц.",
+          "why": "Пример, как ИИ-гаджеты пытаются оправдать высокую цену через сервисы и подписку, а не через само устройство.",
+          "category": "startup_launch",
+          "score": 3,
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+          "candidate_urls": [
+            "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+            "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999"
+          ],
+          "n": 4,
+          "status": "offered"
+        },
+        {
+          "title": "Mistral запустила тариф Max-уровня",
+          "what": "Mistral ввела новый тариф для Vibe с объёмом использования около $1,8 тыс.",
+          "why": "Компании переходят на платные тарифы для сложных задач; продуктовым командам важно считать, во сколько обходится такая работа.",
+          "category": "lab_launch",
+          "score": 3,
+          "source_name": "Mistral",
+          "source_url": "https://mistral.ai/pricing/",
+          "candidate_urls": [
+            "https://mistral.ai/pricing/",
+            "https://news.ycombinator.com/item?id=51014479"
+          ],
+          "n": 5,
+          "status": "offered"
+        },
+        {
+          "title": "Grammarly урегулировал иск из-за функции AI-ревью",
+          "what": "Superhuman (владелец Grammarly) заплатит $3–3,5 млн, чтобы закрыть иск из-за функции Expert Review, которая использовала имена экспертов без разрешения.",
+          "why": "Имена реальных людей в AI-продукте без согласия могут стоить дорого: проверяйте, кого вы показываете как источник.",
+          "category": "big_news",
+          "score": 3,
+          "source_name": "The Verge AI",
+          "source_url": "https://theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+          "candidate_urls": [
+            "https://theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
+          ],
+          "n": 6,
+          "status": "offered"
+        },
+        {
+          "title": "McKinsey хочет урезать бесконтрольные траты на ИИ",
+          "what": "McKinsey решила ограничить траты консультантов на ИИ: их использование выросло в 30 раз с января по сентябрь.",
+          "why": "Счёт за токены моделей может расти быстрее пользы, поэтому командам нужны лимиты и учёт расходов.",
+          "category": "big_news",
+          "score": 3,
+          "source_name": "Financial Times (через Techmeme)",
+          "source_url": "https://techmeme.com/261223/p11#a261223p11",
+          "candidate_urls": [
+            "https://techmeme.com/261223/p11#a261223p11"
+          ],
+          "n": 7,
+          "status": "offered"
+        },
+        {
+          "title": "Cloudflare убрала обещание не обучать ИИ на данных клиентов",
+          "what": "На странице Cloudflare про ответственный ИИ пропала фраза, что компания не обучает языковые модели на данных клиентов.",
+          "why": "Пример, почему стоит читать условия о данных у поставщиков и следить за их изменениями.",
+          "category": "big_news",
+          "score": 3,
+          "source_name": "Hacker News",
+          "source_url": "https://news.ycombinator.com/item?id=51016411",
+          "candidate_urls": [
+            "https://news.ycombinator.com/item?id=51016411"
           ],
           "n": 8,
           "status": "offered"
