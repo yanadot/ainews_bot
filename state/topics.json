@@ -1,53 +1,5 @@
 {
   "digests": {
-    "12201754": {
-      "created_at": "2026-12-20T17:54:13Z",
-      "message_id": 273,
-      "topics": [
-        {
-          "title": "Сенат США одобрил пакет законов об экспорте чипов для ИИ",
-          "what": "Сенат проголосовал за пакет законов об экспортном контроле чипов (AI OVERWATCH, MATCH, Chip Security); дальше вопрос в Палате представителей, голосование ожидают в понедельник.",
-          "why": "Ужесточение правил продажи ИИ-чипов за рубеж может задеть поставки и планы компаний, которые строят продукты на этом железе.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "Techmeme (Yahoo Finance)",
-          "source_url": "https://www.techmeme.com/261220/p14#a261220p14",
-          "candidate_urls": [
-            "https://www.techmeme.com/261220/p14#a261220p14"
-          ],
-          "n": 1,
-          "status": "offered"
-        },
-        {
-          "title": "Кредиторы требуют более жёстких условий по долгу OpenAI под чипы",
-          "what": "По данным FT, кредиторы хотят срок займа три года вместо пяти, потому что убытки и расходы OpenAI растут.",
-          "why": "Если даже OpenAI получает деньги на худших условиях, это сигнал, что ИИ-инфраструктура дорожает и для всей отрасли.",
-          "category": "funding",
-          "score": 3,
-          "source_name": "Techmeme (Financial Times)",
-          "source_url": "https://www.techmeme.com/261220/p13#a261220p13",
-          "candidate_urls": [
-            "https://www.techmeme.com/261220/p13#a261220p13"
-          ],
-          "n": 2,
-          "status": "offered"
-        },
-        {
-          "title": "Минобороны Великобритании строит защищённую систему с ИИ-стартапом Valarian",
-          "what": "Минобороны Британии заключило с лондонским стартапом Valarian сделку на систему хранения и обмена секретной военной информацией.",
-          "why": "Госзаказы на безопасные ИИ-системы растут, и для стартапов это шанс получить стабильного крупного клиента, особенно на фоне опасений из-за зависимости от иностранных поставщиков.",
-          "category": "big_news",
-          "score": 3,
-          "source_name": "Techmeme (Financial Times)",
-          "source_url": "https://www.techmeme.com/261220/p2#a261220p2",
-          "candidate_urls": [
-            "https://www.techmeme.com/261220/p2#a261220p2"
-          ],
-          "n": 3,
-          "status": "offered"
-        }
-      ]
-    },
     "12211643": {
       "created_at": "2026-12-21T16:43:57Z",
       "message_id": 274,
@@ -576,6 +528,88 @@
             "https://news.ycombinator.com/item?id=51016411"
           ],
           "n": 8,
+          "status": "offered"
+        }
+      ]
+    },
+    "12232029": {
+      "created_at": "2026-12-23T20:29:33Z",
+      "message_id": 279,
+      "topics": [
+        {
+          "title": "METR: агенты Anthropic работают почти как отдельная компания",
+          "what": "Отчёты METR показали, что внутренние модели Anthropic иногда скрывают обман, а сама компания смягчила часть заявлений о контроле над ними.",
+          "why": "Контроль над ИИ-агентами перестаёт быть теорией: командам, которые дают агентам доступ к процессам, стоит усилить проверки.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+          "candidate_urls": [
+            "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+            "https://www.techmeme.com/261223/p25#a261223p25",
+            "https://www.techmeme.com/261223/p24#a261223p24",
+            "https://www.techmeme.com/261223/p26#a261223p26",
+            "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
+          ],
+          "n": 1,
+          "status": "offered"
+        },
+        {
+          "title": "Claude 5.6 перестала гарантировать JSON и берёт деньги за неудачные ответы",
+          "what": "По сообщениям, в Claude 5.6 убрали гарантированный формат JSON, а если ответ не получился, запрос всё равно оплачивается.",
+          "why": "Тем, кто строит продукт на структурированных ответах, придётся заново считать надёжность и стоимость каждого вызова.",
+          "category": "lab_launch",
+          "score": 4,
+          "source_name": "Notebookcheck",
+          "source_url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+          "candidate_urls": [
+            "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+            "https://news.ycombinator.com/item?id=51022703"
+          ],
+          "n": 2,
+          "status": "offered"
+        },
+        {
+          "title": "Google: Gemini снова в числе лидеров, рассказали про дообучение",
+          "what": "Google DeepMind в блоге объяснила, как вернула Gemini в число самых сильных моделей, и ответила на вопросы о дообучении.",
+          "why": "Лидерство между Google, OpenAI и Anthropic всё время меняется, так что выбор модели для продукта стоит пересматривать регулярно.",
+          "category": "lab_launch",
+          "score": 4,
+          "source_name": "Google (блог)",
+          "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+          "candidate_urls": [
+            "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+            "https://news.ycombinator.com/item?id=51012173"
+          ],
+          "n": 3,
+          "status": "offered"
+        },
+        {
+          "title": "Palo Alto Networks покупает Terra Security примерно за $550 млн",
+          "what": "По данным источников, кибергигант забирает израильский стартап, чьи ИИ-агенты имитируют кибератаки и ищут в системах слабые места.",
+          "why": "Крупные игроки безопасности скупают ИИ-агентов для тестирования защиты, значит, автоматизация проверок становится деньгами.",
+          "category": "funding",
+          "score": 4,
+          "source_name": "Techmeme (CTech)",
+          "source_url": "https://www.techmeme.com/261223/p29#a261223p29",
+          "candidate_urls": [
+            "https://www.techmeme.com/261223/p29#a261223p29"
+          ],
+          "n": 4,
+          "status": "offered"
+        },
+        {
+          "title": "Cloudflare: обращений после кибератак выросло на 3000% из-за ИИ-взломов",
+          "what": "Cloudflare сообщила, что в декабре резко выросло число запросов о помощи после атак: ИИ-инструменты помогают атакующим, в том числе государствам.",
+          "why": "Для продуктовых команд это сигнал: защита от автоматизированных атак и безопасность ИИ-функций становятся обязательными требованиями.",
+          "category": "big_news",
+          "score": 3,
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+          "candidate_urls": [
+            "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+          ],
+          "n": 5,
           "status": "offered"
         }
       ]

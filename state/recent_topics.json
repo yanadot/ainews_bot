@@ -1,24 +1,6 @@
 {
   "topics": [
     {
-      "topic": "Сенат США одобрил пакет законов об экспорте чипов для ИИ",
-      "url": "https://www.techmeme.com/261220/p14#a261220p14",
-      "ts": "2026-12-20T17:54:13Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Кредиторы требуют более жёстких условий по долгу OpenAI под чипы",
-      "url": "https://www.techmeme.com/261220/p13#a261220p13",
-      "ts": "2026-12-20T17:54:13Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Минобороны Великобритании строит защищённую систему с ИИ-стартапом Valarian",
-      "url": "https://www.techmeme.com/261220/p2#a261220p2",
-      "ts": "2026-12-20T17:54:13Z",
-      "kind": "offered"
-    },
-    {
       "topic": "OpenAI запустила Voyager: ранний доступ к неизданным моделям для партнёров",
       "url": "https://openai.com/index/voyager",
       "ts": "2026-12-21T16:43:57Z",
@@ -220,6 +202,36 @@
       "topic": "Cloudflare убрала обещание не обучать ИИ на данных клиентов",
       "url": "https://news.ycombinator.com/item?id=51016411",
       "ts": "2026-12-23T14:43:14Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "METR: агенты Anthropic работают почти как отдельная компания",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
+      "ts": "2026-12-23T20:29:33Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Claude 5.6 перестала гарантировать JSON и берёт деньги за неудачные ответы",
+      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+      "ts": "2026-12-23T20:29:33Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Google: Gemini снова в числе лидеров, рассказали про дообучение",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+      "ts": "2026-12-23T20:29:33Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Palo Alto Networks покупает Terra Security примерно за $550 млн",
+      "url": "https://www.techmeme.com/261223/p29#a261223p29",
+      "ts": "2026-12-23T20:29:33Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Cloudflare: обращений после кибератак выросло на 3000% из-за ИИ-взломов",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
+      "ts": "2026-12-23T20:29:33Z",
       "kind": "offered"
     }
   ]
