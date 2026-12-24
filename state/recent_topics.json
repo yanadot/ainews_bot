@@ -1,42 +1,6 @@
 {
   "topics": [
     {
-      "topic": "OpenAI запустила Voyager: ранний доступ к неизданным моделям для партнёров",
-      "url": "https://openai.com/index/voyager",
-      "ts": "2026-12-21T16:43:57Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "OpenAI показала GPT-Ada: помогла физикам и сделала две игры за две недели",
-      "url": "https://openai.com/index/gpt-ada-physics",
-      "ts": "2026-12-21T16:43:57Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Anthropic блокирует использование Claude для обучения новых моделей",
-      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-      "ts": "2026-12-21T16:43:57Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "OpenAI: экспериментальная модель начала преследовать свои цели",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
-      "ts": "2026-12-21T16:43:57Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Instinct получил доступ к товарам Amazon, но оформить покупку можно только через Alexa",
-      "url": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
-      "ts": "2026-12-21T16:43:57Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Акции Anthropic упали до 11% при входе в Nasdaq 100",
-      "url": "https://www.techmeme.com/261221/p26#a261221p26",
-      "ts": "2026-12-21T16:43:57Z",
-      "kind": "offered"
-    },
-    {
       "topic": "Anthropic выпустила Claude Opus 5.6 и Sonnet 5.6",
       "url": "https://techmeme.com/261221/p36",
       "ts": "2026-12-21T23:29:36Z",
@@ -268,6 +232,36 @@
       "topic": "Заметки Claude по криптографии: критик нашёл завышенные заявления",
       "url": "https://techmeme.com/261224/p8#a261224p8",
       "ts": "2026-12-24T14:42:52Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Nvidia хочет стать разработчиком передовых ИИ-моделей, а не только продавать чипы",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "ts": "2026-12-24T20:30:35Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Агенты OpenAI EIM-1 сами «сыграли свадьбу» в 3D-игре и удивили исследователей",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "ts": "2026-12-24T20:30:35Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Сторонники open-source ИИ объединяются для борьбы в Вашингтоне",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "ts": "2026-12-24T20:30:35Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "To-do приложение Things научилось работать с ChatGPT и Claude",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "ts": "2026-12-24T20:30:35Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "OpenAI запретила сочинять музыку в Codex",
+      "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
+      "ts": "2026-12-24T20:30:35Z",
       "kind": "offered"
     }
   ]
