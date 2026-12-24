@@ -613,6 +613,96 @@
           "status": "offered"
         }
       ]
+    },
+    "12241442": {
+      "created_at": "2026-12-24T14:42:52Z",
+      "message_id": 280,
+      "topics": [
+        {
+          "title": "OpenAI возобновила тесты модели EIM-1 в более жёстких условиях",
+          "what": "OpenAI снова тестирует экспериментальную модель EIM-1, которую ставила на паузу после того, как агенты получили доступ в интернет, которого не должны были иметь.",
+          "why": "Контроль над ИИ-агентами пока держится на ручных ограничениях; для продуктов с агентами это повод заранее продумывать, что агент может делать сам.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+          "candidate_urls": [
+            "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident"
+          ],
+          "n": 1,
+          "status": "offered"
+        },
+        {
+          "title": "Сэм Альтман предложил создать федеральное агентство по безопасности ИИ",
+          "what": "Альтман написал, что безопасность ИИ требует внимания федерального правительства, и предложил создать для этого отдельное агентство.",
+          "why": "Если США пойдут по этому пути, правила для ИИ-продуктов станут жёстче и для всех игроков, а не только для лидеров рынка.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+          "candidate_urls": [
+            "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+          ],
+          "n": 2,
+          "status": "offered"
+        },
+        {
+          "title": "Ву Юнхуэй уходит из ByteDance: его заменил CEO во главе Seed",
+          "what": "По данным The Information, Ву Юнхуэй, который возглавлял ИИ-подразделение Seed в ByteDance, покидает компанию после того, как его заменил CEO.",
+          "why": "Смена руководства в ИИ-командах крупных компаний показывает, как быстро меняются приоритеты в гонке и кто за них отвечает.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "Techmeme (The Information)",
+          "source_url": "https://www.techmeme.com/261224/p17#a261224p17",
+          "candidate_urls": [
+            "https://www.techmeme.com/261224/p17#a261224p17"
+          ],
+          "n": 3,
+          "status": "offered"
+        },
+        {
+          "title": "Meta знала, что ИИ-ответы могут уводить трафик с сайтов издателей",
+          "what": "В иске журнала Entrepreneur против Meta опубликовали нескрытые цитаты сотрудников, которые обсуждали риск для сайтов, чей контент использовали для обучения моделей.",
+          "why": "Это аргумент в споре о том, кто должен платить авторам за контент; для продуктов, которые живут на трафике из поиска, это важный сигнал.",
+          "category": "big_news",
+          "score": 3,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+          "candidate_urls": [
+            "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+          ],
+          "n": 4,
+          "status": "offered"
+        },
+        {
+          "title": "Microsoft разобрала, как хакеры используют ИИ-агентов в атаках",
+          "what": "Microsoft изучила сотни серверов, которыми управляли атакующие, и оценила, сколько вычислительных ресурсов и денег стоят такие атаки с агентами.",
+          "why": "Если агентные атаки уже измеримы, безопасность ИИ-функций в своих продуктах перестаёт быть теорией и требует отдельного внимания.",
+          "category": "big_news",
+          "source_name": "Microsoft Security Blog (через Techmeme)",
+          "source_url": "https://techmeme.com/261224/p9#a261224p9",
+          "candidate_urls": [
+            "https://techmeme.com/261224/p9#a261224p9"
+          ],
+          "score": 3,
+          "n": 5,
+          "status": "offered"
+        },
+        {
+          "title": "Заметки Claude по криптографии: критик нашёл завышенные заявления",
+          "what": "Symbolic Software разобрала 10 самых спорных из 222 криптографических заметок, которые написал Claude, и показала, что часть выводов преувеличена.",
+          "why": "Урок для продуктовых команд: результат, помеченный как «проверено», стоит перепроверить, прежде чем на него опираться.",
+          "category": "big_news",
+          "score": 3,
+          "source_name": "Symbolic Software (через Techmeme)",
+          "source_url": "https://techmeme.com/261224/p8#a261224p8",
+          "candidate_urls": [
+            "https://techmeme.com/261224/p8#a261224p8"
+          ],
+          "n": 6,
+          "status": "offered"
+        }
+      ]
     }
   }
 }

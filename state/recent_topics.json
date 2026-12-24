@@ -233,6 +233,42 @@
       "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
       "ts": "2026-12-23T20:29:33Z",
       "kind": "offered"
+    },
+    {
+      "topic": "OpenAI возобновила тесты модели EIM-1 в более жёстких условиях",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "ts": "2026-12-24T14:42:52Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Сэм Альтман предложил создать федеральное агентство по безопасности ИИ",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "ts": "2026-12-24T14:42:52Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Ву Юнхуэй уходит из ByteDance: его заменил CEO во главе Seed",
+      "url": "https://www.techmeme.com/261224/p17#a261224p17",
+      "ts": "2026-12-24T14:42:52Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Meta знала, что ИИ-ответы могут уводить трафик с сайтов издателей",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+      "ts": "2026-12-24T14:42:52Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Microsoft разобрала, как хакеры используют ИИ-агентов в атаках",
+      "url": "https://techmeme.com/261224/p9#a261224p9",
+      "ts": "2026-12-24T14:42:52Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Заметки Claude по криптографии: критик нашёл завышенные заявления",
+      "url": "https://techmeme.com/261224/p8#a261224p8",
+      "ts": "2026-12-24T14:42:52Z",
+      "kind": "offered"
     }
   ]
 }
