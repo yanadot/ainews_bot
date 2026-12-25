@@ -1,96 +1,5 @@
 {
   "digests": {
-    "12221451": {
-      "created_at": "2026-12-22T14:51:25Z",
-      "message_id": 276,
-      "topics": [
-        {
-          "title": "Anthropic 14 дней не давала новой модели участвовать в исследованиях ИИ",
-          "what": "Anthropic держала новую мощную модель вдали от исследований, которые делают ИИ умнее, и поделилась выводами.",
-          "why": "Axios пишет, что обещание «притормозить» гонку выглядит пустым, пока собственная работа продолжается: вопрос доверия к обещаниям лаб.",
-          "category": "big_news",
-          "score": 5,
-          "source_name": "Anthropic",
-          "source_url": "https://www.anthropic.com/news/piloting-a-speed-limit",
-          "candidate_urls": [
-            "https://www.anthropic.com/news/piloting-a-speed-limit",
-            "https://techmeme.com/261222/p20"
-          ],
-          "n": 1,
-          "status": "offered"
-        },
-        {
-          "title": "Google признала: AI-поиск уводит всё меньше людей на сайты",
-          "what": "Google призналась, что AI-ответы в поиске заметно снижают трафик на сайты-источники; пост с этим в блоге потом удалили.",
-          "why": "Если продукт живёт на поисковом трафике, модель привлечения пользователей меняется уже сейчас.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "The Verge",
-          "source_url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-          "candidate_urls": [
-            "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
-          ],
-          "n": 2,
-          "status": "offered"
-        },
-        {
-          "title": "Pickle поднял $73 млн на AI-ассистента из Южной Кореи",
-          "what": "Команда Pickle из шести человек привлекла Series A; их ассистент стал самым популярным в Корее: 1 млн пользователей за два месяца.",
-          "why": "Небольшая команда с быстрым ростом: пример того, как продукт может набрать массовую аудиторию за короткое время.",
-          "category": "funding",
-          "score": 4,
-          "source_name": "Bloomberg",
-          "source_url": "https://techmeme.com/261222/p19#a261222p19",
-          "candidate_urls": [
-            "https://techmeme.com/261222/p19"
-          ],
-          "n": 3,
-          "status": "offered"
-        },
-        {
-          "title": "The Browser Company закрывает браузер Arc",
-          "what": "Компания, которая сделала Arc, останавливает браузер после более чем пяти лет разработки.",
-          "why": "Компания называет причиной гонку ИИ-безопасности: из-за AI-атак выросло число багфиксов, и поддерживать продукт стало тяжелее.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "The Verge",
-          "source_url": "https://techmeme.com/261222/p26#a261222p26",
-          "candidate_urls": [
-            "https://techmeme.com/261222/p26"
-          ],
-          "n": 4,
-          "status": "offered"
-        },
-        {
-          "title": "Британия ищет союзников для своих суверенных AI-моделей",
-          "what": "По данным FT, чиновники обсуждают совместную разработку ИИ-моделей с другими странами: одной Британии не хватит денег.",
-          "why": "Госзаказ на ИИ смещается к «суверенным» моделям: важный сигнал для продуктов, которые работают с государством.",
-          "category": "big_news",
-          "score": 3,
-          "source_name": "Financial Times",
-          "source_url": "https://techmeme.com/261222/p18#a261222p18",
-          "candidate_urls": [
-            "https://techmeme.com/261222/p18"
-          ],
-          "n": 5,
-          "status": "offered"
-        },
-        {
-          "title": "В Индии просят заблокировать Meta Muse в WhatsApp",
-          "what": "Некоммерческая организация просит регулятора запретить Muse в WhatsApp, если не откроют доступ другим AI-ассистентам.",
-          "why": "Для продуктов, которые встраиваются в мессенджеры, доступ к каналам может стать предметом антимонопольных споров.",
-          "category": "big_news",
-          "score": 3,
-          "source_name": "TechCrunch",
-          "source_url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-          "candidate_urls": [
-            "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/"
-          ],
-          "n": 6,
-          "status": "offered"
-        }
-      ]
-    },
     "12222044": {
       "created_at": "2026-12-22T20:44:14Z",
       "message_id": 277,
@@ -645,6 +554,26 @@
             "https://www.techmeme.com/261225/p6#a261225p6"
           ],
           "n": 4,
+          "status": "offered"
+        }
+      ]
+    },
+    "12252003": {
+      "created_at": "2026-12-25T20:03:48Z",
+      "message_id": 283,
+      "topics": [
+        {
+          "title": "Amazon ведёт переговоры с ИИ-агентами OpenAI и Meta",
+          "what": "По данным FT со ссылкой на источники, Amazon обсуждает подключение к ИИ-агентам OpenAI и Meta, чтобы они рекомендовали её товары.",
+          "why": "Агенты могут стать новым каналом продаж, а Amazon обсуждает условия: в Meta опасаются передачи данных и возможных комиссий.",
+          "category": "big_news",
+          "score": 3,
+          "source_name": "Techmeme (FT)",
+          "source_url": "https://www.techmeme.com/261225/p10#a261225p10",
+          "candidate_urls": [
+            "https://www.techmeme.com/261225/p10#a261225p10"
+          ],
+          "n": 1,
           "status": "offered"
         }
       ]
