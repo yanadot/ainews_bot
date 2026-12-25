@@ -1,36 +1,30 @@
 {
-  "run_at": "2026-12-24T20:30:35Z",
-  "candidates": 13,
+  "run_at": "2026-12-25T14:35:46Z",
+  "candidates": 12,
   "offered": [
     {
       "n": 1,
-      "title": "Nvidia хочет стать разработчиком передовых ИИ-моделей, а не только продавать чипы",
+      "title": "Frontier Model Forum координирует выполнение добровольного соглашения по безопасности ИИ",
       "score": 4,
-      "source_url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda"
+      "source_url": "https://www.techmeme.com/261225/p7#a261225p7"
     },
     {
       "n": 2,
-      "title": "Агенты OpenAI EIM-1 сами «сыграли свадьбу» в 3D-игре и удивили исследователей",
+      "title": "Корейская таможня: предполагаемый взлом с помощью ИИ, данные около 860 тысяч человек",
       "score": 4,
-      "source_url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+      "source_url": "https://www.techmeme.com/261225/p5#a261225p5"
     },
     {
       "n": 3,
-      "title": "Сторонники open-source ИИ объединяются для борьбы в Вашингтоне",
+      "title": "Supermicro: от давнего партнёра Nvidia до обвинений в контрабанде чипов в Китай",
       "score": 4,
-      "source_url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight"
+      "source_url": "https://www.techmeme.com/261225/p1#a261225p1"
     },
     {
       "n": 4,
-      "title": "To-do приложение Things научилось работать с ChatGPT и Claude",
+      "title": "Plaud поднял $73 млн при оценке $1 млрд",
       "score": 3,
-      "source_url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
-    },
-    {
-      "n": 5,
-      "title": "OpenAI запретила сочинять музыку в Codex",
-      "score": 3,
-      "source_url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a"
+      "source_url": "https://www.techmeme.com/261225/p6#a261225p6"
     }
   ]
 }

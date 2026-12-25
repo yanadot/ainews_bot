@@ -1,104 +1,5 @@
 {
   "digests": {
-    "12212329": {
-      "created_at": "2026-12-21T23:29:36Z",
-      "message_id": 275,
-      "topics": [
-        {
-          "title": "Anthropic выпустила Claude Opus 5.6 и Sonnet 5.6",
-          "what": "Новые версии Claude для кода, анализа и дизайна; по словам Anthropic, заметно умнее прошлых, цены прежние.",
-          "why": "Opus 5.6 вышла на первое место в независимом рейтинге моделей, а стоимость задачи ниже, чем у конкурентов, это давление на остальные лаборатории.",
-          "category": "lab_launch",
-          "score": 5,
-          "source_name": "Anthropic",
-          "source_url": "https://techmeme.com/261221/p36",
-          "candidate_urls": [
-            "https://techmeme.com/261221/p36",
-            "https://techmeme.com/261221/p38",
-            "https://techmeme.com/261221/p45",
-            "https://techmeme.com/261221/p40",
-            "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-            "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
-          ],
-          "n": 1,
-          "status": "offered"
-        },
-        {
-          "title": "Конгресс США принял пакет законов об экспорте чипов для ИИ",
-          "what": "Палата представителей проголосовала 331 к 0 за пакет, который ограничивает доступ Китая к продвинутым чипам; теперь он идёт к Трампу.",
-          "why": "Закон принимали после скандала вокруг Nvidia, и он задаёт правила для всех, кто покупает или делает ИИ-железо и облачные сервисы.",
-          "category": "big_news",
-          "score": 5,
-          "source_name": "CNBC",
-          "source_url": "https://techmeme.com/261221/p42",
-          "candidate_urls": [
-            "https://techmeme.com/261221/p42",
-            "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-            "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/"
-          ],
-          "n": 2,
-          "status": "offered"
-        },
-        {
-          "title": "OpenAI выпустила GPT-6.2 Cyber для поиска уязвимостей",
-          "what": "Модель для поиска дыр в безопасности и исправления багов; пока доступна только отобранным клиентам через Daybreak Red.",
-          "why": "Ограничения мешали защитникам, и OpenAI частично их смягчает, это может стать стандартом для продуктов в безопасности.",
-          "category": "lab_launch",
-          "score": 4,
-          "source_name": "OpenAI",
-          "source_url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-          "candidate_urls": [
-            "https://openai.com/index/introducing-gpt-6-2-cyber",
-            "https://techmeme.com/261221/p41",
-            "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/"
-          ],
-          "n": 3,
-          "status": "offered"
-        },
-        {
-          "title": "Сатья Наделла раскритиковал ИИ-лаборатории за кибер-кризис",
-          "what": "Глава Microsoft в личном блоге упрекнул AI-компании в том, что они сами создали угрозы безопасности и теперь на этом зарабатывают.",
-          "why": "Критику пишет один из крупнейших партнёров и инвесторов отрасли, и это сигнал, как корпорации будут относиться к ИИ-продуктам безопасности.",
-          "category": "big_news",
-          "score": 3,
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-          "candidate_urls": [
-            "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/"
-          ],
-          "n": 4,
-          "status": "offered"
-        },
-        {
-          "title": "Исследователь DeepMind Нил Нанда ушёл из Google из-за темпов ИИ",
-          "what": "Специалист по интерпретируемости моделей уволился и призвал государство замедлить разработку передового ИИ.",
-          "why": "Это уже не первый уход из Google по этой причине, и в команды безопасности всё чаще заходит вопрос, успевают ли существующие механизмы контроля.",
-          "category": "big_news",
-          "score": 3,
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-          "candidate_urls": [
-            "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/"
-          ],
-          "n": 5,
-          "status": "offered"
-        },
-        {
-          "title": "Meta запустила Muse Network: ИИ-агенты общаются между собой",
-          "what": "Агенты Muse пользователей могут работать вместе с агентами семьи, друзей и коллег: сверять календари и координировать планы.",
-          "why": "Это попытка сделать из личного ассистента сеть, где агенты договариваются друг с другом, а не только с человеком, и это новый формат для продуктов.",
-          "category": "lab_launch",
-          "score": 3,
-          "source_name": "Meta Newsroom",
-          "source_url": "https://techmeme.com/261221/p39",
-          "candidate_urls": [
-            "https://techmeme.com/261221/p39"
-          ],
-          "n": 6,
-          "status": "offered"
-        }
-      ]
-    },
     "12221451": {
       "created_at": "2026-12-22T14:51:25Z",
       "message_id": 276,
@@ -682,6 +583,68 @@
             "https://news.ycombinator.com/item?id=51036911"
           ],
           "n": 5,
+          "status": "offered"
+        }
+      ]
+    },
+    "12251435": {
+      "created_at": "2026-12-25T14:35:46Z",
+      "message_id": 282,
+      "topics": [
+        {
+          "title": "Frontier Model Forum координирует выполнение добровольного соглашения по безопасности ИИ",
+          "what": "По данным The Information, отраслевая организация Frontier Model Forum помогает AI-компаниям выполнять добровольное соглашение с Трампом по безопасности и нанимает внешних юристов, чтобы формализовать работу.",
+          "why": "Добровольные правила начинают обрастать процессами и юристами, значит продуктовым командам стоит ждать требований по безопасности и отчётности.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "The Information (через Techmeme)",
+          "source_url": "https://www.techmeme.com/261225/p7#a261225p7",
+          "candidate_urls": [
+            "https://www.techmeme.com/261225/p7#a261225p7"
+          ],
+          "n": 1,
+          "status": "offered"
+        },
+        {
+          "title": "Корейская таможня: предполагаемый взлом с помощью ИИ, данные около 860 тысяч человек",
+          "what": "Таможенная служба Южной Кореи заявила, что предполагаемый взлом с использованием ИИ затронул онлайн-систему деклараций путешественников; по оценке, утекли данные около 860 тысяч человек.",
+          "why": "Пример того, как ИИ может снизить порог для атак на госсервисы; для любого продукта с персональными данными это повод пересмотреть защиту.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "Reuters (через Techmeme)",
+          "source_url": "https://www.techmeme.com/261225/p5#a261225p5",
+          "candidate_urls": [
+            "https://www.techmeme.com/261225/p5#a261225p5"
+          ],
+          "n": 2,
+          "status": "offered"
+        },
+        {
+          "title": "Supermicro: от давнего партнёра Nvidia до обвинений в контрабанде чипов в Китай",
+          "what": "New York Times разбирает, как Supermicro, один из старейших крупных клиентов Nvidia, оказалась под обвинениями США в содействии контрабанде чипов в Китай.",
+          "why": "Поставщики железа для ИИ попадают под давление санкций, и это риск для всей цепочки поставок вычислений и цен на чипы.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "New York Times (через Techmeme)",
+          "source_url": "https://www.techmeme.com/261225/p1#a261225p1",
+          "candidate_urls": [
+            "https://www.techmeme.com/261225/p1#a261225p1"
+          ],
+          "n": 3,
+          "status": "offered"
+        },
+        {
+          "title": "Plaud поднял $73 млн при оценке $1 млрд",
+          "what": "Производитель ИИ-диктофонов Plaud привлёк серию A на $73 млн от Vertex и Carbide; по данным Inc, у компании 3 млн пользователей и 8 тысяч бизнес-клиентов.",
+          "why": "Железо с ИИ конкурирует с приложениями вроде Granola, и это хороший кейс для тех, кто делает продукты не только в браузере или приложении.",
+          "category": "funding",
+          "score": 3,
+          "source_name": "Inc (через Techmeme)",
+          "source_url": "https://www.techmeme.com/261225/p6#a261225p6",
+          "candidate_urls": [
+            "https://www.techmeme.com/261225/p6#a261225p6"
+          ],
+          "n": 4,
           "status": "offered"
         }
       ]
