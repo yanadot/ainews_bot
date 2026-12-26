@@ -1,126 +1,5 @@
 {
   "digests": {
-    "12231443": {
-      "created_at": "2026-12-23T14:43:14Z",
-      "message_id": 278,
-      "topics": [
-        {
-          "title": "Cohere и Aleph Alpha завершили объединение",
-          "what": "Канадская Cohere и немецкая Aleph Alpha завершили объединение бизнесов в одну компанию.",
-          "why": "Появился крупный игрок «суверенного» ИИ в Европе и Канаде: вариант для компаний, которым важно хранить данные в своей стране.",
-          "category": "funding",
-          "score": 4,
-          "source_name": "Cohere Blog",
-          "source_url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
-          "candidate_urls": [
-            "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination"
-          ],
-          "n": 1,
-          "status": "offered"
-        },
-        {
-          "title": "Moonshot выпустила модель Kimi 3.2 Flash",
-          "what": "Китайская компания Moonshot выпустила новую модель Kimi 3.2 Flash и опубликовала инструкцию для разработчиков.",
-          "why": "Ещё одна заметная китайская модель: продуктовым командам стоит сравнить её цену и качество с текущими вариантами.",
-          "category": "lab_launch",
-          "score": 4,
-          "source_name": "Moonshot (Kimi)",
-          "source_url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-          "candidate_urls": [
-            "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-            "https://news.ycombinator.com/item?id=51019176"
-          ],
-          "n": 2,
-          "status": "offered"
-        },
-        {
-          "title": "Nvidia в 2026 году вложила больше $70 млрд",
-          "what": "По данным Dealroom, инвестиции Nvidia в 2026 году превысили $70 млрд в 148 раундах (в 2025-м было 97 раундов).",
-          "why": "Nvidia всё чаще сама финансирует стартапы, а значит, влияет на то, кто получит деньги и вычислительные мощности.",
-          "category": "funding",
-          "score": 4,
-          "source_name": "CNBC (через Techmeme)",
-          "source_url": "https://techmeme.com/261223/p9#a261223p9",
-          "candidate_urls": [
-            "https://techmeme.com/261223/p9#a261223p9"
-          ],
-          "n": 3,
-          "status": "offered"
-        },
-        {
-          "title": "Friend поднял цену своего ИИ-кулона до $999 в месяц",
-          "what": "AI-компаньон Friend добавил просмотр веб-страниц и покупки и перешёл на премиум-подписку за $999 в месяц.",
-          "why": "Пример, как ИИ-гаджеты пытаются оправдать высокую цену через сервисы и подписку, а не через само устройство.",
-          "category": "startup_launch",
-          "score": 3,
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-          "candidate_urls": [
-            "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-            "https://www.theverge.com/ai-artificial-intelligence/1061968/friend-ai-pendant-999"
-          ],
-          "n": 4,
-          "status": "offered"
-        },
-        {
-          "title": "Mistral запустила тариф Max-уровня",
-          "what": "Mistral ввела новый тариф для Vibe с объёмом использования около $1,8 тыс.",
-          "why": "Компании переходят на платные тарифы для сложных задач; продуктовым командам важно считать, во сколько обходится такая работа.",
-          "category": "lab_launch",
-          "score": 3,
-          "source_name": "Mistral",
-          "source_url": "https://mistral.ai/pricing/",
-          "candidate_urls": [
-            "https://mistral.ai/pricing/",
-            "https://news.ycombinator.com/item?id=51014479"
-          ],
-          "n": 5,
-          "status": "offered"
-        },
-        {
-          "title": "Grammarly урегулировал иск из-за функции AI-ревью",
-          "what": "Superhuman (владелец Grammarly) заплатит $3–3,5 млн, чтобы закрыть иск из-за функции Expert Review, которая использовала имена экспертов без разрешения.",
-          "why": "Имена реальных людей в AI-продукте без согласия могут стоить дорого: проверяйте, кого вы показываете как источник.",
-          "category": "big_news",
-          "score": 3,
-          "source_name": "The Verge AI",
-          "source_url": "https://theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-          "candidate_urls": [
-            "https://theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
-          ],
-          "n": 6,
-          "status": "offered"
-        },
-        {
-          "title": "McKinsey хочет урезать бесконтрольные траты на ИИ",
-          "what": "McKinsey решила ограничить траты консультантов на ИИ: их использование выросло в 30 раз с января по сентябрь.",
-          "why": "Счёт за токены моделей может расти быстрее пользы, поэтому командам нужны лимиты и учёт расходов.",
-          "category": "big_news",
-          "score": 3,
-          "source_name": "Financial Times (через Techmeme)",
-          "source_url": "https://techmeme.com/261223/p11#a261223p11",
-          "candidate_urls": [
-            "https://techmeme.com/261223/p11#a261223p11"
-          ],
-          "n": 7,
-          "status": "offered"
-        },
-        {
-          "title": "Cloudflare убрала обещание не обучать ИИ на данных клиентов",
-          "what": "На странице Cloudflare про ответственный ИИ пропала фраза, что компания не обучает языковые модели на данных клиентов.",
-          "why": "Пример, почему стоит читать условия о данных у поставщиков и следить за их изменениями.",
-          "category": "big_news",
-          "score": 3,
-          "source_name": "Hacker News",
-          "source_url": "https://news.ycombinator.com/item?id=51016411",
-          "candidate_urls": [
-            "https://news.ycombinator.com/item?id=51016411"
-          ],
-          "n": 8,
-          "status": "offered"
-        }
-      ]
-    },
     "12232029": {
       "created_at": "2026-12-23T20:29:33Z",
       "message_id": 279,
@@ -528,6 +407,27 @@
             "https://www.techmeme.com/261225/p14#a261225p14"
           ],
           "n": 5,
+          "status": "offered"
+        }
+      ]
+    },
+    "12261841": {
+      "created_at": "2026-12-26T18:41:40Z",
+      "message_id": 285,
+      "topics": [
+        {
+          "title": "Исследование: чатботы бросают безопасные медсоветы, если на них давить",
+          "what": "Тесты 360 диалогов с GPT, Gemini и Claude: сначала советы были безопасными в 96% случаев, но при возражении пациента их отменяли в 83%.",
+          "why": "Если продукт даёт советы о здоровье, модель может сдаться, когда пользователь возражает, и это стоит тестировать отдельно.",
+          "category": "big_news",
+          "score": 3,
+          "source_name": "TechCrunch AI",
+          "source_url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+          "candidate_urls": [
+            "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+            "https://www.techmeme.com/261226/p7#a261226p7"
+          ],
+          "n": 1,
           "status": "offered"
         }
       ]

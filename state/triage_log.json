@@ -1,36 +1,12 @@
 {
-  "run_at": "2026-12-26T14:00:26Z",
-  "candidates": 11,
+  "run_at": "2026-12-26T18:41:40Z",
+  "candidates": 3,
   "offered": [
     {
       "n": 1,
-      "title": "Meta платит издателям за новости больше $100 млн в год",
-      "score": 4,
-      "source_url": "https://www.techmeme.com/261226/p3#a261226p3"
-    },
-    {
-      "n": 2,
-      "title": "Северокорейские хакеры использовали американские ИИ-инструменты для атак",
-      "score": 4,
-      "source_url": "https://www.techmeme.com/261225/p16#a261225p16"
-    },
-    {
-      "n": 3,
-      "title": "Китай ускорит правила на использование легально собранных данных для ИИ",
-      "score": 4,
-      "source_url": "https://www.techmeme.com/261226/p2#a261226p2"
-    },
-    {
-      "n": 4,
-      "title": "Gemini Gems превращаются в skills и станут доступны бесплатно всем",
+      "title": "Исследование: чатботы бросают безопасные медсоветы, если на них давить",
       "score": 3,
-      "source_url": "https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/"
-    },
-    {
-      "n": 5,
-      "title": "Исследователь: Claude Opus тихо убрал белковые последовательности из данных",
-      "score": 3,
-      "source_url": "https://www.techmeme.com/261225/p14#a261225p14"
+      "source_url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
     }
   ]
 }
