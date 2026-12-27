@@ -1,42 +1,6 @@
 {
   "topics": [
     {
-      "topic": "OpenAI возобновила тесты модели EIM-1 в более жёстких условиях",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
-      "ts": "2026-12-24T14:42:52Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Сэм Альтман предложил создать федеральное агентство по безопасности ИИ",
-      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "ts": "2026-12-24T14:42:52Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Ву Юнхуэй уходит из ByteDance: его заменил CEO во главе Seed",
-      "url": "https://www.techmeme.com/261224/p17#a261224p17",
-      "ts": "2026-12-24T14:42:52Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Meta знала, что ИИ-ответы могут уводить трафик с сайтов издателей",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
-      "ts": "2026-12-24T14:42:52Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Microsoft разобрала, как хакеры используют ИИ-агентов в атаках",
-      "url": "https://techmeme.com/261224/p9#a261224p9",
-      "ts": "2026-12-24T14:42:52Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Заметки Claude по криптографии: критик нашёл завышенные заявления",
-      "url": "https://techmeme.com/261224/p8#a261224p8",
-      "ts": "2026-12-24T14:42:52Z",
-      "kind": "offered"
-    },
-    {
       "topic": "Nvidia хочет стать разработчиком передовых ИИ-моделей, а не только продавать чипы",
       "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
       "ts": "2026-12-24T20:30:35Z",
@@ -148,6 +112,18 @@
       "topic": "Хакеры с ИИ атаковали платёжные системы в Китае",
       "url": "https://www.techmeme.com/261227/p5#a261227p5",
       "ts": "2026-12-27T14:17:56Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Больница во Флориде остановила IT-системы из-за атаки с ИИ-инструментом ARTEX",
+      "url": "https://www.techmeme.com/261227/p10#a261227p10",
+      "ts": "2026-12-27T19:01:18Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Google закрывает Gemini для взлома криптографии",
+      "url": "https://www.techmeme.com/261227/p9#a261227p9",
+      "ts": "2026-12-27T19:01:18Z",
       "kind": "offered"
     }
   ]

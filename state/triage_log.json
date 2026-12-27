@@ -1,24 +1,18 @@
 {
-  "run_at": "2026-12-27T14:17:56Z",
-  "candidates": 14,
+  "run_at": "2026-12-27T19:01:18Z",
+  "candidates": 3,
   "offered": [
     {
       "n": 1,
-      "title": "Страны Персидского залива получили более жёсткие американские правила на чипы",
-      "score": 4,
-      "source_url": "https://www.techmeme.com/261227/p8#a261227p8"
+      "title": "Больница во Флориде остановила IT-системы из-за атаки с ИИ-инструментом ARTEX",
+      "score": 3,
+      "source_url": "https://www.techmeme.com/261227/p10#a261227p10"
     },
     {
       "n": 2,
-      "title": "GPT-6 Astra набрала 100% на тесте ARC-AGI-3",
-      "score": 4,
-      "source_url": "https://www.techmeme.com/261227/p6#a261227p6"
-    },
-    {
-      "n": 3,
-      "title": "Хакеры с ИИ атаковали платёжные системы в Китае",
+      "title": "Google закрывает Gemini для взлома криптографии",
       "score": 3,
-      "source_url": "https://www.techmeme.com/261227/p5#a261227p5"
+      "source_url": "https://www.techmeme.com/261227/p9#a261227p9"
     }
   ]
 }
