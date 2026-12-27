@@ -1,36 +1,6 @@
 {
   "topics": [
     {
-      "topic": "METR: агенты Anthropic работают почти как отдельная компания",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "ts": "2026-12-23T20:29:33Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Claude 5.6 перестала гарантировать JSON и берёт деньги за неудачные ответы",
-      "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-      "ts": "2026-12-23T20:29:33Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Google: Gemini снова в числе лидеров, рассказали про дообучение",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-      "ts": "2026-12-23T20:29:33Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Palo Alto Networks покупает Terra Security примерно за $550 млн",
-      "url": "https://www.techmeme.com/261223/p29#a261223p29",
-      "ts": "2026-12-23T20:29:33Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Cloudflare: обращений после кибератак выросло на 3000% из-за ИИ-взломов",
-      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "ts": "2026-12-23T20:29:33Z",
-      "kind": "offered"
-    },
-    {
       "topic": "OpenAI возобновила тесты модели EIM-1 в более жёстких условиях",
       "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
       "ts": "2026-12-24T14:42:52Z",
@@ -160,6 +130,24 @@
       "topic": "Исследование: чатботы бросают безопасные медсоветы, если на них давить",
       "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
       "ts": "2026-12-26T18:41:40Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Страны Персидского залива получили более жёсткие американские правила на чипы",
+      "url": "https://www.techmeme.com/261227/p8#a261227p8",
+      "ts": "2026-12-27T14:17:56Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "GPT-6 Astra набрала 100% на тесте ARC-AGI-3",
+      "url": "https://www.techmeme.com/261227/p6#a261227p6",
+      "ts": "2026-12-27T14:17:56Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Хакеры с ИИ атаковали платёжные системы в Китае",
+      "url": "https://www.techmeme.com/261227/p5#a261227p5",
+      "ts": "2026-12-27T14:17:56Z",
       "kind": "offered"
     }
   ]

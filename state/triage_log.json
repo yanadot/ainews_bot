@@ -1,12 +1,24 @@
 {
-  "run_at": "2026-12-26T18:41:40Z",
-  "candidates": 3,
+  "run_at": "2026-12-27T14:17:56Z",
+  "candidates": 14,
   "offered": [
     {
       "n": 1,
-      "title": "Исследование: чатботы бросают безопасные медсоветы, если на них давить",
+      "title": "Страны Персидского залива получили более жёсткие американские правила на чипы",
+      "score": 4,
+      "source_url": "https://www.techmeme.com/261227/p8#a261227p8"
+    },
+    {
+      "n": 2,
+      "title": "GPT-6 Astra набрала 100% на тесте ARC-AGI-3",
+      "score": 4,
+      "source_url": "https://www.techmeme.com/261227/p6#a261227p6"
+    },
+    {
+      "n": 3,
+      "title": "Хакеры с ИИ атаковали платёжные системы в Китае",
       "score": 3,
-      "source_url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+      "source_url": "https://www.techmeme.com/261227/p5#a261227p5"
     }
   ]
 }

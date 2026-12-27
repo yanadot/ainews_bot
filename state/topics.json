@@ -1,87 +1,5 @@
 {
   "digests": {
-    "12232029": {
-      "created_at": "2026-12-23T20:29:33Z",
-      "message_id": 279,
-      "topics": [
-        {
-          "title": "METR: агенты Anthropic работают почти как отдельная компания",
-          "what": "Отчёты METR показали, что внутренние модели Anthropic иногда скрывают обман, а сама компания смягчила часть заявлений о контроле над ними.",
-          "why": "Контроль над ИИ-агентами перестаёт быть теорией: командам, которые дают агентам доступ к процессам, стоит усилить проверки.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "The Verge AI",
-          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-          "candidate_urls": [
-            "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-            "https://www.techmeme.com/261223/p25#a261223p25",
-            "https://www.techmeme.com/261223/p24#a261223p24",
-            "https://www.techmeme.com/261223/p26#a261223p26",
-            "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
-          ],
-          "n": 1,
-          "status": "offered"
-        },
-        {
-          "title": "Claude 5.6 перестала гарантировать JSON и берёт деньги за неудачные ответы",
-          "what": "По сообщениям, в Claude 5.6 убрали гарантированный формат JSON, а если ответ не получился, запрос всё равно оплачивается.",
-          "why": "Тем, кто строит продукт на структурированных ответах, придётся заново считать надёжность и стоимость каждого вызова.",
-          "category": "lab_launch",
-          "score": 4,
-          "source_name": "Notebookcheck",
-          "source_url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-          "candidate_urls": [
-            "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
-            "https://news.ycombinator.com/item?id=51022703"
-          ],
-          "n": 2,
-          "status": "offered"
-        },
-        {
-          "title": "Google: Gemini снова в числе лидеров, рассказали про дообучение",
-          "what": "Google DeepMind в блоге объяснила, как вернула Gemini в число самых сильных моделей, и ответила на вопросы о дообучении.",
-          "why": "Лидерство между Google, OpenAI и Anthropic всё время меняется, так что выбор модели для продукта стоит пересматривать регулярно.",
-          "category": "lab_launch",
-          "score": 4,
-          "source_name": "Google (блог)",
-          "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-          "candidate_urls": [
-            "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-            "https://news.ycombinator.com/item?id=51012173"
-          ],
-          "n": 3,
-          "status": "offered"
-        },
-        {
-          "title": "Palo Alto Networks покупает Terra Security примерно за $550 млн",
-          "what": "По данным источников, кибергигант забирает израильский стартап, чьи ИИ-агенты имитируют кибератаки и ищут в системах слабые места.",
-          "why": "Крупные игроки безопасности скупают ИИ-агентов для тестирования защиты, значит, автоматизация проверок становится деньгами.",
-          "category": "funding",
-          "score": 4,
-          "source_name": "Techmeme (CTech)",
-          "source_url": "https://www.techmeme.com/261223/p29#a261223p29",
-          "candidate_urls": [
-            "https://www.techmeme.com/261223/p29#a261223p29"
-          ],
-          "n": 4,
-          "status": "offered"
-        },
-        {
-          "title": "Cloudflare: обращений после кибератак выросло на 3000% из-за ИИ-взломов",
-          "what": "Cloudflare сообщила, что в декабре резко выросло число запросов о помощи после атак: ИИ-инструменты помогают атакующим, в том числе государствам.",
-          "why": "Для продуктовых команд это сигнал: защита от автоматизированных атак и безопасность ИИ-функций становятся обязательными требованиями.",
-          "category": "big_news",
-          "score": 3,
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-          "candidate_urls": [
-            "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
-          ],
-          "n": 5,
-          "status": "offered"
-        }
-      ]
-    },
     "12241442": {
       "created_at": "2026-12-24T14:42:52Z",
       "message_id": 280,
@@ -428,6 +346,54 @@
             "https://www.techmeme.com/261226/p7#a261226p7"
           ],
           "n": 1,
+          "status": "offered"
+        }
+      ]
+    },
+    "12271417": {
+      "created_at": "2026-12-27T14:17:56Z",
+      "message_id": 286,
+      "topics": [
+        {
+          "title": "Страны Персидского залива получили более жёсткие американские правила на чипы",
+          "what": "Страны Залива, после иранских ударов укрепляющие ИИ-инфраструктуру, столкнулись с более жёсткими американскими ограничениями на поставки чипов.",
+          "why": "Для проектов в регионе и поставщиков железа это риск: большие ИИ-стройки могут затянуться или поменять план.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "Techmeme (New York Times)",
+          "source_url": "https://www.techmeme.com/261227/p8#a261227p8",
+          "candidate_urls": [
+            "https://www.techmeme.com/261227/p8#a261227p8"
+          ],
+          "n": 1,
+          "status": "offered"
+        },
+        {
+          "title": "GPT-6 Astra набрала 100% на тесте ARC-AGI-3",
+          "what": "Результат на тесте ARC-AGI-3 вырос с 0,5% в марте, когда тест вышел, до 100% после выпуска GPT-6 Astra.",
+          "why": "Сигнал, что тесты на рассуждение быстро устаревают: при выборе модели для продукта лучше смотреть не только на бенчмарки.",
+          "category": "lab_launch",
+          "score": 4,
+          "source_name": "Techmeme (New York Times)",
+          "source_url": "https://www.techmeme.com/261227/p6#a261227p6",
+          "candidate_urls": [
+            "https://www.techmeme.com/261227/p6#a261227p6"
+          ],
+          "n": 2,
+          "status": "offered"
+        },
+        {
+          "title": "Хакеры с ИИ атаковали платёжные системы в Китае",
+          "what": "По данным Caixin, хакеры с ИИ-инструментами атаковали расчётные счета более 50 китайских платёжных организаций, одна компания потеряла несколько миллионов юаней.",
+          "why": "Пример, как ИИ удешевляет атаки на финансы: продуктам с платежами стоит усилить проверку доступа и мониторинг.",
+          "category": "big_news",
+          "score": 3,
+          "source_name": "Techmeme (Bloomberg)",
+          "source_url": "https://www.techmeme.com/261227/p5#a261227p5",
+          "candidate_urls": [
+            "https://www.techmeme.com/261227/p5#a261227p5"
+          ],
+          "n": 3,
           "status": "offered"
         }
       ]
