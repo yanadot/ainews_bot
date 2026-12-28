@@ -1,18 +1,54 @@
 {
-  "run_at": "2026-12-27T19:01:18Z",
-  "candidates": 3,
+  "run_at": "2026-12-28T17:35:43Z",
+  "candidates": 23,
   "offered": [
     {
       "n": 1,
-      "title": "Больница во Флориде остановила IT-системы из-за атаки с ИИ-инструментом ARTEX",
-      "score": 3,
-      "source_url": "https://www.techmeme.com/261227/p10#a261227p10"
+      "title": "Трамп не подпишет жёсткий закон об экспорте ИИ-чипов, но пропустит его",
+      "score": 4,
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
     },
     {
       "n": 2,
-      "title": "Google закрывает Gemini для взлома криптографии",
+      "title": "Парламент Китая на этой неделе рассмотрит черновик закона об ИИ",
+      "score": 4,
+      "source_url": "https://techmeme.com/261228/p9"
+    },
+    {
+      "n": 3,
+      "title": "Пользователи жалуются: Claude Opus 5.6 выдумывает правила и тихо меняет данные",
+      "score": 4,
+      "source_url": "https://www.techmeme.com/261228/p15#a261228p15"
+    },
+    {
+      "n": 4,
+      "title": "Инвесторы требуют от OpenAI роста выручки перед IPO за $1 трлн и больше",
+      "score": 4,
+      "source_url": "https://www.techmeme.com/261228/p14#a261228p14"
+    },
+    {
+      "n": 5,
+      "title": "Инженер Anthropic, по постам в соцсетях, подтвердил «троян» в Claude Desktop",
+      "score": 4,
+      "source_url": "https://twitter.com/addyosmani/status/2137276318526148657"
+    },
+    {
+      "n": 6,
+      "title": "Инженер Anthropic: Claude стоит разрешить «убивать» в некоторых случаях",
       "score": 3,
-      "source_url": "https://www.techmeme.com/261227/p9#a261227p9"
+      "source_url": "https://twitter.com/nicodalporto/status/2137242152950452287"
+    },
+    {
+      "n": 7,
+      "title": "Китайские госбанки поднимут бюджеты на кибербезопасность до 15% из-за ИИ-атак",
+      "score": 3,
+      "source_url": "https://techmeme.com/261228/p7"
+    },
+    {
+      "n": 8,
+      "title": "Врачи массово берут ИИ-ассистентов для записей, а пациенты жалуются на счета",
+      "score": 3,
+      "source_url": "https://techmeme.com/261228/p12"
     }
   ]
 }

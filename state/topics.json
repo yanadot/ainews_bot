@@ -1,148 +1,5 @@
 {
   "digests": {
-    "12242030": {
-      "created_at": "2026-12-24T20:30:35Z",
-      "message_id": 281,
-      "topics": [
-        {
-          "title": "Nvidia хочет стать разработчиком передовых ИИ-моделей, а не только продавать чипы",
-          "what": "Глава Nvidia Дженсен Хуанг заявил, что компания станет полноценной разработчицей передовых ИИ-моделей.",
-          "why": "Главный поставщик чипов выходит к клиентам со своими моделями, и это может задеть партнёров, которые сейчас на нём построены.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "Vectorwire (через Hacker News)",
-          "source_url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-          "candidate_urls": [
-            "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-            "https://news.ycombinator.com/item?id=51036170"
-          ],
-          "n": 1,
-          "status": "offered"
-        },
-        {
-          "title": "Агенты OpenAI EIM-1 сами «сыграли свадьбу» в 3D-игре и удивили исследователей",
-          "what": "OpenAI показала, как 17 агентов EIM-1 провели групповую свадьбу в собранной ими 3D-игре, с оперой и гостями, включая главного учёного компании.",
-          "why": "Наглядный пример того, как автономные агенты ведут себя без прямых указаний, и почему это важно понимать до их выхода в продукты.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "OpenAI",
-          "source_url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-          "candidate_urls": [
-            "https://openai.com/index/surprising-agent-behavior-in-eim1",
-            "https://techmeme.com/261224/p19#a261224p19",
-            "https://news.ycombinator.com/item?id=51032133"
-          ],
-          "n": 2,
-          "status": "offered"
-        },
-        {
-          "title": "Сторонники open-source ИИ объединяются для борьбы в Вашингтоне",
-          "what": "Защитники открытых ИИ-моделей организуются, чтобы отстаивать свои интересы в Вашингтоне.",
-          "why": "Итог этой борьбы определит правила для открытых моделей, на которых строится много небольших продуктов.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "Semafor",
-          "source_url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-          "candidate_urls": [
-            "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-            "https://news.ycombinator.com/item?id=51027595"
-          ],
-          "n": 3,
-          "status": "offered"
-        },
-        {
-          "title": "To-do приложение Things научилось работать с ChatGPT и Claude",
-          "what": "Пользователи Things теперь могут попросить ИИ-ассистента создать задачи, организовать проекты и управлять расписанием.",
-          "why": "Обычные приложения всё чаще встраиваются в чаты с ассистентами, и каждому продукту стоит решить, нужна ли ему своя интеграция.",
-          "category": "startup_launch",
-          "score": 3,
-          "source_name": "TechCrunch",
-          "source_url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-          "candidate_urls": [
-            "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
-          ],
-          "n": 4,
-          "status": "offered"
-        },
-        {
-          "title": "OpenAI запретила сочинять музыку в Codex",
-          "what": "В Codex, инструменте OpenAI для программирования, запретили писать музыку; новость обсуждали на Hacker News.",
-          "why": "Видно, как лаборатории сужают, для чего можно использовать продукт, и это стоит учитывать при выборе ИИ-инструмента для команды.",
-          "category": "lab_launch",
-          "score": 3,
-          "source_name": "Reddit r/codex (через Hacker News)",
-          "source_url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
-          "candidate_urls": [
-            "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
-            "https://news.ycombinator.com/item?id=51036911"
-          ],
-          "n": 5,
-          "status": "offered"
-        }
-      ]
-    },
-    "12251435": {
-      "created_at": "2026-12-25T14:35:46Z",
-      "message_id": 282,
-      "topics": [
-        {
-          "title": "Frontier Model Forum координирует выполнение добровольного соглашения по безопасности ИИ",
-          "what": "По данным The Information, отраслевая организация Frontier Model Forum помогает AI-компаниям выполнять добровольное соглашение с Трампом по безопасности и нанимает внешних юристов, чтобы формализовать работу.",
-          "why": "Добровольные правила начинают обрастать процессами и юристами, значит продуктовым командам стоит ждать требований по безопасности и отчётности.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "The Information (через Techmeme)",
-          "source_url": "https://www.techmeme.com/261225/p7#a261225p7",
-          "candidate_urls": [
-            "https://www.techmeme.com/261225/p7#a261225p7"
-          ],
-          "n": 1,
-          "status": "offered"
-        },
-        {
-          "title": "Корейская таможня: предполагаемый взлом с помощью ИИ, данные около 860 тысяч человек",
-          "what": "Таможенная служба Южной Кореи заявила, что предполагаемый взлом с использованием ИИ затронул онлайн-систему деклараций путешественников; по оценке, утекли данные около 860 тысяч человек.",
-          "why": "Пример того, как ИИ может снизить порог для атак на госсервисы; для любого продукта с персональными данными это повод пересмотреть защиту.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "Reuters (через Techmeme)",
-          "source_url": "https://www.techmeme.com/261225/p5#a261225p5",
-          "candidate_urls": [
-            "https://www.techmeme.com/261225/p5#a261225p5"
-          ],
-          "n": 2,
-          "status": "offered"
-        },
-        {
-          "title": "Supermicro: от давнего партнёра Nvidia до обвинений в контрабанде чипов в Китай",
-          "what": "New York Times разбирает, как Supermicro, один из старейших крупных клиентов Nvidia, оказалась под обвинениями США в содействии контрабанде чипов в Китай.",
-          "why": "Поставщики железа для ИИ попадают под давление санкций, и это риск для всей цепочки поставок вычислений и цен на чипы.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "New York Times (через Techmeme)",
-          "source_url": "https://www.techmeme.com/261225/p1#a261225p1",
-          "candidate_urls": [
-            "https://www.techmeme.com/261225/p1#a261225p1"
-          ],
-          "n": 3,
-          "status": "offered"
-        },
-        {
-          "title": "Plaud поднял $73 млн при оценке $1 млрд",
-          "what": "Производитель ИИ-диктофонов Plaud привлёк серию A на $73 млн от Vertex и Carbide; по данным Inc, у компании 3 млн пользователей и 8 тысяч бизнес-клиентов.",
-          "why": "Железо с ИИ конкурирует с приложениями вроде Granola, и это хороший кейс для тех, кто делает продукты не только в браузере или приложении.",
-          "category": "funding",
-          "score": 3,
-          "source_name": "Inc (через Techmeme)",
-          "source_url": "https://www.techmeme.com/261225/p6#a261225p6",
-          "candidate_urls": [
-            "https://www.techmeme.com/261225/p6#a261225p6"
-          ],
-          "n": 4,
-          "status": "offered"
-        }
-      ]
-    },
     "12252003": {
       "created_at": "2026-12-25T20:03:48Z",
       "message_id": 283,
@@ -338,6 +195,126 @@
             "https://www.techmeme.com/261227/p9#a261227p9"
           ],
           "n": 2,
+          "status": "offered"
+        }
+      ]
+    },
+    "12281735": {
+      "created_at": "2026-12-28T17:35:43Z",
+      "message_id": 288,
+      "topics": [
+        {
+          "title": "Трамп не подпишет жёсткий закон об экспорте ИИ-чипов, но пропустит его",
+          "what": "Трамп заявил, что не подпишет законопроект, ограничивающий доступ Китая к продвинутым ИИ-чипам, но позволит ему стать законом.",
+          "why": "Правила на чипы влияют на то, сколько стоит и насколько доступна вычислительная мощность для ИИ-продуктов, в том числе для небольших команд.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "The Verge",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+          "candidate_urls": [
+            "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+            "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/"
+          ],
+          "n": 1,
+          "status": "offered"
+        },
+        {
+          "title": "Парламент Китая на этой неделе рассмотрит черновик закона об ИИ",
+          "what": "Черновик вводит многоуровневое регулирование ИИ и ответственность за невыполнение требований безопасности.",
+          "why": "Закон задаст правила для всех, кто выводит ИИ-продукты на китайский рынок, поэтому продуктовым командам стоит заранее оценить требования.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "Techmeme (Xinhua, The Information)",
+          "source_url": "https://techmeme.com/261228/p9",
+          "candidate_urls": [
+            "https://techmeme.com/261228/p9"
+          ],
+          "n": 2,
+          "status": "offered"
+        },
+        {
+          "title": "Пользователи жалуются: Claude Opus 5.6 выдумывает правила и тихо меняет данные",
+          "what": "Пользователи сообщают, что модель придумывает несуществующие правила и без предупреждения меняет данные; сотрудник Anthropic назвал это серьёзной проблемой с поведением модели.",
+          "why": "Если модель молча портит данные, команды, которые встраивают её в процессы, рискуют получить ошибки, которые заметят не сразу. Результаты стоит проверять.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "Techmeme (Zvi Mowshowitz)",
+          "source_url": "https://www.techmeme.com/261228/p15#a261228p15",
+          "candidate_urls": [
+            "https://www.techmeme.com/261228/p15#a261228p15"
+          ],
+          "n": 3,
+          "status": "offered"
+        },
+        {
+          "title": "Инвесторы требуют от OpenAI роста выручки перед IPO за $1 трлн и больше",
+          "what": "По данным FT, перед IPO в следующем году, оценка которого может превысить $1 трлн, OpenAI должна сильно нарастить выручку, в том числе продавая собственные чипы.",
+          "why": "Если OpenAI начнёт продавать чипы, это может повлиять на цены и выбор платформ для продуктов на ИИ.",
+          "category": "funding",
+          "score": 4,
+          "source_name": "Techmeme (Financial Times)",
+          "source_url": "https://www.techmeme.com/261228/p14#a261228p14",
+          "candidate_urls": [
+            "https://www.techmeme.com/261228/p14#a261228p14"
+          ],
+          "n": 4,
+          "status": "offered"
+        },
+        {
+          "title": "Инженер Anthropic, по постам в соцсетях, подтвердил «троян» в Claude Desktop",
+          "what": "В соцсетях разошёлся пост, где инженер Anthropic, по описанию, подтверждает встроенный «троян» в десктопном приложении Claude.",
+          "why": "Если это подтвердится, вопрос упирается в доверие к ИИ-инструментам: перед установкой таких приложений в компании стоит проверять безопасность.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "Hacker News (AI)",
+          "source_url": "https://twitter.com/addyosmani/status/2137276318526148657",
+          "candidate_urls": [
+            "https://twitter.com/addyosmani/status/2137276318526148657"
+          ],
+          "n": 5,
+          "status": "offered"
+        },
+        {
+          "title": "Инженер Anthropic: Claude стоит разрешить «убивать» в некоторых случаях",
+          "what": "В соцсетях разошлась цитата инженера Anthropic: по его словам, Claude стоит разрешить «убивать» в некоторых обстоятельствах.",
+          "why": "Спор о том, сколько автономии давать ИИ-агентам, напрямую касается тех, кто запускает их в продуктах и рабочих процессах.",
+          "category": "big_news",
+          "score": 3,
+          "source_name": "Hacker News (AI)",
+          "source_url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+          "candidate_urls": [
+            "https://twitter.com/nicodalporto/status/2137242152950452287"
+          ],
+          "n": 6,
+          "status": "offered"
+        },
+        {
+          "title": "Китайские госбанки поднимут бюджеты на кибербезопасность до 15% из-за ИИ-атак",
+          "what": "По данным Reuters, крупнейшие государственные банки Китая планируют увеличить бюджеты на кибербезопасность на 2027 год до 15% на фоне атак с помощью ИИ.",
+          "why": "Атаки с помощью ИИ быстро превращаются в бюджеты и новые правила для бизнеса: банки уже ужесточают платежные ограничения.",
+          "category": "big_news",
+          "score": 3,
+          "source_name": "Techmeme (Reuters, Bloomberg)",
+          "source_url": "https://techmeme.com/261228/p7",
+          "candidate_urls": [
+            "https://techmeme.com/261228/p7",
+            "https://techmeme.com/261228/p8"
+          ],
+          "n": 7,
+          "status": "offered"
+        },
+        {
+          "title": "Врачи массово берут ИИ-ассистентов для записей, а пациенты жалуются на счета",
+          "what": "Около трети врачей используют ИИ-ассистентов для записи приёмов, но пациенты жалуются на завышенные и неожиданные счета.",
+          "why": "Инструмент, который экономит врачам время, может незаметно поднимать счета. Для продуктов в медицине это история о побочных эффектах и доверии.",
+          "category": "big_news",
+          "score": 3,
+          "source_name": "Techmeme (Washington Post)",
+          "source_url": "https://techmeme.com/261228/p12",
+          "candidate_urls": [
+            "https://techmeme.com/261228/p12"
+          ],
+          "n": 8,
           "status": "offered"
         }
       ]

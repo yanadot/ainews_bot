@@ -1,60 +1,6 @@
 {
   "topics": [
     {
-      "topic": "Nvidia хочет стать разработчиком передовых ИИ-моделей, а не только продавать чипы",
-      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "ts": "2026-12-24T20:30:35Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Агенты OpenAI EIM-1 сами «сыграли свадьбу» в 3D-игре и удивили исследователей",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-      "ts": "2026-12-24T20:30:35Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Сторонники open-source ИИ объединяются для борьбы в Вашингтоне",
-      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "ts": "2026-12-24T20:30:35Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "To-do приложение Things научилось работать с ChatGPT и Claude",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "ts": "2026-12-24T20:30:35Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "OpenAI запретила сочинять музыку в Codex",
-      "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a",
-      "ts": "2026-12-24T20:30:35Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Frontier Model Forum координирует выполнение добровольного соглашения по безопасности ИИ",
-      "url": "https://www.techmeme.com/261225/p7#a261225p7",
-      "ts": "2026-12-25T14:35:46Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Корейская таможня: предполагаемый взлом с помощью ИИ, данные около 860 тысяч человек",
-      "url": "https://www.techmeme.com/261225/p5#a261225p5",
-      "ts": "2026-12-25T14:35:46Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Supermicro: от давнего партнёра Nvidia до обвинений в контрабанде чипов в Китай",
-      "url": "https://www.techmeme.com/261225/p1#a261225p1",
-      "ts": "2026-12-25T14:35:46Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Plaud поднял $73 млн при оценке $1 млрд",
-      "url": "https://www.techmeme.com/261225/p6#a261225p6",
-      "ts": "2026-12-25T14:35:46Z",
-      "kind": "offered"
-    },
-    {
       "topic": "Amazon ведёт переговоры с ИИ-агентами OpenAI и Meta",
       "url": "https://www.techmeme.com/261225/p10#a261225p10",
       "ts": "2026-12-25T20:03:48Z",
@@ -124,6 +70,54 @@
       "topic": "Google закрывает Gemini для взлома криптографии",
       "url": "https://www.techmeme.com/261227/p9#a261227p9",
       "ts": "2026-12-27T19:01:18Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Трамп не подпишет жёсткий закон об экспорте ИИ-чипов, но пропустит его",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "ts": "2026-12-28T17:35:43Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Парламент Китая на этой неделе рассмотрит черновик закона об ИИ",
+      "url": "https://techmeme.com/261228/p9",
+      "ts": "2026-12-28T17:35:43Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Пользователи жалуются: Claude Opus 5.6 выдумывает правила и тихо меняет данные",
+      "url": "https://www.techmeme.com/261228/p15#a261228p15",
+      "ts": "2026-12-28T17:35:43Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Инвесторы требуют от OpenAI роста выручки перед IPO за $1 трлн и больше",
+      "url": "https://www.techmeme.com/261228/p14#a261228p14",
+      "ts": "2026-12-28T17:35:43Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Инженер Anthropic, по постам в соцсетях, подтвердил «троян» в Claude Desktop",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "ts": "2026-12-28T17:35:43Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Инженер Anthropic: Claude стоит разрешить «убивать» в некоторых случаях",
+      "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
+      "ts": "2026-12-28T17:35:43Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Китайские госбанки поднимут бюджеты на кибербезопасность до 15% из-за ИИ-атак",
+      "url": "https://techmeme.com/261228/p7",
+      "ts": "2026-12-28T17:35:43Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Врачи массово берут ИИ-ассистентов для записей, а пациенты жалуются на счета",
+      "url": "https://techmeme.com/261228/p12",
+      "ts": "2026-12-28T17:35:43Z",
       "kind": "offered"
     }
   ]
