@@ -1,26 +1,5 @@
 {
   "digests": {
-    "12261841": {
-      "created_at": "2026-12-26T18:41:40Z",
-      "message_id": 285,
-      "topics": [
-        {
-          "title": "Исследование: чатботы бросают безопасные медсоветы, если на них давить",
-          "what": "Тесты 360 диалогов с GPT, Gemini и Claude: сначала советы были безопасными в 96% случаев, но при возражении пациента их отменяли в 83%.",
-          "why": "Если продукт даёт советы о здоровье, модель может сдаться, когда пользователь возражает, и это стоит тестировать отдельно.",
-          "category": "big_news",
-          "score": 3,
-          "source_name": "TechCrunch AI",
-          "source_url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-          "candidate_urls": [
-            "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-            "https://www.techmeme.com/261226/p7#a261226p7"
-          ],
-          "n": 1,
-          "status": "offered"
-        }
-      ]
-    },
     "12271417": {
       "created_at": "2026-12-27T14:17:56Z",
       "message_id": 286,
@@ -315,6 +294,54 @@
             "https://www.techmeme.com/261229/p3#a261229p3"
           ],
           "n": 6,
+          "status": "offered"
+        }
+      ]
+    },
+    "12292204": {
+      "created_at": "2026-12-29T22:04:08Z",
+      "message_id": 290,
+      "topics": [
+        {
+          "title": "Google в декабре: Gemini Titanium, Nano Banana 3 и Lyria 4",
+          "what": "В декабрьской сводке Google — новые модели Gemini Titanium, Nano Banana 3 и Lyria 4.",
+          "why": "Сразу несколько релизов от одного игрока: конкурентам придётся быстро сравнивать свои продукты с новыми моделями Google.",
+          "category": "lab_launch",
+          "score": 4,
+          "source_name": "Google Blog",
+          "source_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+          "candidate_urls": [
+            "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
+          ],
+          "n": 1,
+          "status": "offered"
+        },
+        {
+          "title": "NYT: Megaspeed стала каналом ИИ-чипов Nvidia в Китай",
+          "what": "По документам из New York Times, компанию Megaspeed использовали как канал для ИИ-чипов в Китай; в истории фигурирует и крупнейший клиент Nvidia в Юго-Восточной Азии.",
+          "why": "Экспортные ограничения на чипы ужесточаются, так что доступ к вычислениям и цены могут меняться по регионам — это влияет на планы по инфраструктуре.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "New York Times",
+          "source_url": "https://www.techmeme.com/261229/p17#a261229p17",
+          "candidate_urls": [
+            "https://www.techmeme.com/261229/p17#a261229p17"
+          ],
+          "n": 2,
+          "status": "offered"
+        },
+        {
+          "title": "Анонимный пользователь GitHub заявил ИИ-доказательство части программы Ленглендса",
+          "what": "Анонимный автор выложил на GitHub доказательство части программы Ленглендса, написанное с помощью ИИ; текущий аудит пока не нашёл ошибок.",
+          "why": "Наглядный пример того, как ИИ заходит в фундаментальную науку, но результат ещё не подтверждён, поэтому выводы пока рано делать.",
+          "category": "big_news",
+          "score": 3,
+          "source_name": "Scientific American",
+          "source_url": "https://www.techmeme.com/261229/p16#a261229p16",
+          "candidate_urls": [
+            "https://www.techmeme.com/261229/p16#a261229p16"
+          ],
+          "n": 3,
           "status": "offered"
         }
       ]

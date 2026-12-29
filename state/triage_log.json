@@ -1,42 +1,24 @@
 {
-  "run_at": "2026-12-29T15:40:29Z",
-  "candidates": 26,
+  "run_at": "2026-12-29T22:04:08Z",
+  "candidates": 20,
   "offered": [
     {
       "n": 1,
-      "title": "Google: хакер украл код Gemini 4 из тестовой среды",
-      "score": 5,
-      "source_url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+      "title": "Google в декабре: Gemini Titanium, Nano Banana 3 и Lyria 4",
+      "score": 4,
+      "source_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
     },
     {
       "n": 2,
-      "title": "Anthropic убрала из Claude Desktop скрытую проверку устройств",
+      "title": "NYT: Megaspeed стала каналом ИИ-чипов Nvidia в Китай",
       "score": 4,
-      "source_url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+      "source_url": "https://www.techmeme.com/261229/p17#a261229p17"
     },
     {
       "n": 3,
-      "title": "Главы пяти AI-гигантов согласились выступить в Конгрессе 9 февраля",
-      "score": 4,
-      "source_url": "https://www.techmeme.com/261229/p8#a261229p8"
-    },
-    {
-      "n": 4,
-      "title": "Robbyant из Ant Group подняла около $840 млн при оценке ~$3 млрд",
-      "score": 4,
-      "source_url": "https://www.techmeme.com/261228/p24#a261228p24"
-    },
-    {
-      "n": 5,
-      "title": "Sony, похоже, несколько месяцев обучала AI на данных пользователей PlayStation",
+      "title": "Анонимный пользователь GitHub заявил ИИ-доказательство части программы Ленглендса",
       "score": 3,
-      "source_url": "https://theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
-    },
-    {
-      "n": 6,
-      "title": "Китайский AI-компаньон Tipsy Chat поднял $30 млн и удвоил оценку до $1 млрд+",
-      "score": 3,
-      "source_url": "https://www.techmeme.com/261229/p3#a261229p3"
+      "source_url": "https://www.techmeme.com/261229/p16#a261229p16"
     }
   ]
 }
