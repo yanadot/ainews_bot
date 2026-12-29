@@ -1,54 +1,42 @@
 {
-  "run_at": "2026-12-28T17:35:43Z",
-  "candidates": 23,
+  "run_at": "2026-12-29T15:40:29Z",
+  "candidates": 26,
   "offered": [
     {
       "n": 1,
-      "title": "Трамп не подпишет жёсткий закон об экспорте ИИ-чипов, но пропустит его",
-      "score": 4,
-      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+      "title": "Google: хакер украл код Gemini 4 из тестовой среды",
+      "score": 5,
+      "source_url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
     },
     {
       "n": 2,
-      "title": "Парламент Китая на этой неделе рассмотрит черновик закона об ИИ",
+      "title": "Anthropic убрала из Claude Desktop скрытую проверку устройств",
       "score": 4,
-      "source_url": "https://techmeme.com/261228/p9"
+      "source_url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
     },
     {
       "n": 3,
-      "title": "Пользователи жалуются: Claude Opus 5.6 выдумывает правила и тихо меняет данные",
+      "title": "Главы пяти AI-гигантов согласились выступить в Конгрессе 9 февраля",
       "score": 4,
-      "source_url": "https://www.techmeme.com/261228/p15#a261228p15"
+      "source_url": "https://www.techmeme.com/261229/p8#a261229p8"
     },
     {
       "n": 4,
-      "title": "Инвесторы требуют от OpenAI роста выручки перед IPO за $1 трлн и больше",
+      "title": "Robbyant из Ant Group подняла около $840 млн при оценке ~$3 млрд",
       "score": 4,
-      "source_url": "https://www.techmeme.com/261228/p14#a261228p14"
+      "source_url": "https://www.techmeme.com/261228/p24#a261228p24"
     },
     {
       "n": 5,
-      "title": "Инженер Anthropic, по постам в соцсетях, подтвердил «троян» в Claude Desktop",
-      "score": 4,
-      "source_url": "https://twitter.com/addyosmani/status/2137276318526148657"
+      "title": "Sony, похоже, несколько месяцев обучала AI на данных пользователей PlayStation",
+      "score": 3,
+      "source_url": "https://theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
     },
     {
       "n": 6,
-      "title": "Инженер Anthropic: Claude стоит разрешить «убивать» в некоторых случаях",
+      "title": "Китайский AI-компаньон Tipsy Chat поднял $30 млн и удвоил оценку до $1 млрд+",
       "score": 3,
-      "source_url": "https://twitter.com/nicodalporto/status/2137242152950452287"
-    },
-    {
-      "n": 7,
-      "title": "Китайские госбанки поднимут бюджеты на кибербезопасность до 15% из-за ИИ-атак",
-      "score": 3,
-      "source_url": "https://techmeme.com/261228/p7"
-    },
-    {
-      "n": 8,
-      "title": "Врачи массово берут ИИ-ассистентов для записей, а пациенты жалуются на счета",
-      "score": 3,
-      "source_url": "https://techmeme.com/261228/p12"
+      "source_url": "https://www.techmeme.com/261229/p3#a261229p3"
     }
   ]
 }
