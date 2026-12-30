@@ -314,8 +314,9 @@
             "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
           ],
           "n": 1,
-          "status": "awaiting_focus",
-          "focus_msg_id": 292
+          "status": "written",
+          "focus_msg_id": 292,
+          "focus": ""
         },
         {
           "title": "Alibaba выпустила Qwen-Image-3.5 для генерации и правки картинок",
