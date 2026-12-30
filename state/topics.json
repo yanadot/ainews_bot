@@ -1,39 +1,5 @@
 {
   "digests": {
-    "12271901": {
-      "created_at": "2026-12-27T19:01:18Z",
-      "message_id": 287,
-      "topics": [
-        {
-          "title": "Больница во Флориде остановила IT-системы из-за атаки с ИИ-инструментом ARTEX",
-          "what": "Orlando Health подтвердила: атака с ИИ-инструментом для взлома ARTEX 20 декабря заставила отключить часть IT-систем, персонал работал на бумаге.",
-          "why": "Видно, что ИИ-инструменты для взлома уже бьют по реальным организациям; для продуктовых команд это вопрос безопасности и доверия к своим системам.",
-          "category": "big_news",
-          "score": 3,
-          "source_name": "Techmeme (BleepingComputer)",
-          "source_url": "https://www.techmeme.com/261227/p10#a261227p10",
-          "candidate_urls": [
-            "https://www.techmeme.com/261227/p10#a261227p10"
-          ],
-          "n": 1,
-          "status": "offered"
-        },
-        {
-          "title": "Google закрывает Gemini для взлома криптографии",
-          "what": "Google вводит защиту, чтобы модели Gemini Carbon и Neon не помогали ломать широко используемую криптографию, и прямо запретит такое в правилах.",
-          "why": "Лаборатории всё жёстче ограничивают опасные сценарии в правилах использования; для продуктовых команд это сигнал, что ограничения будут только ужесточаться.",
-          "category": "big_news",
-          "score": 3,
-          "source_name": "Techmeme (Google DeepMind)",
-          "source_url": "https://www.techmeme.com/261227/p9#a261227p9",
-          "candidate_urls": [
-            "https://www.techmeme.com/261227/p9#a261227p9"
-          ],
-          "n": 2,
-          "status": "offered"
-        }
-      ]
-    },
     "12281735": {
       "created_at": "2026-12-28T17:35:43Z",
       "message_id": 288,
@@ -373,6 +339,55 @@
             "https://www.techmeme.com/261230/p13#a261230p13"
           ],
           "n": 5,
+          "status": "offered"
+        }
+      ]
+    },
+    "12302107": {
+      "created_at": "2026-12-30T21:07:49Z",
+      "message_id": 296,
+      "topics": [
+        {
+          "title": "SpaceX тайно обучала Grok на моделях Anthropic",
+          "what": "По данным NYT, инженеры SpaceX больше года втайне использовали модели Anthropic для обучения чат-бота Grok. После жалобы Anthropic доступ отключили.",
+          "why": "Прямой конкурент нарушил правила использования чужой модели: вопрос, как компании защищают свои системы от обучения на них.",
+          "category": "big_news",
+          "score": 5,
+          "source_name": "The New York Times",
+          "source_url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+          "candidate_urls": [
+            "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+            "https://www.techmeme.com/261230/p26#a261230p26"
+          ],
+          "n": 1,
+          "status": "offered"
+        },
+        {
+          "title": "Anthropic запустила офисный набор для Claude: документы и презентации",
+          "what": "Claude получил собственные документы и презентации, где можно создавать общие файлы прямо рядом с чатом.",
+          "why": "Claude заходит в офисные инструменты, где сейчас работают Google Docs и Microsoft: продуктовым командам стоит пересмотреть, где их пользователи будут работать с документами.",
+          "category": "lab_launch",
+          "score": 4,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+          "candidate_urls": [
+            "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop"
+          ],
+          "n": 2,
+          "status": "offered"
+        },
+        {
+          "title": "Anthropic отразила попытки взлома, похожие на те, что описала Google",
+          "what": "По данным Reuters, Anthropic заметила и остановила попытки проникнуть в свои системы. Признаков кражи нет.",
+          "why": "Атаки на ИИ-лаборатории становятся обычным делом: компаниям, которые строят продукты на чужих моделях, стоит учитывать риск утечек.",
+          "category": "big_news",
+          "score": 3,
+          "source_name": "Reuters (через Techmeme)",
+          "source_url": "https://www.techmeme.com/261230/p29#a261230p29",
+          "candidate_urls": [
+            "https://www.techmeme.com/261230/p29#a261230p29"
+          ],
+          "n": 3,
           "status": "offered"
         }
       ]

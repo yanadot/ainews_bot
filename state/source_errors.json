@@ -1,17 +1,11 @@
 {
-  "checked_at": "2026-12-30T14:55:45Z",
+  "checked_at": "2026-12-30T21:07:23Z",
   "errors": [
     {
       "id": "xai",
       "name": "xAI",
       "url": "https://x.ai/news",
       "error": "ValueError: no links matched link_pattern (JS-only page or layout changed?)"
-    },
-    {
-      "id": "hn_ai",
-      "name": "Hacker News (AI, 200+)",
-      "url": "https://hnrss.org/newest?points=200&count=50",
-      "error": "HTTPError: HTTP Error 502: Bad Gateway"
     }
   ]
 }
