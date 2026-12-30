@@ -1,24 +1,6 @@
 {
   "topics": [
     {
-      "topic": "Страны Персидского залива получили более жёсткие американские правила на чипы",
-      "url": "https://www.techmeme.com/261227/p8#a261227p8",
-      "ts": "2026-12-27T14:17:56Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "GPT-6 Astra набрала 100% на тесте ARC-AGI-3",
-      "url": "https://www.techmeme.com/261227/p6#a261227p6",
-      "ts": "2026-12-27T14:17:56Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Хакеры с ИИ атаковали платёжные системы в Китае",
-      "url": "https://www.techmeme.com/261227/p5#a261227p5",
-      "ts": "2026-12-27T14:17:56Z",
-      "kind": "offered"
-    },
-    {
       "topic": "Больница во Флориде остановила IT-системы из-за атаки с ИИ-инструментом ARTEX",
       "url": "https://www.techmeme.com/261227/p10#a261227p10",
       "ts": "2026-12-27T19:01:18Z",
@@ -130,6 +112,36 @@
       "topic": "Анонимный пользователь GitHub заявил ИИ-доказательство части программы Ленглендса",
       "url": "https://www.techmeme.com/261229/p16#a261229p16",
       "ts": "2026-12-29T22:04:08Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Google: ФБР расследует кражу кода моделей Gemini",
+      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "ts": "2026-12-30T14:56:14Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Alibaba выпустила Qwen-Image-3.5 для генерации и правки картинок",
+      "url": "https://www.techmeme.com/261230/p19#a261230p19",
+      "ts": "2026-12-30T14:56:14Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Глава AI в Meta в закрытой записи назвал людей «глупыми»",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "ts": "2026-12-30T14:56:14Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "NRG подписала 15-летний контракт на 1 ГВт энергии для облачного гиганта ИИ",
+      "url": "https://www.techmeme.com/261230/p21#a261230p21",
+      "ts": "2026-12-30T14:56:14Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "SK Hynix потратит около $7 млрд на литографию ASML для AI-чипов",
+      "url": "https://www.techmeme.com/261230/p13#a261230p13",
+      "ts": "2026-12-30T14:56:14Z",
       "kind": "offered"
     }
   ]

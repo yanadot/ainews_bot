@@ -1,24 +1,36 @@
 {
-  "run_at": "2026-12-29T22:04:08Z",
-  "candidates": 20,
+  "run_at": "2026-12-30T14:56:14Z",
+  "candidates": 16,
   "offered": [
     {
       "n": 1,
-      "title": "Google в декабре: Gemini Titanium, Nano Banana 3 и Lyria 4",
+      "title": "Google: ФБР расследует кражу кода моделей Gemini",
       "score": 4,
-      "source_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
+      "source_url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
     },
     {
       "n": 2,
-      "title": "NYT: Megaspeed стала каналом ИИ-чипов Nvidia в Китай",
+      "title": "Alibaba выпустила Qwen-Image-3.5 для генерации и правки картинок",
       "score": 4,
-      "source_url": "https://www.techmeme.com/261229/p17#a261229p17"
+      "source_url": "https://www.techmeme.com/261230/p19#a261230p19"
     },
     {
       "n": 3,
-      "title": "Анонимный пользователь GitHub заявил ИИ-доказательство части программы Ленглендса",
+      "title": "Глава AI в Meta в закрытой записи назвал людей «глупыми»",
+      "score": 4,
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+    },
+    {
+      "n": 4,
+      "title": "NRG подписала 15-летний контракт на 1 ГВт энергии для облачного гиганта ИИ",
       "score": 3,
-      "source_url": "https://www.techmeme.com/261229/p16#a261229p16"
+      "source_url": "https://www.techmeme.com/261230/p21#a261230p21"
+    },
+    {
+      "n": 5,
+      "title": "SK Hynix потратит около $7 млрд на литографию ASML для AI-чипов",
+      "score": 3,
+      "source_url": "https://www.techmeme.com/261230/p13#a261230p13"
     }
   ]
 }

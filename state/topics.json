@@ -1,53 +1,5 @@
 {
   "digests": {
-    "12271417": {
-      "created_at": "2026-12-27T14:17:56Z",
-      "message_id": 286,
-      "topics": [
-        {
-          "title": "Страны Персидского залива получили более жёсткие американские правила на чипы",
-          "what": "Страны Залива, после иранских ударов укрепляющие ИИ-инфраструктуру, столкнулись с более жёсткими американскими ограничениями на поставки чипов.",
-          "why": "Для проектов в регионе и поставщиков железа это риск: большие ИИ-стройки могут затянуться или поменять план.",
-          "category": "big_news",
-          "score": 4,
-          "source_name": "Techmeme (New York Times)",
-          "source_url": "https://www.techmeme.com/261227/p8#a261227p8",
-          "candidate_urls": [
-            "https://www.techmeme.com/261227/p8#a261227p8"
-          ],
-          "n": 1,
-          "status": "offered"
-        },
-        {
-          "title": "GPT-6 Astra набрала 100% на тесте ARC-AGI-3",
-          "what": "Результат на тесте ARC-AGI-3 вырос с 0,5% в марте, когда тест вышел, до 100% после выпуска GPT-6 Astra.",
-          "why": "Сигнал, что тесты на рассуждение быстро устаревают: при выборе модели для продукта лучше смотреть не только на бенчмарки.",
-          "category": "lab_launch",
-          "score": 4,
-          "source_name": "Techmeme (New York Times)",
-          "source_url": "https://www.techmeme.com/261227/p6#a261227p6",
-          "candidate_urls": [
-            "https://www.techmeme.com/261227/p6#a261227p6"
-          ],
-          "n": 2,
-          "status": "offered"
-        },
-        {
-          "title": "Хакеры с ИИ атаковали платёжные системы в Китае",
-          "what": "По данным Caixin, хакеры с ИИ-инструментами атаковали расчётные счета более 50 китайских платёжных организаций, одна компания потеряла несколько миллионов юаней.",
-          "why": "Пример, как ИИ удешевляет атаки на финансы: продуктам с платежами стоит усилить проверку доступа и мониторинг.",
-          "category": "big_news",
-          "score": 3,
-          "source_name": "Techmeme (Bloomberg)",
-          "source_url": "https://www.techmeme.com/261227/p5#a261227p5",
-          "candidate_urls": [
-            "https://www.techmeme.com/261227/p5#a261227p5"
-          ],
-          "n": 3,
-          "status": "offered"
-        }
-      ]
-    },
     "12271901": {
       "created_at": "2026-12-27T19:01:18Z",
       "message_id": 287,
@@ -342,6 +294,83 @@
             "https://www.techmeme.com/261229/p16#a261229p16"
           ],
           "n": 3,
+          "status": "offered"
+        }
+      ]
+    },
+    "12301456": {
+      "created_at": "2026-12-30T14:56:14Z",
+      "message_id": 291,
+      "topics": [
+        {
+          "title": "Google: ФБР расследует кражу кода моделей Gemini",
+          "what": "По данным FT, ФБР расследует взлом Google, из-за которого утекли исходники двух недавно выпущенных моделей Gemini.",
+          "why": "Это уже не просто утечка: в дело вмешалось государство, и это повышает ставки для всех лабораторий по защите моделей.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "candidate_urls": [
+            "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi"
+          ],
+          "n": 1,
+          "status": "offered"
+        },
+        {
+          "title": "Alibaba выпустила Qwen-Image-3.5 для генерации и правки картинок",
+          "what": "Новая модель для генерации и редактирования изображений, которая, по словам Alibaba, сохраняет детали после 100+ правок и умеет сразу делать картинки с прозрачным фоном.",
+          "why": "Прозрачный фон из коробки и стабильность при многих правках — это то, что сокращает работу дизайнеров в продуктах и конкурирует с западными генераторами.",
+          "category": "lab_launch",
+          "score": 4,
+          "source_name": "Qwen (Alibaba)",
+          "source_url": "https://www.techmeme.com/261230/p19#a261230p19",
+          "candidate_urls": [
+            "https://www.techmeme.com/261230/p19#a261230p19"
+          ],
+          "n": 2,
+          "status": "offered"
+        },
+        {
+          "title": "Глава AI в Meta в закрытой записи назвал людей «глупыми»",
+          "what": "По записи, которую получила NYT, Александр Ванг на закрытом мероприятии сказал, что ИИ рано или поздно «очевидно» обгонит возможности людей, и предрек общество, где люди не работают.",
+          "why": "Публичная позиция Meta про ИИ расходится с тем, что говорят внутри; для продуктовых команд это сигнал, как воспринимать обещания крупных игроков.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "The Verge AI",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+          "candidate_urls": [
+            "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+            "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+          ],
+          "n": 3,
+          "status": "offered"
+        },
+        {
+          "title": "NRG подписала 15-летний контракт на 1 ГВт энергии для облачного гиганта ИИ",
+          "what": "Энергокомпания NRG поставит около 1 ГВт электричества из планируемой газовой электростанции в Техасе $3,2 млрд неназванному облачному и AI-гиганту и ведёт переговоры ещё о 2,4 ГВт.",
+          "why": "Энергия становится главным ограничением для ИИ: за ней уже выстраиваются долгие контракты, и это влияет на цены и сроки запуска сервисов.",
+          "category": "big_news",
+          "score": 3,
+          "source_name": "Reuters (через Techmeme)",
+          "source_url": "https://www.techmeme.com/261230/p21#a261230p21",
+          "candidate_urls": [
+            "https://www.techmeme.com/261230/p21#a261230p21"
+          ],
+          "n": 4,
+          "status": "offered"
+        },
+        {
+          "title": "SK Hynix потратит около $7 млрд на литографию ASML для AI-чипов",
+          "what": "По отчёту для регулятора, SK Hynix в течение двух лет закупит оборудование ASML на примерно $7 млрд, платя за каждую машину отдельно, чтобы нарастить выпуск AI-чипов в 2027 году.",
+          "why": "Расширение производства памяти для AI подтверждает, что дефицит чипов сохранится, и это влияет на стоимость и доступность вычислений для продуктов.",
+          "category": "big_news",
+          "score": 3,
+          "source_name": "Bloomberg (через Techmeme)",
+          "source_url": "https://www.techmeme.com/261230/p13#a261230p13",
+          "candidate_urls": [
+            "https://www.techmeme.com/261230/p13#a261230p13"
+          ],
+          "n": 5,
           "status": "offered"
         }
       ]
