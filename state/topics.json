@@ -391,6 +391,124 @@
           "status": "offered"
         }
       ]
+    },
+    "12311509": {
+      "created_at": "2026-12-31T15:09:05Z",
+      "message_id": 297,
+      "topics": [
+        {
+          "title": "Hedge-фонды идут к худшему году с 2022-го: ставка на ИИ начала сворачиваться",
+          "what": "По FT, хедж-фонды на пути к худшему году с 2022-го, после того как ставка на ИИ начала сворачиваться во второй половине 2026.",
+          "why": "Сигнал для фаундеров: инвесторы стали осторожнее с ИИ, и это может сказаться на раундах и оценках.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "Financial Times (через Techmeme)",
+          "source_url": "https://www.techmeme.com/261231/p4#a261231p4",
+          "candidate_urls": [
+            "https://www.techmeme.com/261231/p4#a261231p4"
+          ],
+          "n": 1,
+          "status": "offered"
+        },
+        {
+          "title": "В Claude нашли сторонний трекер, который слал заголовки приватных чатов",
+          "what": "Исследователь говорит: сторонний трекер Sift Science, установленный Claude, отправлял заголовки приватных чатов без шифрования.",
+          "why": "Напоминание для продуктов с чувствительными данными: проверяйте, какие сторонние трекеры встроены в ИИ-приложения.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "Techmeme (пост David Bellamy)",
+          "source_url": "https://www.techmeme.com/261231/p7#a261231p7",
+          "candidate_urls": [
+            "https://www.techmeme.com/261231/p7#a261231p7"
+          ],
+          "n": 2,
+          "status": "offered"
+        },
+        {
+          "title": "Амодеи: безопасность станет главным приоритетом Anthropic в новом году",
+          "what": "Дарио Амодеи пишет, что Anthropic ставит безопасность первым приоритетом и поддерживает закон, который привязывает вычислительные мощности для исследований к вехам безопасности.",
+          "why": "Если такой закон примут, лабораториям придётся доказывать безопасность, чтобы получать вычислительные мощности.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "Дарио Амодеи (через Techmeme)",
+          "source_url": "https://www.techmeme.com/261230/p36#a261230p36",
+          "candidate_urls": [
+            "https://www.techmeme.com/261230/p36#a261230p36"
+          ],
+          "n": 3,
+          "status": "offered"
+        },
+        {
+          "title": "Alibaba выпустила Qwen Audio 4 и Image 3.5, но уже не в открытом доступе",
+          "what": "Alibaba выпустила модель озвучки Qwen Audio 4 и обновила генерацию картинок Qwen Image 3.5, но новые модели больше не выкладываются в открытый доступ.",
+          "why": "Если новые модели закрываются, тем, кто строит продукт на открытых моделях, остаётся меньше бесплатных альтернатив.",
+          "category": "lab_launch",
+          "score": 4,
+          "source_name": "Latent Space",
+          "source_url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo",
+          "candidate_urls": [
+            "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo"
+          ],
+          "n": 4,
+          "status": "offered"
+        },
+        {
+          "title": "OpenAI, Apple и стартапы готовят ИИ-устройства на 2027 год",
+          "what": "По FT, OpenAI, Apple и ряд стартапов готовят устройства с ИИ-ассистентами, а на CES 2027 гаджеты с ИИ будут на видном месте.",
+          "why": "Ассистенты переходят из приложений в физические устройства, и продуктам придётся думать о новых способах взаимодействия.",
+          "category": "lab_launch",
+          "score": 3,
+          "source_name": "Financial Times (через Techmeme)",
+          "source_url": "https://www.techmeme.com/261231/p6#a261231p6",
+          "candidate_urls": [
+            "https://www.techmeme.com/261231/p6#a261231p6"
+          ],
+          "n": 5,
+          "status": "offered"
+        },
+        {
+          "title": "Покупатели машин посылают ИИ-агентов торговаться с дилерами",
+          "what": "По WSJ, покупатели машин всё чаще используют ИИ-агентов от таких компаний, как CarEdge, и обычные приёмы дилеров на ботов не работают.",
+          "why": "Пример того, как ИИ-агент ведёт переговоры вместо пользователя; такие сценарии важны для продуктов, где есть торг и сделки.",
+          "category": "startup_launch",
+          "score": 3,
+          "source_name": "Wall Street Journal (через Techmeme)",
+          "source_url": "https://www.techmeme.com/261231/p9#a261231p9",
+          "candidate_urls": [
+            "https://www.techmeme.com/261231/p9#a261231p9"
+          ],
+          "n": 6,
+          "status": "offered"
+        },
+        {
+          "title": "Топ-18 ИИ-исполнителей Spotify потеряли две трети слушателей за полгода",
+          "what": "По подсчётам Soulless, аудитория 18 самых известных ИИ-артистов Spotify упала с 14,3 млн до 4,9 млн месячных слушателей с конца июня по конец декабря 2026.",
+          "why": "Признак того, что интерес к музыке, созданной ИИ, может быть недолгим; важно для контент-продуктов.",
+          "category": "big_news",
+          "score": 3,
+          "source_name": "Soulless (через Techmeme)",
+          "source_url": "https://www.techmeme.com/261231/p5#a261231p5",
+          "candidate_urls": [
+            "https://www.techmeme.com/261231/p5#a261231p5"
+          ],
+          "n": 7,
+          "status": "offered"
+        },
+        {
+          "title": "Власти США: ИИ-лаборатории нашли слабые места в криптографии, нужна защита",
+          "what": "Агентства США назвали самыми уязвимыми несколько криптографических схем, на которые указали находки ИИ-лабораторий, и призвали срочно защитить системы.",
+          "why": "Если вы храните или передаёте данные клиентов, пора проверить, какие криптографические алгоритмы стоят в ваших системах.",
+          "category": "big_news",
+          "score": 3,
+          "source_name": "Nextgov/FCW (через Techmeme)",
+          "source_url": "https://www.techmeme.com/261230/p35#a261230p35",
+          "candidate_urls": [
+            "https://www.techmeme.com/261230/p35#a261230p35"
+          ],
+          "n": 8,
+          "status": "offered"
+        }
+      ]
     }
   }
 }

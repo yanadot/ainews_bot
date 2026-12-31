@@ -1,24 +1,54 @@
 {
-  "run_at": "2026-12-30T21:07:49Z",
-  "candidates": 10,
+  "run_at": "2026-12-31T15:09:05Z",
+  "candidates": 12,
   "offered": [
     {
       "n": 1,
-      "title": "SpaceX тайно обучала Grok на моделях Anthropic",
-      "score": 5,
-      "source_url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html"
+      "title": "Hedge-фонды идут к худшему году с 2022-го: ставка на ИИ начала сворачиваться",
+      "score": 4,
+      "source_url": "https://www.techmeme.com/261231/p4#a261231p4"
     },
     {
       "n": 2,
-      "title": "Anthropic запустила офисный набор для Claude: документы и презентации",
+      "title": "В Claude нашли сторонний трекер, который слал заголовки приватных чатов",
       "score": 4,
-      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop"
+      "source_url": "https://www.techmeme.com/261231/p7#a261231p7"
     },
     {
       "n": 3,
-      "title": "Anthropic отразила попытки взлома, похожие на те, что описала Google",
+      "title": "Амодеи: безопасность станет главным приоритетом Anthropic в новом году",
+      "score": 4,
+      "source_url": "https://www.techmeme.com/261230/p36#a261230p36"
+    },
+    {
+      "n": 4,
+      "title": "Alibaba выпустила Qwen Audio 4 и Image 3.5, но уже не в открытом доступе",
+      "score": 4,
+      "source_url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo"
+    },
+    {
+      "n": 5,
+      "title": "OpenAI, Apple и стартапы готовят ИИ-устройства на 2027 год",
       "score": 3,
-      "source_url": "https://www.techmeme.com/261230/p29#a261230p29"
+      "source_url": "https://www.techmeme.com/261231/p6#a261231p6"
+    },
+    {
+      "n": 6,
+      "title": "Покупатели машин посылают ИИ-агентов торговаться с дилерами",
+      "score": 3,
+      "source_url": "https://www.techmeme.com/261231/p9#a261231p9"
+    },
+    {
+      "n": 7,
+      "title": "Топ-18 ИИ-исполнителей Spotify потеряли две трети слушателей за полгода",
+      "score": 3,
+      "source_url": "https://www.techmeme.com/261231/p5#a261231p5"
+    },
+    {
+      "n": 8,
+      "title": "Власти США: ИИ-лаборатории нашли слабые места в криптографии, нужна защита",
+      "score": 3,
+      "source_url": "https://www.techmeme.com/261230/p35#a261230p35"
     }
   ]
 }

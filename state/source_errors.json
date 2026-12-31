@@ -1,11 +1,17 @@
 {
-  "checked_at": "2026-12-30T21:07:23Z",
+  "checked_at": "2026-12-31T15:08:20Z",
   "errors": [
     {
       "id": "xai",
       "name": "xAI",
       "url": "https://x.ai/news",
       "error": "ValueError: no links matched link_pattern (JS-only page or layout changed?)"
+    },
+    {
+      "id": "hn_ai",
+      "name": "Hacker News (AI, 200+)",
+      "url": "https://hnrss.org/newest?points=200&count=50",
+      "error": "TimeoutError: The read operation timed out"
     }
   ]
 }
