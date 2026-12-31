@@ -1,54 +1,6 @@
 {
   "topics": [
     {
-      "topic": "Трамп не подпишет жёсткий закон об экспорте ИИ-чипов, но пропустит его",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-      "ts": "2026-12-28T17:35:43Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Парламент Китая на этой неделе рассмотрит черновик закона об ИИ",
-      "url": "https://techmeme.com/261228/p9",
-      "ts": "2026-12-28T17:35:43Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Пользователи жалуются: Claude Opus 5.6 выдумывает правила и тихо меняет данные",
-      "url": "https://www.techmeme.com/261228/p15#a261228p15",
-      "ts": "2026-12-28T17:35:43Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Инвесторы требуют от OpenAI роста выручки перед IPO за $1 трлн и больше",
-      "url": "https://www.techmeme.com/261228/p14#a261228p14",
-      "ts": "2026-12-28T17:35:43Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Инженер Anthropic, по постам в соцсетях, подтвердил «троян» в Claude Desktop",
-      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
-      "ts": "2026-12-28T17:35:43Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Инженер Anthropic: Claude стоит разрешить «убивать» в некоторых случаях",
-      "url": "https://twitter.com/nicodalporto/status/2137242152950452287",
-      "ts": "2026-12-28T17:35:43Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Китайские госбанки поднимут бюджеты на кибербезопасность до 15% из-за ИИ-атак",
-      "url": "https://techmeme.com/261228/p7",
-      "ts": "2026-12-28T17:35:43Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Врачи массово берут ИИ-ассистентов для записей, а пациенты жалуются на счета",
-      "url": "https://techmeme.com/261228/p12",
-      "ts": "2026-12-28T17:35:43Z",
-      "kind": "offered"
-    },
-    {
       "topic": "Google: хакер украл код Gemini 4 из тестовой среды",
       "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
       "ts": "2026-12-29T15:40:29Z",
@@ -201,6 +153,42 @@
       "topic": "Власти США: ИИ-лаборатории нашли слабые места в криптографии, нужна защита",
       "url": "https://www.techmeme.com/261230/p35#a261230p35",
       "ts": "2026-12-31T15:09:05Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "SpaceX выпустила бету Grok 5: по её словам, обгоняет конкурентов в инженерных тестах",
+      "url": "https://techmeme.com/261231/p20",
+      "ts": "2026-12-31T21:29:53Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "OpenAI: баг в Codex отправлял код на сервера даже при выключенной аналитике",
+      "url": "https://techmeme.com/261231/p16",
+      "ts": "2026-12-31T21:29:53Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "River AI выложила открытую модель River-1-Base на 2,66 трлн параметров",
+      "url": "https://techmeme.com/261231/p14",
+      "ts": "2026-12-31T21:29:53Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Глава AI в Meta извинился перед сотрудниками за слова о людях",
+      "url": "https://techmeme.com/261231/p18",
+      "ts": "2026-12-31T21:29:53Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "FCC разрешила Starcloud запустить до 88 тысяч спутников для ИИ-дата-центров",
+      "url": "https://techmeme.com/261231/p19",
+      "ts": "2026-12-31T21:29:53Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "США получат право на до 10% стартапа Air Space Intelligence",
+      "url": "https://techmeme.com/261231/p17",
+      "ts": "2026-12-31T21:29:53Z",
       "kind": "offered"
     }
   ]

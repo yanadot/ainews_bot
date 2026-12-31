@@ -1,54 +1,42 @@
 {
-  "run_at": "2026-12-31T15:09:05Z",
-  "candidates": 12,
+  "run_at": "2026-12-31T21:29:53Z",
+  "candidates": 10,
   "offered": [
     {
       "n": 1,
-      "title": "Hedge-фонды идут к худшему году с 2022-го: ставка на ИИ начала сворачиваться",
+      "title": "SpaceX выпустила бету Grok 5: по её словам, обгоняет конкурентов в инженерных тестах",
       "score": 4,
-      "source_url": "https://www.techmeme.com/261231/p4#a261231p4"
+      "source_url": "https://techmeme.com/261231/p20"
     },
     {
       "n": 2,
-      "title": "В Claude нашли сторонний трекер, который слал заголовки приватных чатов",
+      "title": "OpenAI: баг в Codex отправлял код на сервера даже при выключенной аналитике",
       "score": 4,
-      "source_url": "https://www.techmeme.com/261231/p7#a261231p7"
+      "source_url": "https://techmeme.com/261231/p16"
     },
     {
       "n": 3,
-      "title": "Амодеи: безопасность станет главным приоритетом Anthropic в новом году",
+      "title": "River AI выложила открытую модель River-1-Base на 2,66 трлн параметров",
       "score": 4,
-      "source_url": "https://www.techmeme.com/261230/p36#a261230p36"
+      "source_url": "https://techmeme.com/261231/p14"
     },
     {
       "n": 4,
-      "title": "Alibaba выпустила Qwen Audio 4 и Image 3.5, но уже не в открытом доступе",
-      "score": 4,
-      "source_url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo"
+      "title": "Глава AI в Meta извинился перед сотрудниками за слова о людях",
+      "score": 3,
+      "source_url": "https://techmeme.com/261231/p18"
     },
     {
       "n": 5,
-      "title": "OpenAI, Apple и стартапы готовят ИИ-устройства на 2027 год",
+      "title": "FCC разрешила Starcloud запустить до 88 тысяч спутников для ИИ-дата-центров",
       "score": 3,
-      "source_url": "https://www.techmeme.com/261231/p6#a261231p6"
+      "source_url": "https://techmeme.com/261231/p19"
     },
     {
       "n": 6,
-      "title": "Покупатели машин посылают ИИ-агентов торговаться с дилерами",
+      "title": "США получат право на до 10% стартапа Air Space Intelligence",
       "score": 3,
-      "source_url": "https://www.techmeme.com/261231/p9#a261231p9"
-    },
-    {
-      "n": 7,
-      "title": "Топ-18 ИИ-исполнителей Spotify потеряли две трети слушателей за полгода",
-      "score": 3,
-      "source_url": "https://www.techmeme.com/261231/p5#a261231p5"
-    },
-    {
-      "n": 8,
-      "title": "Власти США: ИИ-лаборатории нашли слабые места в криптографии, нужна защита",
-      "score": 3,
-      "source_url": "https://www.techmeme.com/261230/p35#a261230p35"
+      "source_url": "https://techmeme.com/261231/p17"
     }
   ]
 }
