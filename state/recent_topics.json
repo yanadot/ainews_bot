@@ -184,6 +184,36 @@
       "url": "https://www.techmeme.com/261231/p25#a261231p25",
       "ts": "2027-01-01T15:40:32Z",
       "kind": "offered"
+    },
+    {
+      "topic": "Anthropic: по ошибке отправляла Sift данные чатов и геолокацию",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "ts": "2027-01-01T22:00:36Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Plaud: хакер получил записи и AI-саммари клиентов",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "ts": "2027-01-01T22:00:36Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Будущий спикер Палаты представителей США призвал приостановить разработку ИИ",
+      "url": "https://www.techmeme.com/270101/p9#a270101p9",
+      "ts": "2027-01-01T22:00:36Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Arcee выложила открытые базовые модели на 426 и 206 млрд параметров",
+      "url": "https://www.techmeme.com/270101/p13#a270101p13",
+      "ts": "2027-01-01T22:00:36Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "С января в ряде штатов США вступают законы о детях и ИИ",
+      "url": "https://www.techmeme.com/270101/p12#a270101p12",
+      "ts": "2027-01-01T22:00:36Z",
+      "kind": "offered"
     }
   ]
 }

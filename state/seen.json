@@ -3661,7 +3661,16 @@
     "https://river.ai/river-1-base": "2027-01-01T15:40:32Z",
     "https://latent.space/p/ainews-grok-5": "2027-01-01T15:40:32Z",
     "https://simonwillison.net/2026/Dec/31/grok-5-river-1": "2027-01-01T15:40:32Z",
-    "https://latent.space/p/2026-recap": "2027-01-01T15:40:32Z"
+    "https://latent.space/p/2026-recap": "2027-01-01T15:40:32Z",
+    "https://theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder": "2027-01-01T22:00:36Z",
+    "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms": "2027-01-01T22:00:36Z",
+    "https://theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift": "2027-01-01T22:00:36Z",
+    "https://techmeme.com/270101/p13": "2027-01-01T22:00:36Z",
+    "https://techmeme.com/270101/p12": "2027-01-01T22:00:36Z",
+    "https://techmeme.com/270101/p11": "2027-01-01T22:00:36Z",
+    "https://techmeme.com/270101/p10": "2027-01-01T22:00:36Z",
+    "https://techmeme.com/270101/p9": "2027-01-01T22:00:36Z",
+    "https://techmeme.com/270101/p8": "2027-01-01T22:00:36Z"
   },
   "initialized_sources": [
     "openai",

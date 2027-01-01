@@ -1,36 +1,36 @@
 {
-  "run_at": "2027-01-01T15:40:32Z",
-  "candidates": 19,
+  "run_at": "2027-01-01T22:00:36Z",
+  "candidates": 9,
   "offered": [
     {
       "n": 1,
-      "title": "Artificial Analysis: Grok 5 занял четвёртое место в рейтинге моделей",
+      "title": "Anthropic: по ошибке отправляла Sift данные чатов и геолокацию",
       "score": 4,
-      "source_url": "https://www.techmeme.com/261231/p22#a261231p22"
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift"
     },
     {
       "n": 2,
-      "title": "Китай выпустил черновик закона об ИИ: «критичный ИИ» будет под контролем государства",
+      "title": "Plaud: хакер получил записи и AI-саммари клиентов",
       "score": 4,
-      "source_url": "https://www.techmeme.com/270101/p6#a270101p6"
+      "source_url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder"
     },
     {
       "n": 3,
-      "title": "Anthropic извинилась за два случая с приватностью и пообещала аудит подрядчиков",
+      "title": "Будущий спикер Палаты представителей США призвал приостановить разработку ИИ",
       "score": 4,
-      "source_url": "https://www.techmeme.com/261231/p27#a261231p27"
+      "source_url": "https://www.techmeme.com/270101/p9#a270101p9"
     },
     {
       "n": 4,
-      "title": "NYT: ИИ-агенты OpenAI применялись к сложным математическим задачам, включая гипотезу Римана",
+      "title": "Arcee выложила открытые базовые модели на 426 и 206 млрд параметров",
       "score": 4,
-      "source_url": "https://www.techmeme.com/270101/p4#a270101p4"
+      "source_url": "https://www.techmeme.com/270101/p13#a270101p13"
     },
     {
       "n": 5,
-      "title": "Подписанты соглашения Белого дома по ИИ наняли независимые фирмы для проверки безопасности",
+      "title": "С января в ряде штатов США вступают законы о детях и ИИ",
       "score": 3,
-      "source_url": "https://www.techmeme.com/261231/p25#a261231p25"
+      "source_url": "https://www.techmeme.com/270101/p12#a270101p12"
     }
   ]
 }

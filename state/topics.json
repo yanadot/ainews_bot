@@ -466,6 +466,84 @@
           "status": "offered"
         }
       ]
+    },
+    "01012200": {
+      "created_at": "2027-01-01T22:00:36Z",
+      "message_id": 300,
+      "topics": [
+        {
+          "title": "Anthropic: по ошибке отправляла Sift данные чатов и геолокацию",
+          "what": "Anthropic признала, что с июня 2024 по декабрь 2026 передавала названия чатов, проектов и артефактов Claude сервису Sift, а иногда и геоданные.",
+          "why": "Для продуктовых команд это урок: сторонние антифрод-сервисы получают данные пользователей, и их нужно аудировать и ограничивать.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "The Verge",
+          "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "candidate_urls": [
+            "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+            "https://www.techmeme.com/270101/p10#a270101p10"
+          ],
+          "n": 1,
+          "status": "offered"
+        },
+        {
+          "title": "Plaud: хакер получил записи и AI-саммари клиентов",
+          "what": "Plaud сообщила, что неизвестный получил доступ к записям, расшифровкам и AI-саммари части клиентов; взлом обнаружен 15 декабря.",
+          "why": "Голосовые ИИ-диктофоны хранят самое личное. Для продуктов с записями разговоров это повод пересмотреть хранение данных.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "The Verge",
+          "source_url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "candidate_urls": [
+            "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+            "https://www.techmeme.com/270101/p11#a270101p11"
+          ],
+          "n": 2,
+          "status": "offered"
+        },
+        {
+          "title": "Будущий спикер Палаты представителей США призвал приостановить разработку ИИ",
+          "what": "Хаким Джеффрис в интервью FT призвал поставить на паузу разработку передовых ИИ-моделей, пока безопасность людей не будет в центре внимания.",
+          "why": "Если политическая повестка пойдёт в эту сторону, это повлияет на планы запусков лабораторий и на регуляторные риски для продуктов.",
+          "category": "big_news",
+          "score": 4,
+          "source_name": "Financial Times (via Techmeme)",
+          "source_url": "https://www.techmeme.com/270101/p9#a270101p9",
+          "candidate_urls": [
+            "https://www.techmeme.com/270101/p9#a270101p9"
+          ],
+          "n": 3,
+          "status": "offered"
+        },
+        {
+          "title": "Arcee выложила открытые базовые модели на 426 и 206 млрд параметров",
+          "what": "Американская Arcee AI выпустила открытые веса двух базовых моделей: Neo-Flash на 426 млрд параметров и Neo-Lite на 206 млрд.",
+          "why": "Большие открытые модели от небольших компаний дают альтернативу закрытым API, но дообучить их без своих данных и ресурсов непросто.",
+          "category": "lab_launch",
+          "score": 4,
+          "source_name": "Arcee AI (via Techmeme)",
+          "source_url": "https://www.techmeme.com/270101/p13#a270101p13",
+          "candidate_urls": [
+            "https://www.techmeme.com/270101/p13#a270101p13"
+          ],
+          "n": 4,
+          "status": "offered"
+        },
+        {
+          "title": "С января в ряде штатов США вступают законы о детях и ИИ",
+          "what": "В Калифорнии и Нью-Йорке с 1 января действуют новые правила: проверка возраста на уровне ОС, безопасность ИИ и детские ленты.",
+          "why": "Требования к возрасту и детским лентам касаются любого продукта с ИИ-функциями и пользователями из этих штатов.",
+          "category": "big_news",
+          "score": 3,
+          "source_name": "The Verge (via Techmeme)",
+          "source_url": "https://www.techmeme.com/270101/p12#a270101p12",
+          "candidate_urls": [
+            "https://www.techmeme.com/270101/p12#a270101p12"
+          ],
+          "n": 5,
+          "status": "offered"
+        }
+      ]
     }
   }
 }
