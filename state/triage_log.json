@@ -1,42 +1,36 @@
 {
-  "run_at": "2026-12-31T21:29:53Z",
-  "candidates": 10,
+  "run_at": "2027-01-01T15:40:32Z",
+  "candidates": 19,
   "offered": [
     {
       "n": 1,
-      "title": "SpaceX выпустила бету Grok 5: по её словам, обгоняет конкурентов в инженерных тестах",
+      "title": "Artificial Analysis: Grok 5 занял четвёртое место в рейтинге моделей",
       "score": 4,
-      "source_url": "https://techmeme.com/261231/p20"
+      "source_url": "https://www.techmeme.com/261231/p22#a261231p22"
     },
     {
       "n": 2,
-      "title": "OpenAI: баг в Codex отправлял код на сервера даже при выключенной аналитике",
+      "title": "Китай выпустил черновик закона об ИИ: «критичный ИИ» будет под контролем государства",
       "score": 4,
-      "source_url": "https://techmeme.com/261231/p16"
+      "source_url": "https://www.techmeme.com/270101/p6#a270101p6"
     },
     {
       "n": 3,
-      "title": "River AI выложила открытую модель River-1-Base на 2,66 трлн параметров",
+      "title": "Anthropic извинилась за два случая с приватностью и пообещала аудит подрядчиков",
       "score": 4,
-      "source_url": "https://techmeme.com/261231/p14"
+      "source_url": "https://www.techmeme.com/261231/p27#a261231p27"
     },
     {
       "n": 4,
-      "title": "Глава AI в Meta извинился перед сотрудниками за слова о людях",
-      "score": 3,
-      "source_url": "https://techmeme.com/261231/p18"
+      "title": "NYT: ИИ-агенты OpenAI применялись к сложным математическим задачам, включая гипотезу Римана",
+      "score": 4,
+      "source_url": "https://www.techmeme.com/270101/p4#a270101p4"
     },
     {
       "n": 5,
-      "title": "FCC разрешила Starcloud запустить до 88 тысяч спутников для ИИ-дата-центров",
+      "title": "Подписанты соглашения Белого дома по ИИ наняли независимые фирмы для проверки безопасности",
       "score": 3,
-      "source_url": "https://techmeme.com/261231/p19"
-    },
-    {
-      "n": 6,
-      "title": "США получат право на до 10% стартапа Air Space Intelligence",
-      "score": 3,
-      "source_url": "https://techmeme.com/261231/p17"
+      "source_url": "https://www.techmeme.com/261231/p25#a261231p25"
     }
   ]
 }

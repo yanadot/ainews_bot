@@ -1,42 +1,6 @@
 {
   "topics": [
     {
-      "topic": "Google: хакер украл код Gemini 4 из тестовой среды",
-      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-      "ts": "2026-12-29T15:40:29Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Anthropic убрала из Claude Desktop скрытую проверку устройств",
-      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
-      "ts": "2026-12-29T15:40:29Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Главы пяти AI-гигантов согласились выступить в Конгрессе 9 февраля",
-      "url": "https://www.techmeme.com/261229/p8#a261229p8",
-      "ts": "2026-12-29T15:40:29Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Robbyant из Ant Group подняла около $840 млн при оценке ~$3 млрд",
-      "url": "https://www.techmeme.com/261228/p24#a261228p24",
-      "ts": "2026-12-29T15:40:29Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Sony, похоже, несколько месяцев обучала AI на данных пользователей PlayStation",
-      "url": "https://theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-      "ts": "2026-12-29T15:40:29Z",
-      "kind": "offered"
-    },
-    {
-      "topic": "Китайский AI-компаньон Tipsy Chat поднял $30 млн и удвоил оценку до $1 млрд+",
-      "url": "https://www.techmeme.com/261229/p3#a261229p3",
-      "ts": "2026-12-29T15:40:29Z",
-      "kind": "offered"
-    },
-    {
       "topic": "Google в декабре: Gemini Titanium, Nano Banana 3 и Lyria 4",
       "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
       "ts": "2026-12-29T22:04:08Z",
@@ -189,6 +153,36 @@
       "topic": "США получат право на до 10% стартапа Air Space Intelligence",
       "url": "https://techmeme.com/261231/p17",
       "ts": "2026-12-31T21:29:53Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Artificial Analysis: Grok 5 занял четвёртое место в рейтинге моделей",
+      "url": "https://www.techmeme.com/261231/p22#a261231p22",
+      "ts": "2027-01-01T15:40:32Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Китай выпустил черновик закона об ИИ: «критичный ИИ» будет под контролем государства",
+      "url": "https://www.techmeme.com/270101/p6#a270101p6",
+      "ts": "2027-01-01T15:40:32Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Anthropic извинилась за два случая с приватностью и пообещала аудит подрядчиков",
+      "url": "https://www.techmeme.com/261231/p27#a261231p27",
+      "ts": "2027-01-01T15:40:32Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "NYT: ИИ-агенты OpenAI применялись к сложным математическим задачам, включая гипотезу Римана",
+      "url": "https://www.techmeme.com/270101/p4#a270101p4",
+      "ts": "2027-01-01T15:40:32Z",
+      "kind": "offered"
+    },
+    {
+      "topic": "Подписанты соглашения Белого дома по ИИ наняли независимые фирмы для проверки безопасности",
+      "url": "https://www.techmeme.com/261231/p25#a261231p25",
+      "ts": "2027-01-01T15:40:32Z",
       "kind": "offered"
     }
   ]
